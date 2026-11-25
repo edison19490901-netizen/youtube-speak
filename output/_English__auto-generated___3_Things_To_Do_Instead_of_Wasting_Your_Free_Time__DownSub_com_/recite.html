@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="智读 · 背诵">
+<link rel="icon" type="image/png" href="/static/understand_recite.png">
+<link rel="apple-touch-icon" href="/static/understand_recite.png">
+<link rel="manifest" href="/manifest.json">
+<title>背诵 · [English (auto-generated)] 3 Things To Do Instead of Wasting Your Free Time [DownSub.com]</title>
+<style>
+:root{
+  --teal:#0e7c6b; --teal-dark:#0a5f52; --teal-soft:#e4f4ef;
+  --amber:#d97706; --amber-soft:#fdf1dd;
+  --bg:#f3faf7; --card:#ffffff; --text:#22332f; --muted:#86a09a;
+  --line:#e2efe9; --warn:#b03a4e;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+  background:var(--bg); color:var(--text); font-size:15px; line-height:1.7;
+}
+.topbar{
+  position:sticky; top:0; z-index:50;
+  background:linear-gradient(120deg,var(--teal),#0f8f7b);
+  color:#fff; padding:10px 16px;
+  display:flex; align-items:center; justify-content:space-between;
+}
+.topbar .brand{font-weight:800; font-size:17px; letter-spacing:.5px;}
+.topbar .brand span{opacity:.85; font-weight:400; font-size:12px; margin-left:8px;}
+.btn-print{
+  background:rgba(255,255,255,.18); color:#fff; border:none;
+  padding:6px 12px; border-radius:8px; font-size:13px; cursor:pointer;
+}
+.btn-print:hover{background:rgba(255,255,255,.3);}
+.wrap{max-width:680px; margin:0 auto; padding:14px 12px 40px;}
+.card{
+  background:var(--card); border-radius:14px; padding:18px 16px;
+  margin-bottom:14px; box-shadow:0 1px 5px rgba(14,124,107,.07);
+}
+.card h2{font-size:15px; color:var(--teal-dark); margin-bottom:10px;}
+.hint-line{font-size:12px; color:var(--muted); margin-bottom:8px;}
+
+/* ── hero ── */
+.hero .badges{margin-bottom:8px;}
+.badge{
+  display:inline-block; font-size:11px; padding:2px 10px; border-radius:12px;
+  background:var(--teal-soft); color:var(--teal-dark); margin-right:6px; font-weight:600;
+}
+.badge.lang-en{background:#e8f4fd; color:#1a6aaa;}
+.hero h1{font-size:20px; color:var(--text); margin-bottom:4px; line-height:1.4;}
+.hero .meta{font-size:12px; color:var(--muted); margin-bottom:14px;}
+.stats{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:8px;
+}
+.stat{background:var(--bg); border-radius:10px; padding:10px 6px; text-align:center;}
+.stat b{display:block; font-size:18px; color:var(--teal-dark);}
+.stat span{font-size:11px; color:var(--muted);}
+
+/* ── steps ── */
+.steps{display:flex; gap:8px; flex-wrap:wrap;}
+.step{
+  flex:1 1 150px; background:var(--bg); border-radius:10px; padding:10px 12px; font-size:12.5px;
+}
+.step b{color:var(--teal-dark); display:block; margin-bottom:2px; font-size:13px;}
+
+/* ── warn / advice ── */
+.warn{
+  background:#fdecee; color:var(--warn); border-radius:10px; padding:10px 14px;
+  font-size:12.5px; margin-bottom:14px;
+}
+.advice{font-size:13.5px; color:#33453f; background:#fbfdfc; border-left:3px solid var(--teal); padding:8px 12px; border-radius:4px;}
+
+/* ── chunks ── */
+.chunk{
+  border:1px solid var(--line); border-radius:12px; margin-bottom:12px;
+  overflow:hidden; background:#fff;
+}
+.chunk-head{
+  display:flex; align-items:center; gap:8px; padding:8px 12px;
+  background:#f7fbf9; border-bottom:1px solid var(--line);
+}
+.chunk-no{
+  background:var(--teal); color:#fff; font-weight:700; font-size:12px;
+  padding:2px 10px; border-radius:12px;
+}
+.chunk-size{font-size:11px; color:var(--muted);}
+.chunk-head .spacer{flex:1;}
+.chunk .btn{
+  font-size:12px; border:none; border-radius:8px; padding:5px 10px; cursor:pointer;
+  background:var(--teal-soft); color:var(--teal-dark); font-weight:600;
+}
+.chunk .btn:hover{background:#d3ece4;}
+.chunk .btn.btn-amber{background:var(--amber-soft); color:var(--amber);}
+.chunk .btn.btn-amber:hover{background:#fae6c4;}
+.chunk-text{padding:12px 14px; font-size:16.5px; line-height:1.95;}
+.chunk .btn-blank{background:var(--amber-soft); color:var(--amber);}
+.chunk .btn-blank:hover{background:#fae6c4;}
+.chunk.blanked .chunk-text{display:none;}
+.chunk.blanked .blank-cover{display:flex;}
+.blank-cover{
+  display:none; flex-direction:column; align-items:center; justify-content:center;
+  padding:22px 14px; gap:10px; color:var(--muted); font-size:13px;
+  background:repeating-linear-gradient(45deg,#f6faf8,#f6faf8 8px,#eef6f2 8px,#eef6f2 16px);
+}
+.blank-cover .lock{font-size:22px;}
+.hint-card{display:none; padding:10px 14px 12px; background:var(--amber-soft); border-top:1px dashed #f0d9a8;}
+.chunk.blanked .hint-card{display:block;}
+.hint-card .hint-label{font-size:11px; color:var(--amber); font-weight:700; margin-bottom:4px;}
+.hint-card .hint-kw{font-size:14px; color:#7a4a00; font-weight:600; margin-bottom:6px;}
+.hint-card .hint-letters{
+  font-size:13px; color:#9a7b4f; letter-spacing:1.5px; line-height:1.9;
+  border-top:1px dashed #f0d9a8; padding-top:6px;
+}
+.chunk.reveal-hint .hint-card{display:block;}
+
+/* ── translation（可折叠） ── */
+.trans{border-top:1px dashed var(--line); background:#fbfdfc;}
+.trans summary{
+  cursor:pointer; list-style:none; user-select:none;
+  padding:8px 14px; font-size:12.5px; color:var(--teal-dark); font-weight:600;
+}
+.trans summary::-webkit-details-marker{display:none;}
+.trans summary::before{content:"▸ "; color:var(--muted);}
+.trans[open] summary::before{content:"▾ ";}
+.trans summary:hover{background:#f2f9f6;}
+.trans-text{
+  padding:0 14px 12px; font-size:14px; line-height:1.85; color:#4a5f59;
+}
+
+/* ── review table ── */
+.table-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch;}
+.review-table{border-collapse:collapse; width:100%; font-size:12px; min-width:560px;}
+.review-table th,.review-table td{
+  border:1px solid var(--line); padding:6px 8px; text-align:center; white-space:nowrap;
+}
+.review-table th{background:var(--teal-soft); color:var(--teal-dark); font-weight:700;}
+.review-table td:first-child{font-weight:700; color:var(--teal-dark); background:#f7fbf9;}
+.review-table .lbl{display:block; color:var(--muted); font-size:10px;}
+
+/* ── daily plan ── */
+.cpd-row{display:flex; align-items:center; gap:8px; margin-bottom:12px; flex-wrap:wrap;}
+.cpd-row label{font-size:13px; color:var(--text);}
+.cpd-row select{
+  padding:6px 8px; border:1px solid var(--line); border-radius:8px;
+  background:#fff; color:var(--teal-dark); font-size:14px; font-weight:700;
+}
+.progress{
+  flex:1; min-width:80px; height:8px; background:var(--line); border-radius:6px; overflow:hidden;
+}
+.progress-fill{height:100%; width:0%; background:linear-gradient(90deg,var(--teal),#14a58f); transition:width .3s;}
+#progress-text{font-size:12px; color:var(--muted); white-space:nowrap;}
+.day-card{
+  border:1px solid var(--line); border-radius:12px; margin-bottom:10px; overflow:hidden;
+}
+.day-card.today{border-color:var(--teal); box-shadow:0 0 0 1px var(--teal);}
+.day-head{
+  display:flex; justify-content:space-between; align-items:center;
+  padding:8px 12px; background:#f7fbf9;
+}
+.day-no{font-weight:800; color:var(--teal-dark); font-size:14px;}
+.day-date{font-size:12px; color:var(--muted);}
+.day-row{display:flex; align-items:center; gap:6px; padding:6px 12px; flex-wrap:wrap;}
+.day-row + .day-row{border-top:1px dashed var(--line);}
+.row-label{font-size:11px; font-weight:700; padding:2px 8px; border-radius:10px; flex-shrink:0;}
+.row-label.new{background:var(--teal-soft); color:var(--teal-dark);}
+.row-label.review{background:var(--amber-soft); color:var(--amber);}
+.chip{
+  border:1px solid var(--line); background:#fff; color:var(--text);
+  border-radius:10px; padding:4px 10px; font-size:12.5px; cursor:pointer;
+  transition:all .15s;
+}
+.chip:hover{border-color:var(--teal);}
+.chip.on.new{background:var(--teal); border-color:var(--teal); color:#fff;}
+.chip.on.review{background:var(--amber); border-color:var(--amber); color:#fff;}
+.chip.done{opacity:.55; text-decoration:line-through;}
+.empty-day{font-size:12px; color:var(--muted); padding:8px 12px;}
+
+/* ── footer ── */
+.footer{text-align:center; color:#9ab5ad; font-size:11px; padding:10px 0 30px;}
+
+@media print{
+  .topbar,.cpd-row,.btn,.no-print{display:none !important;}
+  body{background:#fff; font-size:12px;}
+  .card{box-shadow:none; border:1px solid #ddd; break-inside:avoid;}
+  .chunk-text{display:block !important;}
+  .hint-card,.blank-cover,.trans{display:none !important;}
+  .review-table th{background:#f0f0f0 !important;}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand">📖 背诵<span>智读 · English · 文章</span></div>
+  <a class="btn-print" href="/result/_English__auto-generated___3_Things_To_Do_Instead_of_Wasting_Your_Free_Time__DownSub_com_" style="text-decoration:none">🧠 智读看板</a>
+  <button class="btn-print" onclick="window.print()">🖨 打印/存 PDF</button>
+</div>
+
+<div class="wrap">
+
+  <!-- ── 头部 ── -->
+  <section class="card hero">
+    <div class="badges">
+      <span class="badge lang-en">🌐 English</span>
+      <span class="badge">📄 文章</span>
+      <span class="badge">🗓 生成于 2026-11-25</span>
+    </div>
+    <h1>[English (auto-generated)] 3 Things To Do Instead of Wasting Your Free Time [DownSub.com]</h1>
+    <div class="meta">
+      2318 字 · 35 块 · 预计背诵 26 分钟
+      
+    </div>
+    <div class="stats">
+      <div class="stat"><b>2318</b><span>总字数</span></div>
+      <div class="stat"><b>35</b><span>意群块</span></div>
+      <div class="stat"><b>26</b><span>背诵/分钟</span></div>
+      <div class="stat"><b>175</b><span>复习次数</span></div>
+    </div>
+  </section>
+
+  <!-- ── 怎么背 ── -->
+  <section class="card">
+    <h2>📖 三步背诵法</h2>
+    <div class="steps">
+      <div class="step"><b>① 看提示卡</b>先读每块下方的 💡 提示卡，用关键词/首字回忆内容</div>
+      <div class="step"><b>② 遮住自测</b>点「🙈 遮住自测」把原文盖住，看着提示卡试着背出来</div>
+      <div class="step"><b>③ 按时复习</b>按下方艾宾浩斯清单打卡，第 1/2/4/7/15 天复习巩固</div>
+    </div>
+  </section>
+
+  
+  <section class="card">
+    <h2>💡 背诵建议</h2>
+    <div class="advice">This material is long and conversational, with many short sentences and some long, multi-clause ones. Pay attention to the three Rs (recharge, return, reclaim) as structural anchors, and to the recurring contrast between deep rest and deep fake rest. For recitation, use the chunk hints as memory triggers, and practice the long sentences (e.g., chunk 9, chunk 14, chunk 27) by breaking them into breath groups. The story of the pole in chunks 32-34 is best memorized by visualizing the scene.</div>
+  </section>
+  
+
+  
+
+  <!-- ── 原文分块 ── -->
+  <section class="card" id="chunks">
+    <h2>🧱 原文分块（35 块）</h2>
+    <p class="hint-line">每块是完整语义单元。先通读，点开底部「🌐 翻译」对照理解，再逐块「遮住自测」。</p>
+    
+    <article class="chunk" id="chunk-1">
+      <div class="chunk-head">
+        <span class="chunk-no">块 1</span>
+        <span class="chunk-size">27 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">You sleep nearly 3,000 hours a year. So why do you keep waking up exhausted? Because sleep and rest and recovery are three completely different things.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">sleep vs rest vs recovery</div>
+        <div class="hint-letters">Y S N H A Y S W D Y K W U E B S A R A R A T C D T</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">你每年睡将近3000个小时。那么为什么你醒来时总是疲惫不堪？因为睡眠、休息和恢复是三件完全不同的事情。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-2">
+      <div class="chunk-head">
+        <span class="chunk-no">块 2</span>
+        <span class="chunk-size">32 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">If you&#39;re ambitious, rest more sounds like fall behind. So you push through the fatigue all the way to burnout. But the high performers don&#39;t rest more. They rest differently.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">ambitious push burnout</div>
+        <div class="hint-letters">I Y A R M S L F B S Y P T T F A T W T B B T H P D R M T R D</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">如果你雄心勃勃，多休息听起来像是落后。所以你强撑着疲劳，一路撑到精疲力竭。但高绩效者并不是休息得更多。他们休息的方式不同。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-3">
+      <div class="chunk-head">
+        <span class="chunk-no">块 3</span>
+        <span class="chunk-size">40 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">From my CEO days to sitting in billion dollar boardrooms, I learned one thing the hard way. That is how I recover is my biggest advantage. So in this video podcast, I will show you how elite recovery actually works.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">CEO boardrooms recovery advantage</div>
+        <div class="hint-letters">F M C D T S I B D B I L O T T H W T I H I R I M B A S I T V P I W S Y H E R A W</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">从我担任CEO的日子到坐在价值数十亿美元的董事会会议室里，我艰难地学到了一件事。那就是我如何恢复是我最大的优势。所以在这个视频播客中，我将向你展示精英恢复实际上是如何运作的。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-4">
+      <div class="chunk-head">
+        <span class="chunk-no">块 4</span>
+        <span class="chunk-size">22 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">A three-step recovery system and that one thing that no sleep or vacation can do for you. Let&#39;s get going.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">three-step system one thing</div>
+        <div class="hint-letters">A T S R S A T O T T N S O V C D F Y L G G</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">一个三步恢复系统，以及那一件任何睡眠或假期都无法为你做到的事。让我们开始吧。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-5">
+      <div class="chunk-head">
+        <span class="chunk-no">块 5</span>
+        <span class="chunk-size">31 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Most of what you call rest is deep fake rest. It looks like the real thing, but it&#39;s not because relaxing and recovery can feel very different to your brain.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">deep fake rest</div>
+        <div class="hint-letters">M O W Y C R I D F R I L L T R T B I N B R A R C F V D T Y B</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">你所谓的休息大部分是深度虚假的休息。它看起来像真的，但其实不是，因为放松和恢复对你大脑的感觉可能非常不同。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-6">
+      <div class="chunk-head">
+        <span class="chunk-no">块 6</span>
+        <span class="chunk-size">33 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Sabine Sonnentag is a psychologist. She used to be in Germany and she spent years studying the recovery paradox. The more stressful your work becomes, the harder it is to recover from it.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">Sabine recovery paradox</div>
+        <div class="hint-letters">S S I A P S U T B I G A S S Y S T R P T M S Y W B T H I I T R F I</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">萨宾·索嫩塔格是一位心理学家。她曾经在德国，花了多年时间研究恢复悖论。你的工作压力越大，就越难从中恢复。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-7">
+      <div class="chunk-head">
+        <span class="chunk-no">块 7</span>
+        <span class="chunk-size">40 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">You might be taking a walk, but arguing with someone in your head who isn&#39;t there. The stress doesn&#39;t go away. The key then is to understand that any deep rest must actually change your state of mind.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">walk arguing stress state of mind</div>
+        <div class="hint-letters">Y M B T A W B A W S I Y H W I T T S D G A T K T I T U T A D R M A C Y S O M</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">你可能在散步，但脑子里却在和某个不在场的人争论。压力并没有消失。那么关键是要明白，任何深度休息都必须真正改变你的心态。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-8">
+      <div class="chunk-head">
+        <span class="chunk-no">块 8</span>
+        <span class="chunk-size">41 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Now the second more surprising thing that researchers have discovered is that when you try to get better at something, like piano or guitar, painting, learning to dance, cooking, whatever, those experiences bring greater energy and engagement to your next morning.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">second surprising skill energy</div>
+        <div class="hint-letters">N T S M S T T R H D I T W Y T T G B A S L P O G P L T D C W T E B G E A E T Y N M</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">现在研究人员发现的第二个更令人惊讶的事情是，当你试图在某件事上变得更好时，比如钢琴或吉他、绘画、学习跳舞、烹饪等等，这些经历会给你第二天早晨带来更大的能量和投入感。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-9">
+      <div class="chunk-head">
+        <span class="chunk-no">块 9</span>
+        <span class="chunk-size">77 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Sometimes they relax you and restore you more than the actual physical rest. When I was younger, I had a very similar experience. I was training to become a monk, but unlike the idea of monkhood where you just sit in silence and meditate for hours and hours, my days were completely jam-packed with chores and physical services, cooking, washing, cleaning toilets, cleaning the courtyard, and I felt so restored by the end of the day.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">monk training chores restored</div>
+        <div class="hint-letters">S T R Y A R Y M T T A P R W I W Y I H A V S E I W T T B A M B U T I O M W Y J S I S A M F H A H M D W C J P W C A P S C W C T C T C A I F S R B T E O T D</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">有时它们比实际的身体休息更能让你放松和恢复。我年轻时有过非常相似的经历。我当时在训练成为僧侣，但与那种只是静坐冥想数小时的僧侣理念不同，我的日子完全被杂务和体力服务填满：做饭、洗衣、打扫厕所、打扫庭院，而一天结束时我感到如此恢复。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-10">
+      <div class="chunk-head">
+        <span class="chunk-no">块 10</span>
+        <span class="chunk-size">46 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">My teacher used to say this, you&#39;ll find stillness in selfless service. So these are the two very counterintuitive ideas about rest and restoration. First, rest isn&#39;t simply about reducing effort and doing nothing. And second, work that you love can feel like rest.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">stillness selfless service counterintuitive</div>
+        <div class="hint-letters">M T U T S T Y F S I S S S T A T T V C I A R A R F R I S A R E A D N A S W T Y L C F L R</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我的老师过去常说，你会在无私的服务中找到宁静。所以这是关于休息和恢复的两个非常反直觉的观点。第一，休息不仅仅是减少努力和什么都不做。第二，你热爱的工作可以感觉像休息。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-11">
+      <div class="chunk-head">
+        <span class="chunk-no">块 11</span>
+        <span class="chunk-size">68 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">I use a 20-second tool that I call grip and gain. For the next three or four days, rate yourself after work, after you rest, two scores from one to five. Grip how much work is still on your mind. How tight are you holding on to it? That&#39;s your grip. One means you can shrug it off. Five means you can&#39;t switch it off.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">grip and gain tool</div>
+        <div class="hint-letters">I U A S T T I C G A G F T N T O F D R Y A W A Y R T S F O T F G H M W I S O Y M H T A Y H O T I T Y G O M Y C S I O F M Y C S I O</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我使用一个20秒的工具，我称之为“紧握与收获”。在接下来的三四天里，下班后、休息后给自己评分，两个分数从1到5。紧握：工作还有多少在你脑海中。你抓得有多紧？那就是你的紧握。1意味着你可以耸耸肩摆脱它。5意味着你无法关掉它。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-12">
+      <div class="chunk-head">
+        <span class="chunk-no">块 12</span>
+        <span class="chunk-size">52 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">And on the other side is the gain. Now that dial is about how much better do you feel after rest? A score of five means significantly restored. One means you&#39;re still restless. Low grip, high gain, that&#39;s your deep rest. High grip, low gain, that&#39;s deep fake rest.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">gain deep rest fake rest</div>
+        <div class="hint-letters">A O T O S I T G N T D I A H M B D Y F A R A S O F M S R O M Y S R L G H G T Y D R H G L G T D F R</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">另一边是收获。那个刻度是关于休息后你感觉好了多少？5分意味着显著恢复。1意味着你仍然不安。低紧握、高收获，那就是你的深度休息。高紧握、低收获，那就是深度虚假休息。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-13">
+      <div class="chunk-head">
+        <span class="chunk-no">块 13</span>
+        <span class="chunk-size">31 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">There are three moments in your day when you can lower your grip and raise your gain. I call them the three Rs. Let&#39;s start with the first R, recharge.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">three Rs recharge</div>
+        <div class="hint-letters">T A T M I Y D W Y C L Y G A R Y G I C T T T R L S W T F R R</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">一天中有三个时刻你可以降低紧握并提高收获。我称之为三个R。让我们从第一个R开始：充电。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-14">
+      <div class="chunk-head">
+        <span class="chunk-no">块 14</span>
+        <span class="chunk-size">86 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Top athletes don&#39;t wait for the weekend to recover. They build recovery into their training. And by the way, a quick favor I&#39;d love to ask, a lot of viewers come back to this channel every week, but they haven&#39;t actually subscribed. So if you are one of them, please take two seconds and please subscribe. That way, you keep building and growing your amazing life and we&#39;ll keep building high quality in-depth content for you. Thank you for doing that.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">athletes recovery subscribe</div>
+        <div class="hint-letters">T A D W F T W T R T B R I T T A B T W A Q F I L T A A L O V C B T T C E W B T H A S S I Y A O O T P T T S A P S T W Y K B A G Y A L A W K B H Q I D C F Y T Y F D T</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">顶尖运动员不会等到周末才恢复。他们把恢复融入训练中。顺便说一句，我想请个小忙，很多观众每周都会回到这个频道，但他们实际上还没有订阅。所以如果你是他们中的一员，请花两秒钟，请订阅。这样，你继续建设和成长你了不起的生活，我们将继续为你制作高质量、有深度的内容。感谢你这样做。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-15">
+      <div class="chunk-head">
+        <span class="chunk-no">块 15</span>
+        <span class="chunk-size">80 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Here&#39;s a surprise. If you drink coffee then take a 15-minute nap, you&#39;ll feel better than drinking coffee alone. This is the strangest thing I learned while researching for this topic. Sleep researchers at Loughborough University put sleepy drivers in a simulator during the afternoon slump, right? Those who drank caffeine cut driving incidents by 66%. So, great, caffeine helps. But those who took caffeine and then took a 15-minute nap cut them down by 91%.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">coffee nap 15-minute study</div>
+        <div class="hint-letters">H A S I Y D C T T A M N Y F B T D C A T I T S T I L W R F T T S R A L U P S D I A S D T A S R T W D C C D I B S G C H B T W T C A T T A M N C T D B</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">这里有个惊喜。如果你喝咖啡然后小睡15分钟，你会比只喝咖啡感觉更好。这是我在研究这个话题时学到的最奇怪的事情。拉夫堡大学的睡眠研究人员在下午低迷期把困倦的司机放进模拟器，对吧？那些摄入咖啡因的人将驾驶事故减少了66%。所以，很好，咖啡因有帮助。但那些摄入咖啡因然后小睡15分钟的人将事故减少了91%。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-16">
+      <div class="chunk-head">
+        <span class="chunk-no">块 16</span>
+        <span class="chunk-size">44 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">And most of us would think, oh no, I I don&#39;t have time to nap. But Winston Churchill had time to take a nap every afternoon while he was leading the United Kingdom through the Second World War. You can always find time.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">Churchill nap find time</div>
+        <div class="hint-letters">A M O U W T O N I I D H T T N B W C H T T T A N E A W H W L T U K T T S W W Y C A F T</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我们大多数人会想，哦不，我没有时间小睡。但温斯顿·丘吉尔在带领英国度过第二次世界大战时，每天下午都有时间小睡。你总能找到时间。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-17">
+      <div class="chunk-head">
+        <span class="chunk-no">块 17</span>
+        <span class="chunk-size">52 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Now, sometimes these tactics are hard to implement, but they matter the most exactly when you&#39;re the busiest. A marketing launch is coming, a deal has to be closed, a newborn at home, days when there&#39;s no time for a real break, when your gain has to come in minutes.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">busiest tactics minutes</div>
+        <div class="hint-letters">N S T T A H T I B T M T M E W Y T B A M L I C A D H T B C A N A H D W T N T F A R B W Y G H T C I M</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">现在，有时这些策略很难实施，但它们恰恰在你最忙的时候最重要。营销发布即将到来，一笔交易必须完成，家里有新生儿，那些没有时间真正休息的日子，当你的收获必须在几分钟内到来时。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-18">
+      <div class="chunk-head">
+        <span class="chunk-no">块 18</span>
+        <span class="chunk-size">76 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">So, there are two short recovery techniques I practice. The first one is 15 minutes of NSDR after lunch. NSDR stands for non-sleep deep rest, yoga nidra. So, you can lie down or sit comfortably if you&#39;re in an office, close your eyes, and you can play any free yoga nidra or NSDR track. YouTube has plenty of them. Pick the one you like and let that voice guide you through relaxing your body.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">NSDR yoga nidra 15 minutes</div>
+        <div class="hint-letters">S T A T S R T I P T F O I M O N A L N S F N S D R Y N S Y C L D O S C I Y I A O C Y E A Y C P A F Y N O N T Y H P O T P T O Y L A L T V G Y T R Y B</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">所以，我练习两种简短的恢复技巧。第一个是午餐后15分钟的NSDR。NSDR代表非睡眠深度休息，瑜伽睡眠。所以，你可以躺下或舒适地坐着（如果你在办公室），闭上眼睛，播放任何免费的瑜伽睡眠或NSDR音频。YouTube上有很多。选一个你喜欢的，让那个声音引导你放松身体。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-19">
+      <div class="chunk-head">
+        <span class="chunk-no">块 19</span>
+        <span class="chunk-size">83 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Now, what if you can&#39;t even have 15 minutes? It&#39;s just one of those days, then find at least five minutes to do what is known as cyclic sighing. Take a comfortable inhale, a deep one. Then take a small second one [snorts] and do a long slow exhale through the mouth and you can sigh if you want. [sighs] Do it gently and do it at least for two to five minutes and that will change your state of mind.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">cyclic sighing five minutes</div>
+        <div class="hint-letters">N W I Y C E H M I J O O T D T F A L F M T D W I K A C S T A C I A D O T T A S S O S A D A L S E T T M A Y C S I Y W S D I G A D I A L F T T F M A T W C Y S O M</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">现在，如果你连15分钟都没有呢？就是那种日子，那么至少找五分钟做所谓的循环叹息。舒适地吸气，深吸一口。然后再小吸一口[哼声]，通过嘴巴做一次长而缓慢的呼气，如果你想的话可以叹气。[叹气] 轻轻地做，至少做两到五分钟，这会改变你的心态。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-20">
+      <div class="chunk-head">
+        <span class="chunk-no">块 20</span>
+        <span class="chunk-size">64 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">So that&#39;s how you recharge to get through the day, either an app or NSDR or that cyclic sigh. Now the harder part comes when your work has wrapped up. How do you give your work a return address so it stops chasing you? You have to send it away. The hardest part of rest is this. Your work should stop following you.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">recharge return address work</div>
+        <div class="hint-letters">S T H Y R T G T T D E A A O N O T C S N T H P C W Y W H W U H D Y G Y W A R A S I S C Y Y H T S I A T H P O R I T Y W S S F Y</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">所以这就是你充电以度过一天的方式，要么用应用程序，要么NSDR，要么那个循环叹息。现在更困难的部分来了，当你的工作结束时。你如何给你的工作一个回邮地址，让它停止追逐你？你必须把它送走。休息最困难的部分是：你的工作应该停止跟随你。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-21">
+      <div class="chunk-head">
+        <span class="chunk-no">块 21</span>
+        <span class="chunk-size">80 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Cal Newport wrote a great book called Deep Work, not Deep Rest, Deep Work. But when he was a PhD student at MIT, he was super stressed. MIT does that to you. He would end every day the same way. He would update his task list, he would give it a return address. We&#39;ll talk about that. He would check his plan for the coming days, then he would close his laptop and say out loud, schedule shutdown complete.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">Cal Newport shutdown ritual</div>
+        <div class="hint-letters">C N W A G B C D W N D R D W B W H W A P S A M H W S S M D T T Y H W E E D T S W H W U H T L H W G I A R A W T A T H W C H P F T C D T H W C H L A S O L S S C</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">卡尔·纽波特写了一本很棒的书叫《深度工作》，不是深度休息，是深度工作。但当他还是麻省理工学院的博士生时，他压力超级大。麻省理工就是这样对你的。他每天都会以同样的方式结束。他会更新他的任务清单，给它一个回邮地址。我们稍后会谈到。他会检查接下来几天的计划，然后合上笔记本电脑，大声说：日程关闭完成。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-22">
+      <div class="chunk-head">
+        <span class="chunk-no">块 22</span>
+        <span class="chunk-size">59 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Sounds ridiculous sometimes, but his reasoning was that once every task had a plan, his mind no longer had to keep track of it. He still runs the same ritual even though he&#39;s now a best-selling author and a professor. So yeah, there is a way to turn things off when you&#39;re done working with them.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">ritual turn off</div>
+        <div class="hint-letters">S R S B H R W T O E T H A P H M N L H T K T O I H S R T S R E T H N A B S A A A P S Y T I A W T T T O W Y D W W T</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">有时听起来很荒谬，但他的推理是，一旦每个任务都有了计划，他的大脑就不再需要跟踪它。他仍然运行同样的仪式，尽管他现在是畅销书作家和教授。所以是的，有一种方法可以在你完成工作后关闭它们。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-23">
+      <div class="chunk-head">
+        <span class="chunk-no">块 23</span>
+        <span class="chunk-size">106 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">And the same story with Susan Wojcicki, who became the CEO of YouTube in 2014 and she ran it for nine years and helped it grow to 2 billion users a month. But she aimed to be home with her family by 6:00 p.m. for dinner every day. She told her team not to contact her between six and nine. And after her kids went to bed, she would check her email again. She used to say, limits make you a better leader. I love that line. She passed away a couple of years ago, I think, in her mid 50s. What a loss.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">Susan Wojcicki limits leader</div>
+        <div class="hint-letters">A T S S W S W W B T C O Y I A S R I F N Y A H I G T B U A M B S A T B H W H F B P M F D E D S T H T N T C H B S A N A A H K W T B S W C H E A S U T S L M Y A B L I L T L S P A A C O Y A I T I H M S W A L</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">苏珊·沃西基也是如此，她于2014年成为YouTube的CEO，执掌了九年，帮助其增长到每月20亿用户。但她目标是每天下午6点前回家与家人共进晚餐。她告诉团队不要在六点到九点之间联系她。孩子们上床睡觉后，她会再次查看邮件。她过去常说，限制让你成为更好的领导者。我喜欢这句话。她几年前去世了，我想，五十多岁。多大的损失。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-24">
+      <div class="chunk-head">
+        <span class="chunk-no">块 24</span>
+        <span class="chunk-size">62 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">But work can be a never-ending open loop for all of us. Your brain can keep holding onto it. I know enough people who got to the top fully burnt out and never spend time with their friends or their loved ones. And I always think, no success is worth climbing toward if you&#39;re standing at the top all alone.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">open loop burnt out alone</div>
+        <div class="hint-letters">B W C B A N E O L F A O U Y B C K H O I I K E P W G T T T F B O A N S T W T F O T L O A I A T N S I W C T I Y S A T T A A</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">但工作对我们所有人来说都可能是一个永无止境的开放循环。你的大脑可以一直抓住它。我认识足够多的人，他们到达顶峰时完全精疲力竭，从不与朋友或亲人共度时光。我总是想，如果你独自站在顶峰，没有成功值得攀登。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-25">
+      <div class="chunk-head">
+        <span class="chunk-no">块 25</span>
+        <span class="chunk-size">93 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Okay, so here&#39;s the key tool. Give every unfinished task a return address. In your last five minutes of work, three steps. Step one, list every open action item. Step two, write down the most smallest concrete action that can move it forward. And step three, schedule it. So you could say, tomorrow at 9:30 a.m., I&#39;m going to write the first slide of the marketing presentation. And then close your laptop and walk away. Live the rest of your life. That&#39;s what you&#39;re working for anyway.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">return address three steps</div>
+        <div class="hint-letters">O S H T K T G E U T A R A I Y L F M O W T S S O L E O A I S T W D T M S C A T C M I F A S T S I S Y C S T A A M I G T W T F S O T M P A T C Y L A W A L T R O Y L T W Y W F A</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">好的，所以这是关键工具。给每个未完成的任务一个回邮地址。在你工作的最后五分钟，三个步骤。第一步，列出每个未完成的行动项。第二步，写下能推动它前进的最小具体行动。第三步，安排它。所以你可以说，明天上午9:30，我要写营销演示的第一张幻灯片。然后合上笔记本电脑走开。过你剩下的生活。那才是你工作的目的。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-26">
+      <div class="chunk-head">
+        <span class="chunk-no">块 26</span>
+        <span class="chunk-size">90 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Now, once your unfinished tasks have a return address, your off hours become finally yours. The question is then, what do you do with them? How do you reclaim them? The problem about off hours is this. Your worst decisions about rest are made by the most tired version of you. And by the way, if you like these videos, you&#39;ll also like my newsletter. It comes out every Tuesday. One insight, one tool, one practice. I love writing it. The link is down below. It&#39;s totally free.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">off hours reclaim newsletter</div>
+        <div class="hint-letters">N O Y U T H A R A Y O H B F Y T Q I T W D Y D W T H D Y R T T P A O H I T Y W D A R A M B T M T V O Y A B T W I Y L T V Y A L M N I C O E T O I O T O P I L W I T L I D B I T F</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">现在，一旦你的未完成任务有了回邮地址，你的业余时间终于属于你了。那么问题来了，你用它做什么？你如何重新夺回它们？关于业余时间的问题是：你关于休息的最糟糕的决定是由你最疲惫的版本做出的。顺便说一句，如果你喜欢这些视频，你也会喜欢我的通讯。每周二发布。一个见解，一个工具，一个练习。我喜欢写它。链接在下面。完全免费。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-27">
+      <div class="chunk-head">
+        <span class="chunk-no">块 27</span>
+        <span class="chunk-size">52 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Haruki Murakami is one of the world&#39;s most wildly read novelists. I love his writing. His characters are always searching for lost love, identity, meaning, connection. But they rarely talk about their pain. You learn about them [clears throat] and their pain through their mundane day-to-day tasks. Beautiful writing.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">Murakami writing pain</div>
+        <div class="hint-letters">H M I O O T W M W R N I L H W H C A A S F L L I M C B T R T A T P Y L A T C T A T P T T M D T D T B W</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">村上春树是世界上读者最多的畅销小说家之一。我喜欢他的写作。他的角色总是在寻找失去的爱、身份、意义、联系。但他们很少谈论自己的痛苦。你通过他们平凡的日常任务了解他们[清嗓子]和他们的痛苦。美丽的写作。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-28">
+      <div class="chunk-head">
+        <span class="chunk-no">块 28</span>
+        <span class="chunk-size">69 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">When Haruki starts writing a novel, he decides to write it for five or six hours in the morning, and then he just turns it off. He&#39;ll do something in the afternoon. He would read a little in the evening, listen to music. He loves jazz, and goes to bed by 9 p.m. Gets up at 4 a.m. again. Repeats. For him, that&#39;s the ritual.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">Murakami ritual writing schedule</div>
+        <div class="hint-letters">W H S W A N H D T W I F F O S H I T M A T H J T I O H D S I T A H W R A L I T E L T M H L J A G T B B P M G U A A M A R F H T T R</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">当村上开始写小说时，他决定早上写五六个小时，然后就关掉。下午他会做点什么。晚上他会读一点书，听音乐。他喜欢爵士乐，晚上9点前睡觉。凌晨4点起床。重复。对他来说，这就是仪式。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-29">
+      <div class="chunk-head">
+        <span class="chunk-no">块 29</span>
+        <span class="chunk-size">62 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Now, notice what&#39;s missing from his evenings. He does not make any writing decisions in his off hours. He reclaims them. And there is a reason why this works. Researchers in Paris found that a full day of hard thinking at work or at home leaves a chemical buildup in the same part of your brain that runs self-control, PFC.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">evenings no decisions PFC</div>
+        <div class="hint-letters">N N W M F H E H D N M A W D I H O H H R T A T I A R W T W R I P F T A F D O H T A W O A H L A C B I T S P O Y B T R S C P</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">现在，注意他的晚上缺少什么。他在业余时间不做任何写作决定。他重新夺回它们。这有效是有原因的。巴黎的研究人员发现，在工作或家里进行一整天的艰苦思考会在你大脑中负责自我控制的同一部分——前额叶皮层——留下化学物质堆积。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-30">
+      <div class="chunk-head">
+        <span class="chunk-no">块 30</span>
+        <span class="chunk-size">112 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">And you may say, well, yeah, okay, thanks. He&#39;s a famous writer. He doesn&#39;t have to work 14 hours a day like I do. So sure, he can go to sleep at 9 p.m. I can&#39;t. But here&#39;s the thing. Before he was famous, Murakami ran a small jazz bar back in Tokyo. And every night, after closing the bar and cleaning up, he would come home, sit at his kitchen table and write into the hours before dawn every night. And he called them his kitchen table novels. That&#39;s how he reclaimed his off hours. His bar was his job. His writing was his reclaim.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">Murakami kitchen table novels</div>
+        <div class="hint-letters">A Y M S W Y O T H A F W H D H T W H A D L I D S S H C G T S A P M I C B H T T B H W F M R A S J B B I T A E N A C T B A C U H W C H S A H K T A W I T H B D E N A H C T H K T N T H H R H O H H B W H J H W W H R</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">你可能会说，好吧，谢谢。他是个著名作家。他不必像我一样每天工作14小时。所以当然，他可以晚上9点睡觉。我不行。但事情是这样的。在他出名之前，村上在东京经营一家小爵士酒吧。每天晚上，关店打扫后，他会回家，坐在厨房餐桌旁，写作到黎明前的几个小时。他称之为他的厨房餐桌小说。这就是他重新夺回业余时间的方式。他的酒吧是他的工作。他的写作是他的夺回。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-31">
+      <div class="chunk-head">
+        <span class="chunk-no">块 31</span>
+        <span class="chunk-size">123 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">And sure, we talked about the wartime situation, right? The marketing presentation or a product launch or a baby. And your off hours in those kind of situations might just be 15 minutes long. But you can reclaim those 15 minutes too. Here&#39;s what I do. Pick from three activities. One, calm. Something that calms your mind and body, a walk or a shower, even a warm blanket and hot chocolate, whatever works for you. Two, create. Something that takes your full attention, guitar, drawing, cooking. And three, connect. Someone you can relax with, someone you can spend time with and enjoy it. Or if your day was full of people, choose to connect with yourself through silence, introspection. That works too.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">three activities calm create connect</div>
+        <div class="hint-letters">A S W T A T W S R T M P O A P L O A B A Y O H I T K O S M J B M L B Y C R T M T H W I D P F T A O C S T C Y M A B A W O A S E A W B A H C W W F Y T C S T T Y F A G D C A T C S Y C R W S Y C S T W A E I O I Y D W F O P C T C W Y T S I T W T</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">当然，我们谈到了战时情况，对吧？营销演示或产品发布或婴儿。在那种情况下，你的业余时间可能只有15分钟。但你也可以夺回那15分钟。这是我做的。从三项活动中选择。第一，平静。能让你身心平静的事情，散步或洗澡，甚至一条温暖的毯子和热巧克力，任何适合你的。第二，创造。需要你全神贯注的事情，吉他、绘画、烹饪。第三，连接。你可以与之放松的人，你可以与之共度时光并享受的人。或者如果你的一天充满了人，选择通过沉默、内省与自己连接。那也行。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-32">
+      <div class="chunk-head">
+        <span class="chunk-no">块 32</span>
+        <span class="chunk-size">35 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">So those are the three Rs, recharge, return, and reclaim. Three moments in every day where you can restore. But there&#39;s one thing that we all have to learn, how to release the grip.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">three Rs release grip</div>
+        <div class="hint-letters">S T A T T R R R A R T M I E D W Y C R B T O T T W A H T L H T R T G</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">所以这就是三个R：充电、回归和夺回。每天三个你可以恢复的时刻。但有一件事我们都必须学会：如何松开紧握。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-33">
+      <div class="chunk-head">
+        <span class="chunk-no">块 33</span>
+        <span class="chunk-size">95 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Years ago, I learned something that changed my life forever. I was sitting on a cold stone floor in a monastery somewhere in North India. I was a teenager. I was training to be a monk. And it was one of those dark times when self-doubt takes over. You know, it grips you so hard. I had not eaten for days. And of course, I had no money, no career, no identity. I had run away from home carrying deep traumas and shame and a long list of failures. So I was completely lost.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">monastery self-doubt lost</div>
+        <div class="hint-letters">Y A I L S T C M L F I W S O A C S F I A M S I N I I W A T I W T T B A M A I W O O T D T W S D T O Y K I G Y S H I H N E F D A O C I H N M N C N I I H R A F H C D T A S A A L L O F S I W C L</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">多年前，我学到了一些永远改变我生活的东西。我坐在北印度某处修道院的冰冷石地上。我当时是个青少年。我在训练成为僧侣。那是自我怀疑占据上风的黑暗时期之一。你知道，它紧紧抓住你。我已经几天没吃东西了。当然，我没有钱，没有事业，没有身份。我离家出走，带着深深的创伤、羞耻和一长串的失败。所以我完全迷失了。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-34">
+      <div class="chunk-head">
+        <span class="chunk-no">块 34</span>
+        <span class="chunk-size">132 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">So one day I asked my senior monk and I said, why do I still feel this pain? When will it end? And he didn&#39;t speak. He smiled softly and pointed to a wooden pole in the courtyard. And uh [clears throat] then he told me this strange little story. And he said, there was a villager who held on to a pole just like that one. So tightly that his knuckles would turn white. And he would cry out like somebody please, please help me. This pole won&#39;t let me go. And the whole village would laugh at him because of course the pole wasn&#39;t holding on to anything. It was just so silly. That was it. That was the story. Then the senior monk just walked away.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">senior monk pole story</div>
+        <div class="hint-letters">S O D I A M S M A I S W D I S F T P W W I E A H D S H S S A P T A W P I T C A U C T T H T M T S L S A H S T W A V W H O T A P J L T O S T T H K W T W A H W C O L S P P H M T P W L M G A T W V W L A H B O C T P W H O T A I W J S S T W I T W T S T T S M J W A</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">所以有一天我问我的师兄，我说，为什么我仍然感到这种痛苦？它什么时候会结束？他没有说话。他轻轻地笑了笑，指着庭院里的一根木杆。然后[清嗓子]他给我讲了这个奇怪的小故事。他说，有一个村民抓住一根就像那样的杆子。抓得那么紧，指关节都发白了。他会大喊，求求你们，帮帮我。这根杆子不放我走。整个村子都会嘲笑他，因为当然杆子并没有抓住任何东西。真是太傻了。就这样。这就是那个故事。然后师兄就走开了。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-35">
+      <div class="chunk-head">
+        <span class="chunk-no">块 35</span>
+        <span class="chunk-size">123 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">And I was like seriously? That&#39;s it? That&#39;s the whole story? But over time it dawned on me that I was that villager in that story. We&#39;re all that villager. We all hold on to that pole. And then blame the pole for not letting us go. Holding on to our work, our deadlines, our fears, our anxieties, that person who didn&#39;t love us back, the stories that remind us we are not enough. All of it. But you know, we&#39;re the ones gripping. You can stand next to the pole. You can even hold it when you need to. But you can also open your hands, let go and walk away. Thank you. And I love you.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">we are villager let go</div>
+        <div class="hint-letters">A I W L S T I T T W S B O T I D O M T I W T V I T S W A T V W A H O T T P A T B T P F N L U G H O T O W O D O F O A T P W D L U B T S T R U W A N E A O I B Y K W T O G Y C S N T T P Y C E H I W Y N T B Y C A O Y H L G A W A T Y A I L Y</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我当时想，真的吗？就这样？这就是整个故事？但随着时间的推移，我明白了我就是那个故事中的村民。我们都是那个村民。我们都抓住那根杆子。然后责怪杆子不放我们走。抓住我们的工作、我们的截止日期、我们的恐惧、我们的焦虑、那个不爱我们的人、那些提醒我们不够好的故事。所有这一切。但你知道，我们是抓住的人。你可以站在杆子旁边。你甚至可以在需要时抓住它。但你也可以张开双手，放手，走开。谢谢。我爱你。</div>
+      </details>
+      
+    </article>
+    
+  </section>
+
+  <!-- ── 逐块复习表 ── -->
+  <section class="card" id="review">
+    <h2>🗓 逐块复习表</h2>
+    <p class="hint-line">块 1…背完后，在以下间隔日复习（间隔：D+1 / D+2 / D+4 / D+7 / D+15）。</p>
+    <div class="table-scroll">
+      <table class="review-table">
+        <thead>
+          <tr>
+            <th>块</th><th>背诵日</th>
+            <th>复习 D+1</th><th>复习 D+2</th><th>复习 D+4</th><th>复习 D+7</th><th>复习 D+15</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            <td>块 1</td>
+            <td>第1天<span class="lbl">2026-11-25 周三</span></td>
+            
+            <td>2026-11-26<span class="lbl">第2天</span></td>
+            
+            <td>2026-11-27<span class="lbl">第3天</span></td>
+            
+            <td>2026-11-29<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-10<span class="lbl">第16天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 2</td>
+            <td>第1天<span class="lbl">2026-11-25 周三</span></td>
+            
+            <td>2026-11-26<span class="lbl">第2天</span></td>
+            
+            <td>2026-11-27<span class="lbl">第3天</span></td>
+            
+            <td>2026-11-29<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-10<span class="lbl">第16天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 3</td>
+            <td>第1天<span class="lbl">2026-11-25 周三</span></td>
+            
+            <td>2026-11-26<span class="lbl">第2天</span></td>
+            
+            <td>2026-11-27<span class="lbl">第3天</span></td>
+            
+            <td>2026-11-29<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-10<span class="lbl">第16天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 4</td>
+            <td>第1天<span class="lbl">2026-11-25 周三</span></td>
+            
+            <td>2026-11-26<span class="lbl">第2天</span></td>
+            
+            <td>2026-11-27<span class="lbl">第3天</span></td>
+            
+            <td>2026-11-29<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-10<span class="lbl">第16天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 5</td>
+            <td>第2天<span class="lbl">2026-11-26 周四</span></td>
+            
+            <td>2026-11-27<span class="lbl">第3天</span></td>
+            
+            <td>2026-11-28<span class="lbl">第4天</span></td>
+            
+            <td>2026-11-30<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-11<span class="lbl">第17天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 6</td>
+            <td>第2天<span class="lbl">2026-11-26 周四</span></td>
+            
+            <td>2026-11-27<span class="lbl">第3天</span></td>
+            
+            <td>2026-11-28<span class="lbl">第4天</span></td>
+            
+            <td>2026-11-30<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-11<span class="lbl">第17天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 7</td>
+            <td>第2天<span class="lbl">2026-11-26 周四</span></td>
+            
+            <td>2026-11-27<span class="lbl">第3天</span></td>
+            
+            <td>2026-11-28<span class="lbl">第4天</span></td>
+            
+            <td>2026-11-30<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-11<span class="lbl">第17天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 8</td>
+            <td>第2天<span class="lbl">2026-11-26 周四</span></td>
+            
+            <td>2026-11-27<span class="lbl">第3天</span></td>
+            
+            <td>2026-11-28<span class="lbl">第4天</span></td>
+            
+            <td>2026-11-30<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-11<span class="lbl">第17天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 9</td>
+            <td>第3天<span class="lbl">2026-11-27 周五</span></td>
+            
+            <td>2026-11-28<span class="lbl">第4天</span></td>
+            
+            <td>2026-11-29<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-01<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-12<span class="lbl">第18天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 10</td>
+            <td>第3天<span class="lbl">2026-11-27 周五</span></td>
+            
+            <td>2026-11-28<span class="lbl">第4天</span></td>
+            
+            <td>2026-11-29<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-01<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-12<span class="lbl">第18天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 11</td>
+            <td>第3天<span class="lbl">2026-11-27 周五</span></td>
+            
+            <td>2026-11-28<span class="lbl">第4天</span></td>
+            
+            <td>2026-11-29<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-01<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-12<span class="lbl">第18天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 12</td>
+            <td>第3天<span class="lbl">2026-11-27 周五</span></td>
+            
+            <td>2026-11-28<span class="lbl">第4天</span></td>
+            
+            <td>2026-11-29<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-01<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-12<span class="lbl">第18天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 13</td>
+            <td>第4天<span class="lbl">2026-11-28 周六</span></td>
+            
+            <td>2026-11-29<span class="lbl">第5天</span></td>
+            
+            <td>2026-11-30<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-05<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-13<span class="lbl">第19天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 14</td>
+            <td>第4天<span class="lbl">2026-11-28 周六</span></td>
+            
+            <td>2026-11-29<span class="lbl">第5天</span></td>
+            
+            <td>2026-11-30<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-05<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-13<span class="lbl">第19天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 15</td>
+            <td>第4天<span class="lbl">2026-11-28 周六</span></td>
+            
+            <td>2026-11-29<span class="lbl">第5天</span></td>
+            
+            <td>2026-11-30<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-05<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-13<span class="lbl">第19天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 16</td>
+            <td>第4天<span class="lbl">2026-11-28 周六</span></td>
+            
+            <td>2026-11-29<span class="lbl">第5天</span></td>
+            
+            <td>2026-11-30<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-05<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-13<span class="lbl">第19天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 17</td>
+            <td>第5天<span class="lbl">2026-11-29 周日</span></td>
+            
+            <td>2026-11-30<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-01<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-06<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第20天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 18</td>
+            <td>第5天<span class="lbl">2026-11-29 周日</span></td>
+            
+            <td>2026-11-30<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-01<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-06<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第20天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 19</td>
+            <td>第5天<span class="lbl">2026-11-29 周日</span></td>
+            
+            <td>2026-11-30<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-01<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-06<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第20天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 20</td>
+            <td>第5天<span class="lbl">2026-11-29 周日</span></td>
+            
+            <td>2026-11-30<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-01<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-06<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第20天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 21</td>
+            <td>第6天<span class="lbl">2026-11-30 周一</span></td>
+            
+            <td>2026-12-01<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-07<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第21天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 22</td>
+            <td>第6天<span class="lbl">2026-11-30 周一</span></td>
+            
+            <td>2026-12-01<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-07<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第21天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 23</td>
+            <td>第6天<span class="lbl">2026-11-30 周一</span></td>
+            
+            <td>2026-12-01<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-07<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第21天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 24</td>
+            <td>第6天<span class="lbl">2026-11-30 周一</span></td>
+            
+            <td>2026-12-01<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-07<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第21天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 25</td>
+            <td>第7天<span class="lbl">2026-12-01 周二</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-05<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-08<span class="lbl">第14天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第22天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 26</td>
+            <td>第7天<span class="lbl">2026-12-01 周二</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-05<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-08<span class="lbl">第14天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第22天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 27</td>
+            <td>第7天<span class="lbl">2026-12-01 周二</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-05<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-08<span class="lbl">第14天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第22天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 28</td>
+            <td>第7天<span class="lbl">2026-12-01 周二</span></td>
+            
+            <td>2026-12-02<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-05<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-08<span class="lbl">第14天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第22天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 29</td>
+            <td>第8天<span class="lbl">2026-12-02 周三</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-06<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-09<span class="lbl">第15天</span></td>
+            
+            <td>2026-12-17<span class="lbl">第23天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 30</td>
+            <td>第8天<span class="lbl">2026-12-02 周三</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-06<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-09<span class="lbl">第15天</span></td>
+            
+            <td>2026-12-17<span class="lbl">第23天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 31</td>
+            <td>第8天<span class="lbl">2026-12-02 周三</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-06<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-09<span class="lbl">第15天</span></td>
+            
+            <td>2026-12-17<span class="lbl">第23天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 32</td>
+            <td>第8天<span class="lbl">2026-12-02 周三</span></td>
+            
+            <td>2026-12-03<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-06<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-09<span class="lbl">第15天</span></td>
+            
+            <td>2026-12-17<span class="lbl">第23天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 33</td>
+            <td>第9天<span class="lbl">2026-12-03 周四</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-05<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-07<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-10<span class="lbl">第16天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第24天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 34</td>
+            <td>第9天<span class="lbl">2026-12-03 周四</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-05<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-07<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-10<span class="lbl">第16天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第24天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 35</td>
+            <td>第9天<span class="lbl">2026-12-03 周四</span></td>
+            
+            <td>2026-12-04<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-05<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-07<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-10<span class="lbl">第16天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第24天</span></td>
+            
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ── 每日打卡清单 ── -->
+  <section class="card" id="daily">
+    <h2>✅ 每日打卡清单</h2>
+    <p class="hint-line">点一下块号打卡完成，进度自动保存到本机。每天「新背」若干块 + 复习之前背过的块。</p>
+    <div class="cpd-row">
+      <label>每天新背</label>
+      <select id="cpd-select" onchange="setCpd(this.value)">
+        
+        <option value="1" >1 块</option>
+        
+        <option value="2" >2 块</option>
+        
+        <option value="3" >3 块</option>
+        
+        <option value="4" selected>4 块</option>
+        
+        <option value="5" >5 块</option>
+        
+        <option value="6" >6 块</option>
+        
+      </select>
+      <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
+      <span id="progress-text">0/0</span>
+    </div>
+    <div id="daily-list"></div>
+  </section>
+
+  <div class="footer">智读 · 背诵 · 意群分块 + 艾宾浩斯复习 · 学习进度保存在本机浏览器<br>
+    <a href="/recite/_English__auto-generated___3_Things_To_Do_Instead_of_Wasting_Your_Free_Time__DownSub_com_?force=1" style="color:#9ab5ad; text-decoration:underline;">♻️ 重新生成</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var CFG = {
+    materialId: "_English__auto-generated___3_Things_To_Do_Instead_of_Wasting_Your_Free_Time__DownSub_com_",
+    chunkCount: 35,
+    startDate: "2026-11-25",
+    intervals: [1, 2, 4, 7, 15],
+    defaultCpd: 4
+  };
+  var WEEKDAYS = ["周日","周一","周二","周三","周四","周五","周六"];
+
+  function parseISO(s){ var p=s.split("-"); return new Date(+p[0],+p[1]-1,+p[2]); }
+  function addDays(d,n){ var r=new Date(d); r.setDate(r.getDate()+n); return r; }
+  function iso(d){ return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2); }
+  function fmt(d){ return (d.getMonth()+1)+"月"+d.getDate()+"日"; }
+
+  function buildSchedule(cpd){
+    var perChunk=[], maxDay=0, i, day;
+    for(i=0;i<CFG.chunkCount;i++){
+      var learnDay=Math.floor(i/cpd)+1;
+      var reviewDays=CFG.intervals.map(function(d){return learnDay+d;});
+      maxDay=Math.max(maxDay, learnDay, reviewDays[reviewDays.length-1]);
+      perChunk.push({index:i+1, learnDay:learnDay, reviewDays:reviewDays});
+    }
+    var daily=[];
+    for(day=1;day<=maxDay;day++){
+      daily.push({
+        day:day,
+        learn: perChunk.filter(function(c){return c.learnDay===day;}).map(function(c){return c.index;}),
+        review: perChunk.filter(function(c){return c.reviewDays.indexOf(day)!==-1;}).map(function(c){return c.index;})
+      });
+    }
+    return {perChunk:perChunk, daily:daily, totalDays:maxDay};
+  }
+
+  function storageKey(cpd){ return "recite-"+CFG.materialId+"-cpd"+cpd; }
+  function loadChecks(cpd){
+    try{ return new Set(JSON.parse(localStorage.getItem(storageKey(cpd))||"[]")); }
+    catch(e){ return new Set(); }
+  }
+  function saveChecks(cpd,set){ localStorage.setItem(storageKey(cpd), JSON.stringify(Array.from(set))); }
+  function chipKey(day,idx,type){ return day+":"+idx+":"+type; }
+
+  function todayIndex(){
+    var diff = new Date(new Date().getFullYear(), new Date().getMonth(), new Date().getDate()) - parseISO(CFG.startDate);
+    return Math.floor(diff/86400000)+1;
+  }
+
+  function renderDaily(cpd){
+    var data=buildSchedule(cpd), checks=loadChecks(cpd);
+    var list=document.getElementById("daily-list");
+    list.innerHTML="";
+    var total=0, done=0, today=todayIndex();
+
+    data.daily.forEach(function(dp){
+      var card=document.createElement("div");
+      card.className="day-card"+(dp.day===today?" today":"");
+      var date=addDays(parseISO(CFG.startDate), dp.day-1);
+
+      var head=document.createElement("div");
+      head.className="day-head";
+      var no=document.createElement("span"); no.className="day-no"; no.textContent="第 "+dp.day+" 天";
+      var dt=document.createElement("span"); dt.className="day-date"; dt.textContent=fmt(date)+" "+WEEKDAYS[date.getDay()];
+      head.appendChild(no); head.appendChild(dt);
+      card.appendChild(head);
+
+      function addRow(label,cls,indices,type){
+        var row=document.createElement("div");
+        row.className="day-row";
+        var lab=document.createElement("span"); lab.className="row-label "+cls; lab.textContent=label;
+        row.appendChild(lab);
+        if(!indices.length){
+          var e=document.createElement("span"); e.className="empty-day"; e.textContent="今日无"+label;
+          row.appendChild(e);
+        } else {
+          indices.forEach(function(idx){
+            var key=chipKey(dp.day,idx,type), checked=checks.has(key);
+            total++;
+            if(checked) done++;
+            var chip=document.createElement("button");
+            chip.className="chip "+cls+(checked?" on":"");
+            chip.textContent="块 "+idx;
+            chip.onclick=function(){
+              if(checks.has(key)) checks.delete(key); else checks.add(key);
+              saveChecks(cpd,checks);
+              renderDaily(cpd);
+            };
+            row.appendChild(chip);
+          });
+        }
+        card.appendChild(row);
+      }
+
+      addRow("新背","new",dp.learn,"new");
+      addRow("复习","review",dp.review,"review");
+      list.appendChild(card);
+    });
+
+    var fill=document.getElementById("progress-fill");
+    fill.style.width = total? (done/total*100)+"%" : "0%";
+    document.getElementById("progress-text").textContent=done+"/"+total;
+  }
+
+  window.setCpd=function(v){ renderDaily(parseInt(v,10)||2); };
+  renderDaily(CFG.defaultCpd);
+})();
+
+function toggleBlank(btn){
+  var card=btn.closest(".chunk");
+  card.classList.toggle("blanked");
+  btn.textContent = card.classList.contains("blanked") ? "👀 显示原文" : "🙈 遮住自测";
+}
+</script>
+<script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); }); }
+</script>
+</body>
+</html>
