@@ -1,0 +1,289 @@
+{
+  "meta": {
+    "language": "en",
+    "source_type": "article",
+    "title": "[English (auto-generated)] US billionaire investing magnate Warren Buffett dies aged 96  BBC News [D",
+    "truncated": false
+  },
+  "spoken_summary": {
+    "summary_zh": "沃伦·巴菲特去世，享年96岁，其公司伯克希尔·哈撒韦宣布了这一消息。\n他不仅是传奇投资者，还是“捐赠誓言”的联合创始人，承诺捐出至少一半财富。\n他让投资变得简单易懂，核心理念是“买好生意、了解风险、合理价格、长期持有”。\n他生活简朴，1958年买的房子一直住着，并公开主张对富人增税。\n他希望通过教育他人来被铭记，自称“老师”。",
+    "summary_en": "Warren Buffett, billionaire investor and philanthropist, died at 96, announced by Berkshire Hathaway.\nHe co-founded the Giving Pledge, committing to give at least half his wealth to charity.\nHe simplified investing for ordinary people with his motto: buy a good business, understand it, pay a fair price, and give it time.\nHe lived modestly in the same Omaha house since 1958 and advocated for higher taxes on the wealthy.\nHe wished to be remembered as a teacher, emphasizing accessibility and demystifying business.",
+    "script_zh": [
+      "今晚的新闻：美国亿万富翁、投资家沃伦·巴菲特去世，享年96岁。他创立的伯克希尔·哈撒韦公司宣布了这一消息。巴菲特不仅是投资传奇，更是慈善先锋，他联合发起了“捐赠誓言”，承诺捐出至少一半财富。",
+      "巴菲特让投资变得简单。他的座右铭是：买好生意，了解风险，合理价格，然后长期持有。他把投资变成了耐心的艺术，让从未买过股票的人也能理解。",
+      "他生活简朴，1958年在奥马哈买的房子一直住到现在。他公开主张对富人增税，说自己缴的税率比办公室的同事还低。他捐出了数百亿美元，认为孩子应该得到足够的钱，但不能多到让他们无所事事。",
+      "巴菲特曾说，他希望被记住为一名老师。他每年在奥马哈回答股东提问，用平实的语言解释复杂的投资原理，让商业世界不再遥不可及。",
+      "他的遗产不仅是财富，更是智慧与谦逊。他连接了普通人与投资世界，直到最后。我们怀念他，也思考：什么才是真正的成功？"
+    ],
+    "script_en": [
+      "Breaking news tonight: American billionaire and investor Warren Buffett has died at the age of 96. His company, Berkshire Hathaway, announced his passing. Buffett was not only a legendary investor but also a philanthropic pioneer, co-founding the Giving Pledge, where wealthy individuals commit to giving at least half their wealth to charity.",
+      "Buffett made investing simple. His motto was: buy a good business, know what could go wrong, understand the business, pay a fair price, and then give it time. He turned investing into an art of patience, making it accessible to people who had never bought a share in their lives.",
+      "He lived modestly, staying in the same house in Omaha he bought in 1958. He publicly advocated for higher taxes on the rich, pointing out that he paid a lower tax rate than many in his office. He gave away tens of billions, believing children should have enough but not too much.",
+      "Buffett once said he would like to be remembered as a teacher. Every year in Omaha, he answered questions in plain language, demystifying the world of business and investment for ordinary people.",
+      "His legacy is not just wealth, but wisdom and humility. He connected ordinary people with the world of investing right up to the end. As we remember him, we might ask ourselves: what does true success look like?"
+    ]
+  },
+  "deconstruction": {
+    "overview": "这是一篇BBC新闻的现场报道，采用主持人引入、记者连线解读的结构。全文以巴菲特去世为新闻由头，通过记者叙述回顾其生平、投资理念、慈善事业和个人品质，并穿插主持人提问，形成互动。风格口语化、叙事性强，注重用具体细节和引语塑造人物，突出其谦逊、亲民和智慧的形象。",
+    "sections": [
+      {
+        "title": "新闻导语",
+        "role": "引入",
+        "argument": "巴菲特去世，享年96岁，其公司宣布消息。",
+        "evidence": "伯克希尔·哈撒韦公司公告；他去年刚卸任；他是捐赠誓言联合创始人。",
+        "technique": "直接陈述新闻事实，突出关键信息（年龄、公司、慈善）。"
+      },
+      {
+        "title": "记者点评：传奇投资者与慈善家",
+        "role": "提出论点",
+        "argument": "巴菲特是备受爱戴的投资者，将财富与温暖结合，使投资通俗化。",
+        "evidence": "他的座右铭：“买好生意，了解风险，合理价格，长期持有”；他让从未买过股票的人理解投资。",
+        "technique": "引用原话，概括核心观点，使用对比（财富与温暖）。"
+      },
+      {
+        "title": "早年经历与商业头脑",
+        "role": "例证",
+        "argument": "巴菲特的商业才能从小显现。",
+        "evidence": "小时候骑自行车送报纸，把自行车价格列为商业支出。",
+        "technique": "讲故事，用具体轶事说明其商业头脑。"
+      },
+      {
+        "title": "商业帝国与“奥马哈先知”形象",
+        "role": "论证",
+        "argument": "他将伯克希尔从纺织厂发展为涵盖铁路、冰淇淋等业务的帝国，并塑造了摇滚明星般的亲民形象。",
+        "evidence": "每年春天人们到奥马哈听他和他已故搭档查理·芒格回答问题；他用简单语言解释投资原则。",
+        "technique": "列举业务范围，使用比喻（摇滚明星），描述场景。"
+      },
+      {
+        "title": "简朴生活与税收观点",
+        "role": "转折",
+        "argument": "尽管富有，他生活简朴，并主张对富人增税。",
+        "evidence": "1958年买的房子一直住着，说“冬暖夏凉，找不到更好的房子”；指出自己税率比办公室同事低。",
+        "technique": "引用原话，对比（亿万富翁与简朴生活），突出其独特性。"
+      },
+      {
+        "title": "慈善事业与遗产",
+        "role": "例证",
+        "argument": "他捐出大部分财富，对子女有独特安排，希望被铭记为老师。",
+        "evidence": "捐赠数百亿美元；说子女将得到足够但不会多到无所事事；希望被记住为老师。",
+        "technique": "引用原话，强调其价值观。"
+      },
+      {
+        "title": "主持人提问：与当代亿万富翁的对比",
+        "role": "转折",
+        "argument": "巴菲特在税收和慈善上的立场与一些当代亿万富翁不同。",
+        "evidence": "加州富人税未通过；他明确表示应多缴税；政治家对此有争议。",
+        "technique": "设问，对比，突出其罕见性。"
+      },
+      {
+        "title": "记者回应：人性与谦逊",
+        "role": "结论",
+        "argument": "巴菲特的伟大在于人性、谦逊和使商业世界通俗化。",
+        "evidence": "他回答普通人问题，用简单语言，让投资不再可怕；年轻人带孩子来听。",
+        "technique": "总结性评价，排比（人性、谦逊、通俗化），强调其亲民性。"
+      }
+    ],
+    "writing_techniques": [
+      {
+        "name": "引用原话",
+        "example": "He said, \"I'm warm in the winter. I'm cool in the summer. I couldn't think of a better house.\"",
+        "effect": "生动展现人物性格，增强真实感和感染力。"
+      },
+      {
+        "name": "对比",
+        "example": "even after he became one of the most richest people in the world, he stayed in the same house that he bought in Omaha, Nebraska in 1958.",
+        "effect": "突出其简朴与独特，强化人物形象。"
+      },
+      {
+        "name": "讲故事",
+        "example": "He delivered newspapers as a boy on a bicycle. And he added the price that he paid for the bicycle as business expenses.",
+        "effect": "用轶事说明其商业头脑，使叙述生动有趣。"
+      },
+      {
+        "name": "设问",
+        "example": "How did he respond to this new wave if you like?",
+        "effect": "引导听众思考，自然过渡到下一话题。"
+      },
+      {
+        "name": "排比",
+        "example": "demystifying the world of business demystifying the world of investment",
+        "effect": "增强语势，强调其使商业和投资通俗化的贡献。"
+      },
+      {
+        "name": "使用比喻",
+        "example": "he developed a kind of a rockstar persona",
+        "effect": "形象地表现其受欢迎程度和影响力。"
+      }
+    ]
+  },
+  "practical_application": {
+    "actionable_skills": [
+      {
+        "skill": "用简单语言解释复杂概念",
+        "how_to_apply": "将专业术语转化为日常比喻，用短句和具体例子说明。",
+        "example": "像巴菲特解释投资：“买好生意，了解风险，合理价格，长期持有。”"
+      },
+      {
+        "skill": "用故事塑造人物形象",
+        "how_to_apply": "选取人物早年或生活中的小故事，突出其性格特点。",
+        "example": "讲巴菲特小时候送报纸把自行车列为商业支出，展现其商业头脑。"
+      },
+      {
+        "skill": "引用原话增强说服力",
+        "how_to_apply": "直接引用人物关键言论，让读者感受其价值观。",
+        "example": "引用巴菲特：“我希望被记住为一名老师。”"
+      },
+      {
+        "skill": "通过对比突出特点",
+        "how_to_apply": "将人物与同类或常理对比，强调其独特之处。",
+        "example": "对比其他亿万富翁的豪宅与巴菲特1958年的老房子。"
+      }
+    ],
+    "thinking_models": [
+      {
+        "model": "价值投资思维",
+        "explanation": "关注资产内在价值，而非短期价格波动，强调耐心和理性。",
+        "how_to_use": "在投资或决策时，评估事物长期价值，忽略短期噪音。"
+      },
+      {
+        "model": "简约生活哲学",
+        "explanation": "物质简朴，精神富足，将资源用于更有意义的事。",
+        "how_to_use": "审视消费习惯，区分需要和想要，将节省的资源投入成长或慈善。"
+      },
+      {
+        "model": "利他主义与财富观",
+        "explanation": "财富取之于社会，用之于社会，主张公平税收和慈善捐赠。",
+        "how_to_use": "在积累财富的同时，规划慈善捐赠，支持社会公平。"
+      },
+      {
+        "model": "教育者心态",
+        "explanation": "以传授知识为己任，用通俗方式帮助他人理解复杂世界。",
+        "how_to_use": "在专业领域内，主动分享知识，用简单语言解释专业概念。"
+      }
+    ]
+  },
+  "golden_words": {
+    "golden_sentences": [
+      {
+        "sentence": "He combined wealth and warmth and this is a very rare feat in today's world.",
+        "why_good": "用“wealth and warmth”押头韵，简洁对比，突出其独特品质。",
+        "chinese_meaning": "他将财富与温暖结合，这在当今世界是罕见的。"
+      },
+      {
+        "sentence": "His motto was buy a good business, know what could go wrong, understand the business, pay a fair price, and then give it time.",
+        "why_good": "排比句式，清晰概括投资原则，易于记忆。",
+        "chinese_meaning": "他的座右铭是：买好生意，了解风险，理解业务，支付合理价格，然后给它时间。"
+      },
+      {
+        "sentence": "He made investment out of patience.",
+        "why_good": "简短有力，将投资与耐心等同，观点鲜明。",
+        "chinese_meaning": "他把投资变成了耐心的艺术。"
+      },
+      {
+        "sentence": "I'm warm in the winter. I'm cool in the summer. I couldn't think of a better house.",
+        "why_good": "口语化表达，朴实无华，展现其知足常乐。",
+        "chinese_meaning": "冬天暖和，夏天凉快，我想不出更好的房子了。"
+      },
+      {
+        "sentence": "He said his children will have enough but not too much that they don't want to do anything.",
+        "why_good": "用“enough but not too much”表达平衡的财富观，富有哲理。",
+        "chinese_meaning": "他说孩子们将得到足够的钱，但不会多到让他们无所事事。"
+      },
+      {
+        "sentence": "I'd like to be remembered as a teacher.",
+        "why_good": "简单直接，体现其谦逊和奉献精神。",
+        "chinese_meaning": "我希望被记住为一名老师。"
+      },
+      {
+        "sentence": "He made that more understandable and he made it more accessible and less intimidating.",
+        "why_good": "排比结构，强调其使投资通俗化的贡献。",
+        "chinese_meaning": "他让投资更易懂、更可及、更不可怕。"
+      },
+      {
+        "sentence": "His approachability and the fact that he made that much more accessible is something that he'll always be remembered for.",
+        "why_good": "总结性评价，突出其亲民特质。",
+        "chinese_meaning": "他的平易近人以及他让投资更可及，将永远被铭记。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "philanthropist",
+        "context_sentence": "The billionaire American businessman and philanthropist Warren Buffett has died at the age of 96.",
+        "difficulty": "★★☆",
+        "chinese_note": "慈善家；指捐赠财富帮助他人的人。"
+      },
+      {
+        "word": "acumen",
+        "context_sentence": "if you really wanted to understand where Warren Buffett got his business acumen from, go back to where he started.",
+        "difficulty": "★★★",
+        "chinese_note": "敏锐的洞察力，商业头脑；常用于描述商业或专业领域的精明。"
+      },
+      {
+        "word": "demystify",
+        "context_sentence": "demystifying the world of business demystifying the world of investment",
+        "difficulty": "★★★",
+        "chinese_note": "使…通俗易懂，揭开…的神秘面纱；用于解释复杂事物。"
+      },
+      {
+        "word": "parapet",
+        "context_sentence": "putting his head above the parapet and calling for that",
+        "difficulty": "★★★",
+        "chinese_note": "原意是女儿墙，此处比喻“挺身而出，公开表态”。"
+      },
+      {
+        "word": "contentious",
+        "context_sentence": "this is a very controversial point because politicians who do say that about taxing the rich are almost not dismissed but almost characterized as you know to the far left.",
+        "difficulty": "★★☆",
+        "chinese_note": "有争议的；常用于描述话题或观点引发争论。"
+      },
+      {
+        "word": "persona",
+        "context_sentence": "he developed a kind of a rockstar persona",
+        "difficulty": "★★☆",
+        "chinese_note": "形象，人设；指公众所看到的人物形象。"
+      },
+      {
+        "word": "tribute",
+        "context_sentence": "there's so many tributes, not just from the business giants that he's worked with, but from regular people as well",
+        "difficulty": "★★☆",
+        "chinese_note": "致敬，悼念；常指对逝者的赞扬。"
+      },
+      {
+        "word": "legacy",
+        "context_sentence": "an incredible legacy and uh we will be getting those reactions and tributes as they pour in.",
+        "difficulty": "★★☆",
+        "chinese_note": "遗产，遗留物；常指精神或物质上的传承。"
+      },
+      {
+        "word": "approachability",
+        "context_sentence": "his approachability and the fact that he made that much more accessible is something that he'll always be remembered for.",
+        "difficulty": "★★☆",
+        "chinese_note": "平易近人，可接近性；形容人容易交谈。"
+      },
+      {
+        "word": "intimidating",
+        "context_sentence": "he made it more accessible and less intimidating.",
+        "difficulty": "★★☆",
+        "chinese_note": "令人胆怯的，吓人的；形容事物让人感到害怕或难以接近。"
+      },
+      {
+        "word": "feat",
+        "context_sentence": "He combined wealth and warmth and this is a very rare feat in today's world.",
+        "difficulty": "★★☆",
+        "chinese_note": "功绩，壮举；指需要技巧或勇气才能完成的成就。"
+      },
+      {
+        "word": "motto",
+        "context_sentence": "his motto was buy a good business, know what could go wrong, understand the business, pay a fair price, and then give it time.",
+        "difficulty": "★☆☆",
+        "chinese_note": "座右铭，格言；指指导行为的简短语句。"
+      }
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 2664,
+    "completion_tokens": 4010,
+    "total_tokens": 6674,
+    "cost_cny": 0.010684
+  }
+}
