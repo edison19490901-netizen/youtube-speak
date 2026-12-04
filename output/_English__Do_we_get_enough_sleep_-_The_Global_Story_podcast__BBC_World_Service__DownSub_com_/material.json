@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "material_id": "_English__Do_we_get_enough_sleep_-_The_Global_Story_podcast__BBC_World_Service__DownSub_com_",
+    "title": "[English] Do we get enough sleep - The Global Story podcast, BBC World Service [DownSub.com]",
+    "language": "en",
+    "source_type": "article",
+    "truncated": false,
+    "created": "2026-12-04"
+  },
+  "material": {
+    "title_suggested": "[English] Do we get enough sleep - The Global Story podcast, BBC World Service [DownSub.com]",
+    "language": "en",
+    "advice": "This material is a conversational podcast with many long, spoken sentences and interruptions, so watch out for chunks with multiple clauses (e.g., chunk 6, 19, 26) — split them into smaller breath groups when reciting. Use the hint keywords as memory anchors, and practice the five tips in chunk 29 by associating each number with a keyword (breakfast, caffeine, hydration, earlier bed, light).",
+    "chunks": [
+      {
+        "index": 1,
+        "text": "Hi, I'm Jonny Dymond and from the BBC World Service, this is The Global Story. Tossing, turning, feeling wide awake at two in the morning and struggling to get back to sleep? We know how bad we feel after not getting a good night's rest.",
+        "hint": "Introduction and sleep struggle",
+        "translation": "嗨，我是Jonny Dymond，来自BBC世界服务，这里是全球故事。辗转反侧，凌晨两点还清醒着，努力想重新入睡？我们知道一夜没睡好之后感觉有多糟糕。"
+      },
+      {
+        "index": 2,
+        "text": "We spend around a third of our lives asleep, but a third of us regularly struggle, and recent research shows that bad sleep can increase the risks of multiple health conditions. How harmful is it to get insufficient or irregular sleep? And given how common it is, can it be improved?",
+        "hint": "Sleep statistics and questions",
+        "translation": "我们一生中大约三分之一的时间在睡觉，但我们中三分之一的人经常睡不好，最近的研究表明，睡眠不好会增加多种健康问题的风险。睡眠不足或不规律有多大危害？鉴于它如此普遍，能改善吗？"
+      },
+      {
+        "index": 3,
+        "text": "With me today is Russell Foster, professor of circadian neuroscience at the University of Oxford. Hello, Jonny. Nice to be with you. And Dr Nerina Ramlakhan, a physiologist and author. Hello, Jonny. Lovely to be here.",
+        "hint": "Guest introductions",
+        "translation": "今天和我在一起的是Russell Foster，牛津大学昼夜节律神经科学教授。你好，Jonny。很高兴和你在一起。还有Nerina Ramlakhan博士，生理学家和作家。你好，Jonny。很高兴来到这里。"
+      },
+      {
+        "index": 4,
+        "text": "Let me start with the most important question of the day. Nerina, how did you sleep? Smugly, I have to say, I slept beautifully last night. I celebrate good nights of sleep because for many decades I didn't sleep well. Russell. How did you sleep? Actually, extremely well. I woke up once and then got straight back to sleep again, so all good. Two very smug guests in our studio. Delighted with their sleep.",
+        "hint": "How did you sleep?",
+        "translation": "让我从今天最重要的问题开始。Nerina，你睡得怎么样？我得说，睡得很得意，昨晚睡得很美。我庆祝睡得好，因为几十年来我都没睡好。Russell。你睡得怎么样？实际上，非常好。我醒了一次，然后又直接睡着了，所以一切都好。我们演播室里有两位非常得意的客人。对自己的睡眠很满意。"
+      },
+      {
+        "index": 5,
+        "text": "Russell, you specialise in circadian rhythms. Some people watching and listening may know what that is, others will not. What are they? And I suppose why are they so important?",
+        "hint": "Circadian rhythms explained",
+        "translation": "Russell，你专门研究昼夜节律。一些观看和收听的人可能知道那是什么，其他人则不知道。它们是什么？我想为什么它们如此重要？"
+      },
+      {
+        "index": 6,
+        "text": "So if we think about what our biology needs to do, it has to deliver the right stuff at the right concentration, to the right tissues and organs at the right time of day. And what our circadian system allows us to do is give a time structure for our entire biology. And so it's an internal representation of a day, which is fine tuning every aspect of our physiology, every aspect of our biology, to the varying demands of sleep, activity, consciousness and sleep.",
+        "hint": "Circadian system function",
+        "translation": "所以如果我们思考我们的生物学需要做什么，它必须在一天中的正确时间，以正确的浓度，将正确的物质输送到正确的组织和器官。而我们的昼夜节律系统允许我们做的是为我们的整个生物学提供一个时间结构。所以它是一天的内在表征，它微调我们生理学的每一个方面，生物学的每一个方面，以适应睡眠、活动、意识和睡眠的不同需求。"
+      },
+      {
+        "index": 7,
+        "text": "And the critical question, I suppose. Well, for for ordinary punters like me. What does the clock recommend or mandate even as an optimal amount of sleep? I've often said that sleep is like shoe size. One size does not fit all, and there have been some somewhat irresponsible sort of statements saying if you don't get eight hours of sleep, you're going to die. Well, that's just nonsense.",
+        "hint": "Optimal sleep amount",
+        "translation": "我想关键问题是。嗯，对于像我这样的普通观众。时钟推荐甚至规定的最佳睡眠量是多少？我经常说睡眠就像鞋码。一个尺码并不适合所有人，而且有一些有点不负责任的声明说如果你不睡八小时，你就会死。嗯，那只是胡说。"
+      },
+      {
+        "index": 8,
+        "text": "I mean, the healthy range for sleep from the National Sleep Foundation, which I'm a member of that board, is somewhere between six hours, and it may be up to 10 and a half, even 11 hours. For some people, the average, true, is about seven to eight hours. But there's lots of variation between individuals.",
+        "hint": "Healthy sleep range",
+        "translation": "我的意思是，国家睡眠基金会的健康睡眠范围，我是该董事会的成员，大约在六小时到可能高达十点半甚至十一小时之间。对一些人来说，平均确实是大约七到八小时。但个体之间有很多差异。"
+      },
+      {
+        "index": 9,
+        "text": "Nerina, you have spent what, three decades helping people to get better sleep? I think it's ranged from what, schools to psychiatric wards? What do people tell you causes their poor sleep? Sometimes people have these really unhelpful beliefs, these misconceptions about what they should or should not be getting. And, they go around saying, I've got this amount of sleep and they're measuring it and they're obsessing about it. And that in itself is creating problems with their sleep. It's creating anxiety.",
+        "hint": "Causes of poor sleep",
+        "translation": "Nerina，你花了三十年帮助人们获得更好的睡眠？我想范围从学校到精神病病房？人们告诉你是什么导致他们睡眠不好？有时人们有这些非常无益的信念，这些关于他们应该或不应该得到什么的误解。而且，他们到处说，我睡了这么多觉，他们在测量它，他们痴迷于它。而这本身就在制造睡眠问题。它在制造焦虑。"
+      },
+      {
+        "index": 10,
+        "text": "So I think that there's that side of things, but there's also what I've been observing for the last 30 years. I started doing this work in the 90s. I left the academic world and ended up in a health screening clinic where I was measuring the health of city professionals. And that's when I started to notice that more and more people wanted to talk about sleep. And at the same time, of course, technology had exploded onto the scene, the internet and mobile phones, and everything was going really fast. So I've been paying attention to the speed and noticing how it impacts our human physiology. And as Russell has said, you know, the circadian timer and and then how it impacts sleep and I think that's playing its part, the speed of life.",
+        "hint": "Technology and speed of life",
+        "translation": "所以我认为有那一方面，但也有我过去30年一直在观察的。我在90年代开始做这项工作。我离开了学术界，最终进入一家健康筛查诊所，在那里我测量城市专业人士的健康状况。那时我开始注意到越来越多的人想谈论睡眠。当然，与此同时，技术已经爆炸性地出现，互联网和手机，一切都在非常快地发展。所以我一直关注速度，并注意到它如何影响我们的人类生理。正如Russell所说，你知道，昼夜节律计时器，然后它如何影响睡眠，我认为这正在发挥作用，生活的速度。"
+      },
+      {
+        "index": 11,
+        "text": "How does that play a part? I mean, I understand things that feel like they've got a lot faster. Does it mean in your eyes that we are unable to slow down into sleep, because we are spending so much more of our lives in a sort of heightened state of existence? That's a very good way of putting it, yes. We've certainly lost the ability to slow down. We've lost the ability to oscillate. I love that word that Russell's used. But not just at night, but throughout the day, oscillating all of the physiological processes in the body. They oscillate in a kind of sinusoidal up and down rhythm. And I think the way we're living our lives, we've become very restless.",
+        "hint": "Inability to slow down",
+        "translation": "那如何发挥作用？我的意思是，我理解事情感觉快了很多。在你看来，这是否意味着我们无法慢下来进入睡眠，因为我们花了更多的时间在一种高度紧张的存在状态中？这是很好的表达方式，是的。我们肯定失去了慢下来的能力。我们失去了振荡的能力。我喜欢Russell用的那个词。但不仅仅是晚上，而是整个一天，振荡身体所有的生理过程。它们以某种正弦波上下节奏振荡。我认为我们生活的方式，我们变得非常不安。"
+      },
+      {
+        "index": 12,
+        "text": "You know, I remember the good old days. I don't want to give my age away. But when we had lunch breaks and coffee breaks and tea breaks and people don't, they're so stretched to the limit. So we thought technology would make life easier. And it does in many respects that we can do this sort of thing. But it does mean that people are stretching themselves and often against the limits of their physiological capabilities.",
+        "hint": "Lost breaks and stretching limits",
+        "translation": "你知道，我记得过去的好日子。我不想暴露我的年龄。但我们有午休、咖啡休息和茶歇的时候，人们没有，他们被拉伸到极限。所以我们以为技术会让生活更轻松。它在许多方面确实如此，我们可以做这种事情。但这确实意味着人们在拉伸自己，而且经常违背他们生理能力的极限。"
+      },
+      {
+        "index": 13,
+        "text": "Nerina, you mentioned this sort of irony that people, some people, at any rate, are now getting so anxious about sleep that it's affecting their sleep. It leads inexorably to the question, how can you tell when you're not getting enough sleep?",
+        "hint": "Sleep anxiety irony",
+        "translation": "Nerina，你提到了这种讽刺，人们，至少是一些人，现在对睡眠如此焦虑，以至于影响了他们的睡眠。这不可避免地引出一个问题：你如何判断自己睡眠不足？"
+      },
+      {
+        "index": 14,
+        "text": "Well, I try to encourage my, my clients, and you've mentioned some of them. They might be children in schools. They could be people in psychiatric clinics. But a lot of corporate employees. I try to encourage people to listen more deeply and to not reach for their phones or their devices first thing in the morning to see what an app has just told them, but actually to just when you wake up in the morning, before you reach outside of yourself to be told X, Y, or Z, just listen. How do you feel right now? How do you feel? And even to listen to the speed of your breathing or the speed of your thoughts? And then as you go about your day to pay attention to how the body feels physically, how you feel emotionally. How are you relating to other people?",
+        "hint": "Listening to your body",
+        "translation": "嗯，我试着鼓励我的客户，你提到了其中一些。他们可能是学校的孩子。他们可能是精神病诊所的人。但很多是企业员工。我试着鼓励人们更深入地倾听，不要在早上第一件事就是伸手去拿手机或设备，看看应用程序刚刚告诉他们什么，而是实际上，当你早上醒来时，在你向外寻求被告知X、Y或Z之前，只是倾听。你现在感觉如何？你感觉如何？甚至倾听你呼吸的速度或思维的速度？然后当你度过一天时，注意身体的感觉，情绪的感觉。你如何与他人相处？"
+      },
+      {
+        "index": 15,
+        "text": "Russell? I see you nodding along. Yeah, I think it's a really good point. I completely agree, and I think many people fundamentally don't have a sleep problem. They have an anxiety or a stress problem. And sleep anxiety is now recognised as an issue and it arises for lots of reasons but it means we have a target. There are things that one can do about reducing one's anxiety, either before you go to bed, before you go to sleep, or if you happen to wake up. There are anxiety reducing regimes that you can adopt to get back to sleep. And I think an increasing understanding of why you might be having sleep anxiety is really important going forward.",
+        "hint": "Anxiety not sleep problem",
+        "translation": "Russell？我看到你点头。是的，我认为这是一个非常好的观点。我完全同意，我认为许多人从根本上没有睡眠问题。他们有焦虑或压力问题。睡眠焦虑现在被认为是一个问题，它出现的原因很多，但这意味着我们有一个目标。人们可以做一些事情来减少焦虑，无论是在上床前、睡觉前，或者如果你碰巧醒来。你可以采用减少焦虑的方案来重新入睡。我认为越来越多地理解为什么你可能有睡眠焦虑对今后非常重要。"
+      },
+      {
+        "index": 16,
+        "text": "Russell, I want to ask you about whether or not sleep as a block is important. I mean, I think a fair number of people watching or listening to the show will wake up during part of the night and then hopefully get back to sleep, but worry that somehow the second bit of sleep is not worth as much as the first bit of sleep. Are they right?",
+        "hint": "Is block sleep important?",
+        "translation": "Russell，我想问你，睡眠作为一个整块是否重要。我的意思是，我认为相当多观看或收听节目的人会在夜间醒来，然后希望重新入睡，但担心第二段睡眠不如第一段睡眠有价值。他们对吗？"
+      },
+      {
+        "index": 17,
+        "text": "Well, I would argue very strongly that it doesn't matter if you wake up in the middle of the night, as long as you've got the techniques of reducing stress and getting back to sleep. And we've been so often told that the perfect sleep is an eight hour single block, and that's simply not the case. As one ages, you're more inclined to have what's called biphasic sleep, whereby you're going to sleep, you're waking up, you're going back to sleep again, or indeed polytheistic sleep. And historically, there are some studies which suggest that this may be the default pattern of human sleep. And the key thing is that if you do wake up in the middle of the night, the tendency is to think, oh my God, you know, that's it. I might as well start drinking coffee and doing emails. And if you lie there and you relax, you'll almost invariably get back to sleep.",
+        "hint": "Waking up is normal",
+        "translation": "嗯，我会非常强烈地争辩说，如果你半夜醒来，只要你掌握了减轻压力和重新入睡的技巧，就没关系。我们经常被告知完美的睡眠是八小时的单块，但事实并非如此。随着年龄增长，你更倾向于所谓的双相睡眠，即你睡觉，醒来，再睡觉，或者确实是多相睡眠。历史上，有一些研究表明这可能是人类睡眠的默认模式。关键是，如果你确实半夜醒来，倾向是想，哦天哪，你知道，就这样了。我不如开始喝咖啡和做电子邮件。如果你躺在那里放松，你几乎总是会重新入睡。"
+      },
+      {
+        "index": 18,
+        "text": "Nerina, we've talked about anxiety over sleep, and part of that anxiety is that people don't want to be exhausted during the day. Another part is because of their concern that bad sleep is bad for you in both the medium term and the long term, are they right? And if they are, how do we know that it is bad for you? What aspects of our health get affected by it?",
+        "hint": "Health impacts of bad sleep",
+        "translation": "Nerina，我们谈到了对睡眠的焦虑，其中一部分焦虑是人们不想白天精疲力竭。另一部分是因为他们担心睡眠不好在中长期对你有害，他们对吗？如果对，我们怎么知道它对你有害？我们健康的哪些方面会受到影响？"
+      },
+      {
+        "index": 19,
+        "text": "Yeah, there's certainly research that shows that we can become more prone to disease risk. And I can see Russell's nodding as well. But you know things like heart disease, diabetes, weight gain. Our physiology is a complex interplay of all these hormones and neurotransmitters that are beautifully controlled by the levels of light and dark. But when people are working against these rhythms, it starts to affect our physiology. And if that goes on for a chronic period of time, it can start to affect our health. And as we get older, and if you look at shift workers, the impact, you know, disease risk and shift workers is well documented, particularly as they get older, past the age of 35, 40, disease risk increases. And when I worked in the psychiatric clinic, I started to see the impact on mental health, people presenting with anxiety and depression, even eating disorders and addictions and the poor sleep is kind of all wrapped up in there as well. Sleep is the golden medicine, but it's also one of the things that can fall by the wayside if people are feeling unwell and mentally unwell.",
+        "hint": "Disease risk and shift work",
+        "translation": "是的，肯定有研究表明我们会更容易患病。我看到Russell也在点头。但你知道，像心脏病、糖尿病、体重增加。我们的生理是所有这些激素和神经递质的复杂相互作用，它们被光照和黑暗的水平美妙地控制着。但当人们违背这些节律工作时，它开始影响我们的生理。如果这种情况长期持续，它可能开始影响我们的健康。随着年龄增长，如果你看轮班工人，影响，你知道，疾病风险和轮班工人是有充分记录的，特别是当他们变老，超过35、40岁，疾病风险增加。当我在精神病诊所工作时，我开始看到对心理健康的影响，人们表现出焦虑和抑郁，甚至饮食失调和成瘾，睡眠不好也某种程度上包裹在其中。睡眠是黄金药物，但它也是当人们感到不适和精神不适时可能被搁置的事情之一。"
+      },
+      {
+        "index": 20,
+        "text": "We produced a model a few years ago suggesting that yes, at the core there's an overlap between the fundamental mechanisms in the brain that are generating normal sleep and those that are generating normal mental health. I mean, key neurotransmitters. So that if you have a change in a neurotransmitter that predisposes you to a mental health condition, it's almost certainly going to have an impact on sleep at some level. But the key thing is the poor sleep, because of its impact on our cognition, our emotional responses and our physiological responses can make the mental health condition worse. And poor mental health can feed back and make the sleep worse.",
+        "hint": "Sleep and mental health link",
+        "translation": "几年前我们制作了一个模型，表明是的，在核心层面，大脑中产生正常睡眠的基本机制和产生正常心理健康的机制之间存在重叠。我的意思是，关键的神经递质。所以如果你有一种神经递质的变化使你易患精神健康状况，它几乎肯定会在某种程度上影响睡眠。但关键是睡眠不好，因为它影响我们的认知、情绪反应和生理反应，可以使精神健康状况恶化。而心理健康不佳可以反馈并使睡眠更糟。"
+      },
+      {
+        "index": 21,
+        "text": "So we did some experiments a few years ago on individuals who were on the psychosis spectrum. This was led by Dan Freeman, whereby we were able to partially stabilise sleep. And what was so wonderful is that you were able to reduce the levels of paranoia and the hallucinatory experiences. So there's an absolute link between poor sleep and levels of of mental health severity.",
+        "hint": "Psychosis sleep experiment",
+        "translation": "所以几年前我们对精神病谱系的人做了一些实验。这是由Dan Freeman领导的，我们能够部分稳定睡眠。美妙的是，你能够减少偏执和幻觉体验的水平。所以睡眠不好与心理健康严重程度之间存在绝对的联系。"
+      },
+      {
+        "index": 22,
+        "text": "Russell, what about mental degeneration? Because there has been talk of a link to dementia. I mean, there's been a long sort of correlation that poor sleep in the middle years is associated as a risk factor for dementia in the later years, and there's never been a really satisfactory explanation for that until recently. And there's been a recently discovered system within the brain called the lymphatic system, which clears out toxins and misfolded proteins, one of which is beta amyloid, and build up of beta amyloid - which is like chewing gum, sticking in cells and making them not work very well - a buildup of beta amyloid has been associated, of course, with dementia and Alzheimer's. Now the lymphatic system is turned on whilst we sleep and actually is clearing out some of those misfolded proteins and other toxins. And so it could be, and this is all correlation at the moment, that poor sleep in the middle years affects the lymphatic system, and that predisposes you to some of these degenerative conditions.",
+        "hint": "Dementia and glymphatic system",
+        "translation": "Russell，那精神退化呢？因为一直有关于与痴呆症联系的讨论。我的意思是，长期以来有一种相关性，中年睡眠不好是晚年痴呆症的风险因素，直到最近才有一个真正令人满意的解释。最近在大脑中发现了一个叫做类淋巴系统的系统，它清除毒素和错误折叠的蛋白质，其中之一是β淀粉样蛋白，β淀粉样蛋白的积累——就像口香糖，粘在细胞里使它们不能很好地工作——β淀粉样蛋白的积累当然与痴呆症和阿尔茨海默病有关。现在类淋巴系统在我们睡觉时开启，实际上正在清除一些错误折叠的蛋白质和其他毒素。所以可能，目前这都是相关性，中年睡眠不好影响类淋巴系统，从而使你易患一些退行性疾病。"
+      },
+      {
+        "index": 23,
+        "text": "I want to turn, if I can, to the impact of both the lifestyles people lead and also where they live in terms of how much daylight they see. It's really about the impact of less daylight upon people and whether it changes how much sleep they need or that they feel they need. Russell, has there been research into this? Yes, quite a bit. We've done some and there are many labs around the world. So basically what the circadian system needs to be of any use at all is to set the internal clock to the external world. And the most important daily signal is the light dark cycle. And so morning exposure to light especially is really important in setting the clock.",
+        "hint": "Daylight and circadian clock",
+        "translation": "如果我可以，我想转向人们的生活方式以及他们居住地所看到的日光量所产生的影响。这真的是关于较少日光对人的影响，以及它是否改变他们需要或感觉需要的睡眠量。Russell，有关于这个的研究吗？是的，相当多。我们做了一些，世界上有许多实验室。所以基本上，昼夜节律系统要发挥任何作用，就需要将内部时钟设定到外部世界。最重要的日常信号是光暗周期。所以早晨接触光线尤其对设定时钟非常重要。"
+      },
+      {
+        "index": 24,
+        "text": "How much have you worked with night shift workers and the impact that their work has on their sleep patterns and their health? Quite considerable amount actually, I have done quite a bit of work in the past with police services, other emergency services, hospital workers and helping them to manage those shifts and to manage their rest when they're working shifts and when they come off shifts, it's a really important consideration because there are so many health implications of working shifts and missing out on those crucial kind of hours of sleep that they should be getting at night.",
+        "hint": "Night shift work impact",
+        "translation": "你和夜班工人合作了多少，以及他们的工作对睡眠模式和健康的影响？实际上相当多，我过去和警察部门、其他紧急服务、医院工作人员做了不少工作，帮助他们管理这些轮班，并在他们轮班工作和下班时管理休息，这是一个非常重要的考虑因素，因为轮班工作和错过他们晚上应该得到的关键睡眠时间对健康有太多影响。"
+      },
+      {
+        "index": 25,
+        "text": "I mean, is it as unhealthy as we are now led to believe? The levels of light and dark and the way that impacts the health, it impacts our physiology and night shift workers, shift workers are very prone to not just physical ailments. They can be prone to mental health, emotional and and even the social implications. I think the divorce rate... in fact, I was married to a shift worker. Right. Past tense. But it has implications for health, relationships.",
+        "hint": "Shift work health and social effects",
+        "translation": "我的意思是，它像我们现在被引导相信的那样不健康吗？光照和黑暗的水平及其影响健康的方式，它影响我们的生理，夜班工人、轮班工人非常容易不仅身体疾病。他们可能容易心理健康、情绪甚至社会影响。我认为离婚率……事实上，我嫁给了一个轮班工人。对。过去时。但它对健康、关系有影响。"
+      },
+      {
+        "index": 26,
+        "text": "And what's interesting, I think, is that the assumption by employers is that people will adapt to the night shift work, and they don't. And the reason they don't is because of light. So they're under relatively dim light in the workplace at night. Then we'll be exposed to natural light during the day, and the clock will always defer to the brighter light signal as being daytime, which it is. So in a sense, what you're doing is having to override this entire biology, saying you should be asleep. And one of the problems, of course, is that you override it by activating the stress axis. And as we know, sustained stress activation distorts our physiology. One aspect that gets hit is our immune system. So nightshift workers are more vulnerable to infection and indeed cancer. So the World Health Organization now has designated nightshift work as a probable carcinogen because of the higher rates of colorectal cancer, breast cancer that have been documented in nightshift nurses.",
+        "hint": "Why shift work is harmful",
+        "translation": "我认为有趣的是，雇主的假设是人们会适应夜班工作，但他们不会。他们不适应的原因是因为光。所以他们在夜间工作场所处于相对昏暗的光线下。然后白天暴露在自然光下，时钟总是服从更亮的光信号作为白天，确实如此。所以从某种意义上说，你所做的是必须覆盖整个生物学，说你应该睡觉。当然，问题之一是你通过激活压力轴来覆盖它。正如我们所知，持续的压力激活扭曲我们的生理。受影响的一个方面是我们的免疫系统。所以夜班工人更容易感染，甚至癌症。所以世界卫生组织现在已将夜班工作指定为可能致癌物，因为在夜班护士中记录了更高的结直肠癌、乳腺癌发病率。"
+      },
+      {
+        "index": 27,
+        "text": "I want to talk about solutions very much because I don't want the audience to walk away desperately depressed by the whole thing. Your top tips if you would for sleep. And I want to hear from both you, Russell and Nerina, start with you, Russell. Your top ideas for, I suppose, the relatively simple things that people can do.",
+        "hint": "Solutions and top tips",
+        "translation": "我非常想谈谈解决方案，因为我不想观众听完整个事情后绝望地离开。如果你们愿意，你们对睡眠的顶级建议。我想听你们俩的，Russell和Nerina，从你开始，Russell。你的顶级想法，我想是人们可以做的相对简单的事情。"
+      },
+      {
+        "index": 28,
+        "text": "I think making sure you're getting morning light to stabilize the circadian system and making sure that you're winding down and you're de-stressing, whether that be exercise or whatever before you go to bed. There are other things I think that one can factor in. And I sort of talked about this fairly recently, that if your partner snores, for example, or you find difficulty sleeping in the same space as your partner, obviously you would have checked that they haven't got obstructive sleep apnea, but it's not an indicator of the quality of your marriage if you sleep in separate rooms. And I know a lot of people have real problems with that concept, but actually it's not the end of a relationship. It's the beginning of a new one. You'll be more refreshed, you'll be happier, you'll have a greater sense of humour, and you can turn it into who's going to make the tea in the morning type stuff.",
+        "hint": "Russell's sleep tips",
+        "translation": "我认为确保你早晨接触光线以稳定昼夜节律系统，并确保你放松和减压，无论是锻炼还是其他什么，在睡觉前。我认为还可以考虑其他事情。我最近谈过这个，例如，如果你的伴侣打鼾，或者你发现和伴侣在同一个空间睡觉有困难，显然你会检查他们是否有阻塞性睡眠呼吸暂停，但分房睡并不是婚姻质量的指标。我知道很多人对这个概念有真正的问题，但实际上这不是关系的结束。这是新关系的开始。你会更精神焕发，你会更快乐，你会有更好的幽默感，你可以把它变成谁早上泡茶之类的事情。"
+      },
+      {
+        "index": 29,
+        "text": "So I agree with everything Russell has said. There we go. Of course, that's good. you know, negotiating separate caves as well. I think that's very important. So these are the five things that I recommend to my clients with the clients, patients and a version of this to school children as well. And athletes, all of them, these five things, what they do, 10 to 14 days of doing these things, I have noticed they start to reset the nervous system from this highly activated stress side to this more restful sleep accessing part of the nervous system. Okay. Have I sold it? I'm gasping for it. I can't wait. Okay.",
+        "hint": "Nerina's five tips intro",
+        "translation": "所以我同意Russell所说的一切。我们开始吧。当然，那很好。你知道，协商单独的洞穴。我认为那非常重要。所以这些是我推荐给我的客户、病人，以及给学童的版本的五件事。还有运动员，所有人，这五件事，它们的作用，做这些事情10到14天，我注意到他们开始重置神经系统，从高度激活的压力侧到更休息的睡眠访问部分神经系统。好的。我推销成功了吗？我渴望它。我等不及了。好的。"
+      },
+      {
+        "index": 30,
+        "text": "Number one, eat breakfast in the morning. Don't skip breakfast. So eat within about 30 to 45 minutes of rising. Big thumbs up from Russell. Okay. Thank you. So, number two, don't use caffeine as a substitute for food. Eat first, then have your coffee. That's what I did this morning. Ideally no more than one or two a day. Ideally no caffeine after midday. I would say number three, make sure you're well hydrated. Number four, get to bed earlier. So I recommend that people start preparing to go to bed around 9:30, 10:00ish. I don't mean get into bed and be asleep, but get into your lovely haven of a bedroom and be restful. You could be reading a book, you could be meditating, you could be journalling. This is about sort of advising your body that it is bedtime. Yes, and finding that sweet spot for restfulness which will enable you to kind of access then those deeper phases of restoration. Number five, stop flooding the brain with the wrong kind of light at the end of the day. So Russell talked about getting light in the morning, the light shower in the morning. But similarly we need to pay attention to how we're misusing light at the end of the day.",
+        "hint": "Five tips details",
+        "translation": "第一，早上吃早餐。不要跳过早餐。所以在起床后大约30到45分钟内进食。Russell竖起大拇指。好的。谢谢。第二，不要用咖啡因代替食物。先吃，然后喝咖啡。这是我今天早上做的。理想情况下每天不超过一到两杯。理想情况下中午后不摄入咖啡因。我要说第三，确保你水分充足。第四，早点上床睡觉。所以我建议人们开始在9:30、10:00左右准备睡觉。我不是说上床睡觉，而是进入你可爱的卧室天堂，休息。你可以读书，可以冥想，可以写日记。这是关于建议你的身体该睡觉了。是的，并找到休息的甜蜜点，使你能够进入更深的恢复阶段。第五，在一天结束时停止用错误的光线淹没大脑。所以Russell谈到了早晨接触光线，早晨的光浴。但同样我们需要关注我们在一天结束时如何误用光线。"
+      },
+      {
+        "index": 31,
+        "text": "What's the wrong kind of light? Blue light from your phones, your electronic devices. The activating effect that they have on our sleep. It's the doomscrolling and and all the rest of it. And so that's actively different from reading a book? Well, actually the initial study suggested that it was. It is, yes. When we're reading a book, the eyes. If you're reading a paper book, your eyes are moving almost in a hypnotic way from left to right. Often when people are reading on a screen, and even if it's one of those light corrected screens, you know, they're sort of reading almost in a question mark. You know, the eyes start to speed up and speed reading. But as Russell said, it's that doomscrolling and what we put into our minds before we go to bed has an impact on where we reside in the nervous system. And at the end of the day, when the hunter gatherer feels safe, the hunter gatherer sleeps. If you're doomscrolling, if you're looking at the news, if you're looking at the dating sites telling you that no one loves you, if you're looking at share prices, if you're looking at all your emails and what's going to hit you the next day, that doesn't make you feel safe.",
+        "hint": "Wrong light and doomscrolling",
+        "translation": "什么是错误的光线？来自手机、电子设备的蓝光。它们对我们睡眠的激活作用。是末日刷屏和其他所有东西。所以那和读书有本质不同？嗯，实际上最初的研究表明是的。是的。当我们读书时，眼睛。如果你读纸质书，你的眼睛几乎以催眠的方式从左到右移动。通常当人们在屏幕上阅读时，即使它是那些光校正屏幕之一，你知道，他们几乎以问号的方式阅读。你知道，眼睛开始加速和快速阅读。但正如Russell所说，是那种末日刷屏以及我们在睡觉前放入头脑的东西影响我们所在的神经系统。归根结底，当狩猎采集者感到安全时，狩猎采集者就睡觉。如果你在末日刷屏，如果你在看新闻，如果你在看约会网站告诉你没人爱你，如果你在看股价，如果你在看所有邮件和明天会打击你的事情，那不会让你感到安全。"
+      },
+      {
+        "index": 32,
+        "text": "We will leave it there. Russell, Nerina, thank you so, so much for both your analysis of what has been going wrong and your suggestions of how things might go right. Thank you very much indeed. Great pleasure. Great pleasure. And thanks so much to you for watching. If you want to hear more episodes of The Global Story, go to wherever you get your podcasts. There's one big international story every single day. And of course, if you want to see more of us on YouTube, you can subscribe. We'd love to hear your comments. Just pop them below. But for the moment, thanks very much and goodbye.",
+        "hint": "Closing and thanks",
+        "translation": "我们就到这里。Russell，Nerina，非常感谢你们对出了什么问题的分析以及如何可能变好的建议。真的非常感谢。非常荣幸。非常荣幸。也非常感谢你的观看。如果你想听更多全球故事的节目，去你获取播客的地方。每天都有一个重大的国际故事。当然，如果你想在YouTube上看到我们更多，你可以订阅。我们很想听到你的评论。就在下面留言。但此刻，非常感谢，再见。"
+      }
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4685,
+    "completion_tokens": 7870,
+    "total_tokens": 12555,
+    "cost_cny": 0.020425
+  }
+}
