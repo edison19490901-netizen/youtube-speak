@@ -1,0 +1,1706 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="智读 · 背诵">
+<link rel="icon" type="image/png" href="/static/understand_recite.png">
+<link rel="apple-touch-icon" href="/static/understand_recite.png">
+<link rel="manifest" href="/manifest.json">
+<title>背诵 · [English (auto-generated)] The Notebook System That Saved My Brain [DownSub.com]</title>
+<style>
+:root{
+  --teal:#0e7c6b; --teal-dark:#0a5f52; --teal-soft:#e4f4ef;
+  --amber:#d97706; --amber-soft:#fdf1dd;
+  --bg:#f3faf7; --card:#ffffff; --text:#22332f; --muted:#86a09a;
+  --line:#e2efe9; --warn:#b03a4e;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+  background:var(--bg); color:var(--text); font-size:15px; line-height:1.7;
+}
+.topbar{
+  position:sticky; top:0; z-index:50;
+  background:linear-gradient(120deg,var(--teal),#0f8f7b);
+  color:#fff; padding:10px 16px;
+  display:flex; align-items:center; justify-content:space-between;
+}
+.topbar .brand{font-weight:800; font-size:17px; letter-spacing:.5px;}
+.topbar .brand span{opacity:.85; font-weight:400; font-size:12px; margin-left:8px;}
+.btn-print{
+  background:rgba(255,255,255,.18); color:#fff; border:none;
+  padding:6px 12px; border-radius:8px; font-size:13px; cursor:pointer;
+}
+.btn-print:hover{background:rgba(255,255,255,.3);}
+.wrap{max-width:680px; margin:0 auto; padding:14px 12px 40px;}
+.card{
+  background:var(--card); border-radius:14px; padding:18px 16px;
+  margin-bottom:14px; box-shadow:0 1px 5px rgba(14,124,107,.07);
+}
+.card h2{font-size:15px; color:var(--teal-dark); margin-bottom:10px;}
+.hint-line{font-size:12px; color:var(--muted); margin-bottom:8px;}
+
+/* ── hero ── */
+.hero .badges{margin-bottom:8px;}
+.badge{
+  display:inline-block; font-size:11px; padding:2px 10px; border-radius:12px;
+  background:var(--teal-soft); color:var(--teal-dark); margin-right:6px; font-weight:600;
+}
+.badge.lang-en{background:#e8f4fd; color:#1a6aaa;}
+.hero h1{font-size:20px; color:var(--text); margin-bottom:4px; line-height:1.4;}
+.hero .meta{font-size:12px; color:var(--muted); margin-bottom:14px;}
+.stats{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:8px;
+}
+.stat{background:var(--bg); border-radius:10px; padding:10px 6px; text-align:center;}
+.stat b{display:block; font-size:18px; color:var(--teal-dark);}
+.stat span{font-size:11px; color:var(--muted);}
+
+/* ── steps ── */
+.steps{display:flex; gap:8px; flex-wrap:wrap;}
+.step{
+  flex:1 1 150px; background:var(--bg); border-radius:10px; padding:10px 12px; font-size:12.5px;
+}
+.step b{color:var(--teal-dark); display:block; margin-bottom:2px; font-size:13px;}
+
+/* ── warn / advice ── */
+.warn{
+  background:#fdecee; color:var(--warn); border-radius:10px; padding:10px 14px;
+  font-size:12.5px; margin-bottom:14px;
+}
+.advice{font-size:13.5px; color:#33453f; background:#fbfdfc; border-left:3px solid var(--teal); padding:8px 12px; border-radius:4px;}
+
+/* ── chunks ── */
+.chunk{
+  border:1px solid var(--line); border-radius:12px; margin-bottom:12px;
+  overflow:hidden; background:#fff;
+}
+.chunk-head{
+  display:flex; align-items:center; gap:8px; padding:8px 12px;
+  background:#f7fbf9; border-bottom:1px solid var(--line);
+}
+.chunk-no{
+  background:var(--teal); color:#fff; font-weight:700; font-size:12px;
+  padding:2px 10px; border-radius:12px;
+}
+.chunk-size{font-size:11px; color:var(--muted);}
+.chunk-head .spacer{flex:1;}
+.chunk .btn{
+  font-size:12px; border:none; border-radius:8px; padding:5px 10px; cursor:pointer;
+  background:var(--teal-soft); color:var(--teal-dark); font-weight:600;
+}
+.chunk .btn:hover{background:#d3ece4;}
+.chunk .btn.btn-amber{background:var(--amber-soft); color:var(--amber);}
+.chunk .btn.btn-amber:hover{background:#fae6c4;}
+.chunk-text{padding:12px 14px; font-size:16.5px; line-height:1.95;}
+.chunk .btn-blank{background:var(--amber-soft); color:var(--amber);}
+.chunk .btn-blank:hover{background:#fae6c4;}
+.chunk.blanked .chunk-text{display:none;}
+.chunk.blanked .blank-cover{display:flex;}
+.blank-cover{
+  display:none; flex-direction:column; align-items:center; justify-content:center;
+  padding:22px 14px; gap:10px; color:var(--muted); font-size:13px;
+  background:repeating-linear-gradient(45deg,#f6faf8,#f6faf8 8px,#eef6f2 8px,#eef6f2 16px);
+}
+.blank-cover .lock{font-size:22px;}
+.hint-card{display:none; padding:10px 14px 12px; background:var(--amber-soft); border-top:1px dashed #f0d9a8;}
+.chunk.blanked .hint-card{display:block;}
+.hint-card .hint-label{font-size:11px; color:var(--amber); font-weight:700; margin-bottom:4px;}
+.hint-card .hint-kw{font-size:14px; color:#7a4a00; font-weight:600; margin-bottom:6px;}
+.hint-card .hint-letters{
+  font-size:13px; color:#9a7b4f; letter-spacing:1.5px; line-height:1.9;
+  border-top:1px dashed #f0d9a8; padding-top:6px;
+}
+.chunk.reveal-hint .hint-card{display:block;}
+
+/* ── translation（可折叠） ── */
+.trans{border-top:1px dashed var(--line); background:#fbfdfc;}
+.trans summary{
+  cursor:pointer; list-style:none; user-select:none;
+  padding:8px 14px; font-size:12.5px; color:var(--teal-dark); font-weight:600;
+}
+.trans summary::-webkit-details-marker{display:none;}
+.trans summary::before{content:"▸ "; color:var(--muted);}
+.trans[open] summary::before{content:"▾ ";}
+.trans summary:hover{background:#f2f9f6;}
+.trans-text{
+  padding:0 14px 12px; font-size:14px; line-height:1.85; color:#4a5f59;
+}
+
+/* ── review table ── */
+.table-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch;}
+.review-table{border-collapse:collapse; width:100%; font-size:12px; min-width:560px;}
+.review-table th,.review-table td{
+  border:1px solid var(--line); padding:6px 8px; text-align:center; white-space:nowrap;
+}
+.review-table th{background:var(--teal-soft); color:var(--teal-dark); font-weight:700;}
+.review-table td:first-child{font-weight:700; color:var(--teal-dark); background:#f7fbf9;}
+.review-table .lbl{display:block; color:var(--muted); font-size:10px;}
+
+/* ── daily plan ── */
+.cpd-row{display:flex; align-items:center; gap:8px; margin-bottom:12px; flex-wrap:wrap;}
+.cpd-row label{font-size:13px; color:var(--text);}
+.cpd-row select{
+  padding:6px 8px; border:1px solid var(--line); border-radius:8px;
+  background:#fff; color:var(--teal-dark); font-size:14px; font-weight:700;
+}
+.progress{
+  flex:1; min-width:80px; height:8px; background:var(--line); border-radius:6px; overflow:hidden;
+}
+.progress-fill{height:100%; width:0%; background:linear-gradient(90deg,var(--teal),#14a58f); transition:width .3s;}
+#progress-text{font-size:12px; color:var(--muted); white-space:nowrap;}
+.day-card{
+  border:1px solid var(--line); border-radius:12px; margin-bottom:10px; overflow:hidden;
+}
+.day-card.today{border-color:var(--teal); box-shadow:0 0 0 1px var(--teal);}
+.day-head{
+  display:flex; justify-content:space-between; align-items:center;
+  padding:8px 12px; background:#f7fbf9;
+}
+.day-no{font-weight:800; color:var(--teal-dark); font-size:14px;}
+.day-date{font-size:12px; color:var(--muted);}
+.day-row{display:flex; align-items:center; gap:6px; padding:6px 12px; flex-wrap:wrap;}
+.day-row + .day-row{border-top:1px dashed var(--line);}
+.row-label{font-size:11px; font-weight:700; padding:2px 8px; border-radius:10px; flex-shrink:0;}
+.row-label.new{background:var(--teal-soft); color:var(--teal-dark);}
+.row-label.review{background:var(--amber-soft); color:var(--amber);}
+.chip{
+  border:1px solid var(--line); background:#fff; color:var(--text);
+  border-radius:10px; padding:4px 10px; font-size:12.5px; cursor:pointer;
+  transition:all .15s;
+}
+.chip:hover{border-color:var(--teal);}
+.chip.on.new{background:var(--teal); border-color:var(--teal); color:#fff;}
+.chip.on.review{background:var(--amber); border-color:var(--amber); color:#fff;}
+.chip.done{opacity:.55; text-decoration:line-through;}
+.empty-day{font-size:12px; color:var(--muted); padding:8px 12px;}
+
+/* ── footer ── */
+.footer{text-align:center; color:#9ab5ad; font-size:11px; padding:10px 0 30px;}
+
+@media print{
+  .topbar,.cpd-row,.btn,.no-print{display:none !important;}
+  body{background:#fff; font-size:12px;}
+  .card{box-shadow:none; border:1px solid #ddd; break-inside:avoid;}
+  .chunk-text{display:block !important;}
+  .hint-card,.blank-cover,.trans{display:none !important;}
+  .review-table th{background:#f0f0f0 !important;}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand">📖 背诵<span>智读 · English · 文章</span></div>
+  <a class="btn-print" href="/result/_English__auto-generated___The_Notebook_System_That_Saved_My_Brain__DownSub_com_" style="text-decoration:none">🧠 智读看板</a>
+  <button class="btn-print" onclick="window.print()">🖨 打印/存 PDF</button>
+</div>
+
+<div class="wrap">
+
+  <!-- ── 头部 ── -->
+  <section class="card hero">
+    <div class="badges">
+      <span class="badge lang-en">🌐 English</span>
+      <span class="badge">📄 文章</span>
+      <span class="badge">🗓 生成于 2026-12-07</span>
+    </div>
+    <h1>[English (auto-generated)] The Notebook System That Saved My Brain [DownSub.com]</h1>
+    <div class="meta">
+      2192 字 · 33 块 · 预计背诵 25 分钟
+      
+    </div>
+    <div class="stats">
+      <div class="stat"><b>2192</b><span>总字数</span></div>
+      <div class="stat"><b>33</b><span>意群块</span></div>
+      <div class="stat"><b>25</b><span>背诵/分钟</span></div>
+      <div class="stat"><b>165</b><span>复习次数</span></div>
+    </div>
+  </section>
+
+  <!-- ── 怎么背 ── -->
+  <section class="card">
+    <h2>📖 三步背诵法</h2>
+    <div class="steps">
+      <div class="step"><b>① 看提示卡</b>先读每块下方的 💡 提示卡，用关键词/首字回忆内容</div>
+      <div class="step"><b>② 遮住自测</b>点「🙈 遮住自测」把原文盖住，看着提示卡试着背出来</div>
+      <div class="step"><b>③ 按时复习</b>按下方艾宾浩斯清单打卡，第 1/2/4/7/15 天复习巩固</div>
+    </div>
+  </section>
+
+  
+  <section class="card">
+    <h2>💡 背诵建议</h2>
+    <div class="advice">This material is long and dense with examples and metaphors, so focus on chunk-level recall using the hint keywords as anchors. Pay attention to parallel structures like &#39;invention, introspection, intuition&#39; and &#39;quickly form precise ideas&#39;—these are easy to mix up. For long chunks (e.g., chunk 20 and 27), break them into two breaths at natural pauses, and practice retelling the main idea before memorizing exact wording.</div>
+  </section>
+  
+
+  
+
+  <!-- ── 原文分块 ── -->
+  <section class="card" id="chunks">
+    <h2>🧱 原文分块（33 块）</h2>
+    <p class="hint-line">每块是完整语义单元。先通读，点开底部「🌐 翻译」对照理解，再逐块「遮住自测」。</p>
+    
+    <article class="chunk" id="chunk-1">
+      <div class="chunk-head">
+        <span class="chunk-no">块 1</span>
+        <span class="chunk-size">36 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">If you want to think more clearly than 99% of people, learn more quickly, and master almost anything in the age of AI, you need to bring back one forgotten skill. How to think on paper.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">think clearly, forgotten skill</div>
+        <div class="hint-letters">I Y W T T M C T O P L M Q A M A A I T A O A Y N T B B O F S H T T O P</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">如果你想比99%的人思考更清晰、学习更快，并在AI时代掌握几乎任何事物，你需要找回一项被遗忘的技能：如何在纸上思考。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-2">
+      <div class="chunk-head">
+        <span class="chunk-no">块 2</span>
+        <span class="chunk-size">60 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">I&#39;ve spent decades in boardrooms and tech companies worth billions, and the sharpest thinkers I know still reach for pen and paper. So, in this video, I&#39;m going to share a complete system for how to think, how to learn, how to create using the most powerful thinking tool you already own. One that costs you a dollar.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">boardrooms, pen and paper, complete system</div>
+        <div class="hint-letters">I S D I B A T C W B A T S T I K S R F P A P S I T V I G T S A C S F H T T H T L H T C U T M P T T Y A O O T C Y A D</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我在市值数十亿美元的董事会和科技公司工作了数十年，我认识的最敏锐的思考者仍然会拿起笔和纸。所以，在这个视频中，我将分享一个完整的系统，教你如何思考、如何学习、如何创造，使用你已经拥有的最强大的思考工具——一个只花你一美元的工具。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-3">
+      <div class="chunk-head">
+        <span class="chunk-no">块 3</span>
+        <span class="chunk-size">40 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Sure, paper will not replace your keyboard or AI today, but it can make you much harder to replace. So, let&#39;s get started. The first thing we want to talk about is why pen is mightier than the prompt.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">harder to replace, pen mightier</div>
+        <div class="hint-letters">S P W N R Y K O A T B I C M Y M H T R S L G S T F T W W T T A I W P I M T T P</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">当然，纸张今天不会取代你的键盘或AI，但它可以让你变得更难被取代。那么，让我们开始吧。我们首先要讨论的是为什么笔比提示更强大。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-4">
+      <div class="chunk-head">
+        <span class="chunk-no">块 4</span>
+        <span class="chunk-size">37 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Writing is slower than typing. Typing slower than prompting. But, with each step, we hand off one more layer of our thinking to a machine. We humans have been thinking with our hands for thousands of years.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">slower, hand off thinking</div>
+        <div class="hint-letters">W I S T T T S T P B W E S W H O O M L O O T T A M W H H B T W O H F T O Y</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">写字比打字慢，打字比提示慢。但是，每走一步，我们就将一层思考交给了机器。我们人类用手思考已有数千年之久。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-5">
+      <div class="chunk-head">
+        <span class="chunk-no">块 5</span>
+        <span class="chunk-size">75 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">There is a university in Norway, NTNU, and the scientists there found that when we write on paper, the parts of our brain that light up are the same parts where ideas, memories, and learning take place. But, the world we live in today is very different. We prompt more than we produce. We used to shape ideas on paper. Now, we just rent them. We select them from whatever the machine throws at us.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">NTNU, brain parts, rent ideas</div>
+        <div class="hint-letters">T I A U I N N A T S T F T W W W O P T P O O B T L U A T S P W I M A L T P B T W W L I T I V D W P M T W P W U T S I O P N W J R T W S T F W T M T A U</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">挪威有一所大学，NTNU，那里的科学家发现，当我们在纸上书写时，大脑中亮起的部分正是想法、记忆和学习发生的部分。但是，我们今天生活的世界非常不同。我们提示多于产出。我们曾经在纸上塑造想法，现在，我们只是租用它们。我们从机器抛给我们的东西中选择它们。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-6">
+      <div class="chunk-head">
+        <span class="chunk-no">块 6</span>
+        <span class="chunk-size">47 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">As the French philosopher Descartes once said, &#34;I think, therefore I am.&#34; Well, if you outsource your thinking, what&#39;s left of you? Here&#39;s what surprised me the most. Writing on paper literally shapes your thoughts. That&#39;s why the top leaders still think on paper.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">Descartes, outsource thinking, shapes thoughts</div>
+        <div class="hint-letters">A T F P D O S I T T I A W I Y O Y T W L O Y H W S M T M W O P L S Y T T W T T L S T O P</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">正如法国哲学家笛卡尔曾说：“我思故我在。”那么，如果你外包了你的思考，你还剩下什么？最让我惊讶的是：在纸上书写真的会塑造你的思想。这就是为什么顶尖领导者仍然在纸上思考。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-7">
+      <div class="chunk-head">
+        <span class="chunk-no">块 7</span>
+        <span class="chunk-size">60 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">For instance, DaVinci kept 7,000 pages of handwritten books, drawings, diagrams, sketches, blueprints, whatever he could get his hands on. Charles Darwin worked out the theory of evolution by drawing diagrams. And, sure, you would say, &#34;Well, computers weren&#39;t invented then, so they had to write on paper.&#34; But, the same applies for business leaders and thinkers today.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">DaVinci, Darwin, applies today</div>
+        <div class="hint-letters">F I D K P O H B D D S B W H C G H H O C D W O T T O E B D D A S Y W S W C W I T S T H T W O P B T S A F B L A T T</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">例如，达芬奇保存了7000页手写的书籍、绘画、图表、草图、蓝图，任何他能拿到的东西。查尔斯·达尔文通过绘制图表得出了进化论。当然，你会说：“嗯，那时计算机还没发明，所以他们不得不在纸上写。”但是，同样的道理也适用于今天的商业领袖和思想家。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-8">
+      <div class="chunk-head">
+        <span class="chunk-no">块 8</span>
+        <span class="chunk-size">52 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">From Richard Branson to Nobel Prize winning author Toni Morrison, and from Michelle Obama to Sam Altman, their ideas start on a piece of paper. And, here&#39;s the surprise. On paper, you&#39;re not just writing, you&#39;re drawing by hand. And, our brain treats it very differently than just typing.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">Branson, Morrison, drawing by hand</div>
+        <div class="hint-letters">F R B T N P W A T M A F M O T S A T I S O A P O P A H T S O P Y N J W Y D B H A O B T I V D T J T</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">从理查德·布兰森到诺贝尔奖得主作家托妮·莫里森，从米歇尔·奥巴马到萨姆·奥特曼，他们的想法都始于一张纸。而令人惊讶的是：在纸上，你不仅仅是在写字，你是在用手画。我们的大脑对待它的方式与单纯的打字非常不同。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-9">
+      <div class="chunk-head">
+        <span class="chunk-no">块 9</span>
+        <span class="chunk-size">65 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">When you type, every keystroke is the same motion. One of your fingers pressing down A or Z, love letter or legal brief, the physical act of creating each letter is identical, which is great for speed. But, when you write by hand, &gt;&gt; &gt;&gt; every letter is a unique physical experience. The pressure of the pen, the speed of the stroke, the curve of each shape.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">keystroke same, unique physical experience</div>
+        <div class="hint-letters">W Y T E K I T S M O O Y F P D A O Z L L O L B T P A O C E L I I W I G F S B W Y W B H E L I A U P E T P O T P T S O T S T C O E S</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">当你打字时，每次击键都是相同的动作。你的一个手指按下A或Z，情书或法律简报，创造每个字母的物理动作都是相同的，这对速度很好。但是，当你手写时，每个字母都是独特的物理体验。笔的压力、笔画的速度、每个形状的曲线。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-10">
+      <div class="chunk-head">
+        <span class="chunk-no">块 10</span>
+        <span class="chunk-size">52 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">In neuroscience, this is called haptic perception. Your brain tags each idea with a sensory fingerprint. The thought does not just live on paper. It lives in your body. Every letter you write gives shape to your thoughts. Current science shows that even doodling seems to lower cortisol and reduce performance anxiety. &gt;&gt; &gt;&gt;</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">haptic perception, sensory fingerprint, doodling</div>
+        <div class="hint-letters">I N T I C H P Y B T E I W A S F T T D N J L O P I L I Y B E L Y W G S T Y T C S S T E D S T L C A R P A</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">在神经科学中，这被称为触觉感知。你的大脑为每个想法贴上感官指纹。思想不仅活在纸上，它还活在你的身体里。你写的每个字母都赋予你的思想以形状。当前科学表明，甚至涂鸦似乎也能降低皮质醇并减少表现焦虑。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-11">
+      <div class="chunk-head">
+        <span class="chunk-no">块 11</span>
+        <span class="chunk-size">47 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">And, here&#39;s my favorite example. J.K. Rowling wrote the first chapters of Harry Potter by hand in a cafe in Edinburgh while she was surviving on government benefits, anxious about her future. A single mother, single pen, a piece of paper, 450 million copies sold.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">J.K. Rowling, single mother, 450 million</div>
+        <div class="hint-letters">A H M F E J K R W T F C O H P B H I A C I E W S W S O G B A A H F A S M S P A P O P M C S</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">这是我最喜欢的例子。J.K.罗琳在爱丁堡的一家咖啡馆里手写了《哈利·波特》的前几章，当时她靠政府救济金生活，对未来充满焦虑。一位单身母亲，一支笔，一张纸，卖出了4.5亿册。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-12">
+      <div class="chunk-head">
+        <span class="chunk-no">块 12</span>
+        <span class="chunk-size">43 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Now, of course, not everything belongs on paper. But, once you know when to use paper, it changes how you think, how you create, and how you even feel. Here&#39;s the framework I call the three originals. The first one is invention.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">not everything, three originals, invention</div>
+        <div class="hint-letters">N O C N E B O P B O Y K W T U P I C H Y T H Y C A H Y E F H T F I C T T O T F O I I</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">现在，当然，并非所有东西都属于纸上。但是，一旦你知道何时使用纸张，它就会改变你的思考方式、创造方式，甚至感受方式。这是我称之为“三个原创”的框架。第一个是发明。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-13">
+      <div class="chunk-head">
+        <span class="chunk-no">块 13</span>
+        <span class="chunk-size">60 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">What do you do when you need to generate something that doesn&#39;t exist in the world yet? A new idea, a solution, a direction, a strategy. Use paper to write whatever comes to mind. The rule here is simple. Create, don&#39;t criticize. While you&#39;re generating, tell your internal judge to take a vacation. Be free. Be messy.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">generate new, create don&#39;t criticize</div>
+        <div class="hint-letters">W D Y D W Y N T G S T D E I T W Y A N I A S A D A S U P T W W C T M T R H I S C D C W Y G T Y I J T T A V B F B M</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">当你需要生成世界上还不存在的东西时，你会怎么做？一个新想法、一个解决方案、一个方向、一个策略。用纸写下任何想到的东西。这里的规则很简单：创造，不要批评。当你在生成时，告诉你内心的法官去度假。自由一点。凌乱一点。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-14">
+      <div class="chunk-head">
+        <span class="chunk-no">块 14</span>
+        <span class="chunk-size">39 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Write whatever comes to mind, fragments, flashes of completely unrelated thoughts, doodles, drawings. You want to give your brain some breathing room so it can fly [snorts] through the white space and make connections it hasn&#39;t made before.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">fragments, breathing room, connections</div>
+        <div class="hint-letters">W W C T M F F O C U T D D Y W T G Y B S B R S I C F S T T W S A M C I H M B</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">写下任何想到的东西，片段、完全不相关的想法的闪光、涂鸦、图画。你想给你的大脑一些呼吸空间，这样它就能飞过空白，建立以前没有建立的联系。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-15">
+      <div class="chunk-head">
+        <span class="chunk-no">块 15</span>
+        <span class="chunk-size">78 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">The second is introspection. This is where the fog refuses to lift. I remember when I used to feel overwhelmed or defeated or angry or stuck, I would use paper as my friend, my external mind. It&#39;s hard to think your way out of any emotional fog. Sometimes, though, you can give it a language. Label your feelings. Name them. Accept them. Navigate the inner maze. Let the page carry the burden so you can feel light.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">introspection, emotional fog, label feelings</div>
+        <div class="hint-letters">T S I I T I W T F R T L I R W I U T F O O D O A O S I W U P A M F M E M I H T T Y W O O A E F S T Y C G I A L L Y F N T A T N T I M L T P C T B S Y C F L</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">第二个是内省。这是迷雾拒绝消散的地方。我记得当我感到不堪重负、挫败、愤怒或卡住时，我会把纸当作我的朋友，我的外部大脑。很难通过思考走出任何情绪迷雾。不过，有时你可以给它一种语言。标记你的感受。命名它们。接受它们。导航内心的迷宫。让页面承载负担，这样你就能感到轻松。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-16">
+      <div class="chunk-head">
+        <span class="chunk-no">块 16</span>
+        <span class="chunk-size">50 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Once it&#39;s out, you can see it. And, once you can see it, you can move. And, by the way, sometimes typing feverishly also works for me because it captured the stream of consciousness. But, usually, I find the slower process of writing on paper produces much deeper catharsis. &gt;&gt; &gt;&gt;</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">see it, move, deeper catharsis</div>
+        <div class="hint-letters">O I O Y C S I A O Y C S I Y C M A B T W S T F A W F M B I C T S O C B U I F T S P O W O P P M D C</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">一旦它出来了，你就能看到它。一旦你能看到它，你就能行动。顺便说一句，有时疯狂打字对我也有效，因为它捕捉了意识流。但通常，我发现纸上书写的较慢过程产生更深的宣泄。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-17">
+      <div class="chunk-head">
+        <span class="chunk-no">块 17</span>
+        <span class="chunk-size">62 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">And, the third is intuition. Einstein reportedly said, &#34;If he had 1 hour to solve a problem, he would spend 55 minutes defining it and 5 minutes solving it.&#34; That&#39;s first principle thinking. Untangling the problem itself. What do I actually know to be true? What am I assuming? How do I formulate this problem? That&#39;s where paper comes handy.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">intuition, Einstein, first principle</div>
+        <div class="hint-letters">A T T I I E R S I H H H T S A P H W S M D I A M S I T F P T U T P I W D I A K T B T W A I A H D I F T P T W P C H</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">第三个是直觉。据报道，爱因斯坦曾说：“如果他有1小时解决问题，他会花55分钟定义问题，5分钟解决问题。”这就是第一性原理思维。解开问题本身。我实际知道什么是真的？我在假设什么？我如何表述这个问题？这就是纸派上用场的地方。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-18">
+      <div class="chunk-head">
+        <span class="chunk-no">块 18</span>
+        <span class="chunk-size">51 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">So, invention, introspection, and intuition. Now, why do I call them three originals? Because they are the three unique traits that make you and me truly human. No other human or machine can do those three steps exactly the same way that you&#39;ll do them. They are like your fingerprints.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">three originals, unique traits, fingerprints</div>
+        <div class="hint-letters">S I I A I N W D I C T T O B T A T T U T T M Y A M T H N O H O M C D T T S E T S W T Y D T T A L Y F</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">所以，发明、内省和直觉。现在，为什么我称它们为三个原创？因为它们是使你和我真正成为人类的三个独特特征。没有其他人类或机器能以与你完全相同的方式完成这三个步骤。它们就像你的指纹。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-19">
+      <div class="chunk-head">
+        <span class="chunk-no">块 19</span>
+        <span class="chunk-size">73 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Now, let&#39;s talk about staring down the void because maybe you&#39;re thinking, &#34;All right, this sounds right, but the moment I face a blank page, I always freeze.&#34; Does it happen to you? Researchers from Princeton and UCLA found that students who took notes by hand understood concepts more deeply than those who type. Now, the typists recorded more words, but they ended up understanding less. More speed with less depth.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">blank page freeze, Princeton UCLA, more speed less depth</div>
+        <div class="hint-letters">N L T A S D T V B M Y T A R T S R B T M I F A B P I A F D I H T Y R F P A U F T S W T N B H U C M D T T W T N T T R M W B T E U U L M S W L D</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">现在，让我们谈谈直面虚空，因为也许你在想：“好吧，这听起来是对的，但每当我面对空白页面时，我总是僵住。”这发生在你身上吗？普林斯顿和加州大学洛杉矶分校的研究人员发现，手写笔记的学生比打字的学生更深入地理解概念。打字者记录了更多的单词，但最终理解得更少。速度更快，深度更浅。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-20">
+      <div class="chunk-head">
+        <span class="chunk-no">块 20</span>
+        <span class="chunk-size">98 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">So, if the evidence is this clear, why don&#39;t we use paper all the time? Because we don&#39;t like staring at the blank page. You know, the blank page syndrome is exactly what drives all of us to ChatGPT. Type something, anything, and within 3 seconds, you&#39;re going to get three paragraphs. Instant relief, &gt;&gt; [snorts] &gt;&gt; but only to the symptom. The underlying cause never gets addressed because if you shy away from the most uncomfortable moment in all of creative and intellectual work, that blank page, then you&#39;re shying away from clarity and originality.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">blank page syndrome, ChatGPT, shy away</div>
+        <div class="hint-letters">S I T E I T C W D W U P A T T B W D L S A T B P Y K T B P S I E W D A O U T C T S A A W S Y G T G T P I R S B O T T S T U C N G A B I Y S A F T M U M I A O C A I W T B P T Y S A F C A O</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">所以，如果证据如此明确，为什么我们不一直使用纸张？因为我们不喜欢盯着空白页面。你知道，空白页面综合征正是驱使我们所有人使用ChatGPT的原因。输入一些东西，任何东西，3秒钟内，你就会得到三段文字。瞬间解脱，但只是治标。根本原因从未得到解决，因为如果你回避所有创造性和智力工作中最不舒服的时刻——那个空白页面，那么你就是在回避清晰和原创。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-21">
+      <div class="chunk-head">
+        <span class="chunk-no">块 21</span>
+        <span class="chunk-size">114 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">In psychology, it&#39;s called desired difficulty. The harder your brain has to work to generate a thought, the deeper it gets wired in. The strong resistance is what gives rise to strong results. But, doing it without judgment is hard. Here&#39;s what happens to all of us. A friend of mine is one of the best cooks I know. Cooking is her calling. She loses herself in it, and every dish is a masterclass. But, then there are weeks where she just hates cooking. I asked her about it, and she said, &#34;That&#39;s when my mother-in-law is visiting, and she stands right there next to me in the kitchen.&#34;</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">desired difficulty, cook friend, mother-in-law</div>
+        <div class="hint-letters">I P I C D D T H Y B H T W T G A T T D I G W I T S R I W G R T S R B D I W J I H H W H T A O U A F O M I O O T B C I K C I H C S L H I I A E D I A M B T T A W W S J H C I A H A I A S S T W M M I L I V A S S R T N T M I T K</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">在心理学中，这被称为“合意困难”。你的大脑越努力生成一个想法，它就越深入地被连接。强大的阻力才能产生强大的结果。但是，在没有评判的情况下做到这一点很难。以下是我们所有人都会遇到的情况。我的一个朋友是我认识的最好的厨师之一。烹饪是她的使命。她沉浸其中，每道菜都是大师课。但是，有些星期她就是讨厌做饭。我问她怎么回事，她说：“那是我婆婆来访的时候，她就站在厨房里我旁边。”</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-22">
+      <div class="chunk-head">
+        <span class="chunk-no">块 22</span>
+        <span class="chunk-size">73 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">So, no matter how good you are at what you do, when you have to do it while being judged, there&#39;s no chance you&#39;re going to create your masterpiece. So, I think the blank page is not our problem. The real problem is our inner judge that&#39;s staring at it. And, that inner voice is telling you that you have nothing new to say. Well, don&#39;t listen to it.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">judged, inner judge, don&#39;t listen</div>
+        <div class="hint-letters">S N M H G Y A A W Y D W Y H T D I W B J T N C Y G T C Y M S I T T B P I N O P T R P I O I J T S A I A T I V I T Y T Y H N N T S W D L T I</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">所以，无论你多么擅长你所做的事，当你必须在被评判的情况下做时，你就不可能创造出你的杰作。所以，我认为空白页面不是我们的问题。真正的问题是我们内心的法官在盯着它。那个内心的声音告诉你，你没有什么新东西可说。好吧，别听它的。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-23">
+      <div class="chunk-head">
+        <span class="chunk-no">块 23</span>
+        <span class="chunk-size">75 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">When you sit down in front of that blank page, you want to quickly form precise ideas. Those four words are your four judges. Quickly form precise ideas. Let&#39;s take each one. First, quickly. Why rush? What&#39;s the rush? Your best thinking never arrives on schedule. So, give it 15 minutes, maybe 20 minutes. Stare at it for a while. The point of the paper is to slow you down. Quickly is overrated.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">four judges, quickly, slow down</div>
+        <div class="hint-letters">W Y S D I F O T B P Y W T Q F P I T F W A Y F J Q F P I L T E O F Q W R W T R Y B T N A O S S G I M M M S A I F A W T P O T P I T S Y D Q I O</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">当你坐在空白页面前时，你要快速形成精确的想法。这四个词是你的四个法官。快速形成精确的想法。让我们逐一来看。第一，快速。为什么要匆忙？急什么？你最好的思考从不按计划到来。所以，给它15分钟，也许20分钟。盯着它看一会儿。纸的意义是让你慢下来。快速被高估了。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-24">
+      <div class="chunk-head">
+        <span class="chunk-no">块 24</span>
+        <span class="chunk-size">72 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Second, form. Nothing on this page needs to be well-formed. Half a thought, good. Disconnected words, great. An arrow pointing nowhere, even better. All of it counts. No one&#39;s going to see this piece of paper but you. Third, precise. Now, this is the biggest trap for a lot of us. Be random. Be imprecise. Let it flow. Even if you haven&#39;t found any words yet, write them anyway.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">form, precise, biggest trap</div>
+        <div class="hint-letters">S F N O T P N T B W F H A T G D W G A A P N E B A O I C N O G T S T P O P B Y T P N T I T B T F A L O U B R B I L I F E I Y H F A W Y W T A</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">第二，形成。这个页面上的任何东西都不需要形式良好。半个想法，很好。不连贯的词语，很棒。一个指向虚无的箭头，更好。所有这些都算数。除了你，没有人会看到这张纸。第三，精确。现在，这对我们很多人来说是个最大的陷阱。随机一点。不精确一点。让它流动。即使你还没有找到任何词语，也把它们写下来。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-25">
+      <div class="chunk-head">
+        <span class="chunk-no">块 25</span>
+        <span class="chunk-size">82 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">And fourth, ideas. It does not have to be a great idea or a new idea or even an idea. It can be a feeling, a question, a word, a phrase, a doodle, a shape. Whatever shows up in your head is yours. So, go ahead and fire all those four judges. And, remember, you don&#39;t need to fill that page. You just have to empty your mind. Do that honestly enough, and that blank page will take care of itself.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">ideas, fire judges, empty your mind</div>
+        <div class="hint-letters">A F I I D N H T B A G I O A N I O E A I I C B A F A Q A W A P A D A S W S U I Y H I Y S G A A F A T F J A R Y D N T F T P Y J H T E Y M D T H E A T B P W T C O I</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">第四，想法。它不必是一个伟大的想法，或一个新想法，甚至不必是一个想法。它可以是一种感觉、一个问题、一个词、一个短语、一个涂鸦、一个形状。任何出现在你脑海里的东西都是你的。所以，继续吧，解雇所有这四个法官。记住，你不需要填满那页纸。你只需要清空你的头脑。足够诚实地做到这一点，空白页面会自己照顾自己。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-26">
+      <div class="chunk-head">
+        <span class="chunk-no">块 26</span>
+        <span class="chunk-size">62 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">You know, every idea has a journey and it needs many vehicles, paper, keyboard, and AI. They&#39;re not rivals, they&#39;re partners. You just need to build a system to integrate them. The core question behind the system is not about which tool is best, it&#39;s what your idea needs next. So, there are three ways to think about it.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">journey, vehicles, partners, what idea needs</div>
+        <div class="hint-letters">Y K E I H A J A I N M V P K A A T N R T P Y J N T B A S T I T T C Q B T S I N A W T I B I W Y I N N S T A T W T T A I</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">你知道，每个想法都有一段旅程，它需要许多载体：纸、键盘和AI。它们不是竞争对手，它们是合作伙伴。你只需要建立一个系统来整合它们。系统背后的核心问题不是哪个工具最好，而是你的想法下一步需要什么。所以，有三种思考方式。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-27">
+      <div class="chunk-head">
+        <span class="chunk-no">块 27</span>
+        <span class="chunk-size">80 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">First, if your idea needs freedom, go to paper. When the idea is still fragile, you know, it&#39;s a feeling, a fragment, a question that won&#39;t leave you alone. Still in its embryonic stage, it needs time and space to be born. That&#39;s where paper is perfect because on paper you can let it breathe. Because there is no cursor blinking at you and waiting for you, no auto complete, no undo, just you and your freedom.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">freedom, fragile, paper perfect</div>
+        <div class="hint-letters">F I Y I N F G T P W T I I S F Y K I A F A F A Q T W L Y A S I I E S I N T A S T B B T W P I P B O P Y C L I B B T I N C B A Y A W F Y N A C N U J Y A Y F</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">第一，如果你的想法需要自由，就去用纸。当想法还很脆弱时，你知道，它是一种感觉、一个片段、一个萦绕不去的问题。还处于胚胎阶段，它需要时间和空间来诞生。这就是纸的完美之处，因为在纸上你可以让它呼吸。因为没有光标闪烁等着你，没有自动完成，没有撤销，只有你和你的自由。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-28">
+      <div class="chunk-head">
+        <span class="chunk-no">块 28</span>
+        <span class="chunk-size">116 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Second, if your idea needs form, go to the keyboard. Because you&#39;re at a point now when your idea has a pulse and it needs structure and some kind of sequence, sentences, but you still want to spend time with it. You want to be alone with it. That&#39;s where keyboard is very good. And finally, if the idea needs feedback, then go to AI by all means. It&#39;s your collaborator and your co-pilot. You can have a dialogue with it. It can challenge your idea, it can expand it, it can pressure test it, it can recombine it, find what&#39;s missing. This is where deep research is a great tool.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">form, keyboard, feedback, AI co-pilot</div>
+        <div class="hint-letters">S I Y I N F G T T K B Y A A P N W Y I H A P A I N S A S K O S S B Y S W T S T W I Y W T B A W I T W K I V G A F I T I N F T G T A B A M I Y C A Y C P Y C H A D W I I C C Y I I C E I I C P T I I C R I F W M T I W D R I A G T</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">第二，如果你的想法需要形式，就去用键盘。因为你现在处于一个阶段，你的想法有了脉搏，它需要结构和某种顺序、句子，但你仍然想和它相处。你想和它独处。这就是键盘非常好的地方。最后，如果想法需要反馈，那么一定要去用AI。它是你的合作者和副驾驶。你可以和它对话。它可以挑战你的想法，扩展它，压力测试它，重新组合它，找出缺失的部分。这就是深度研究是一个好工具的地方。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-29">
+      <div class="chunk-head">
+        <span class="chunk-no">块 29</span>
+        <span class="chunk-size">98 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Now, this framework is not a sequence. So, you can interchange keyboard and AI in any order of your choice. It all depends on what your idea needs next. For example, this video started on this paper, 30 minutes away from any screen. Just fragments, arrows, questions I couldn&#39;t answer yet. Then I went to the keyboard for structure, then AI for deep research and refinement, then back again on paper. When I got stuck, I doodled on paper, went for a walk. So, from paper to keyboard to AI to paper, you know, the loop continued.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">not sequence, interchange, loop continued</div>
+        <div class="hint-letters">N T F I N A S S Y C I K A A I A O O Y C I A D O W Y I N N F E T V S O T P M A F A S J F A Q I C A Y T I W T T K F S T A F D R A R T B A O P W I G S I D O P W F A W S F P T K T A T P Y K T L C</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">现在，这个框架不是一个顺序。所以，你可以按你选择的任何顺序互换键盘和AI。这一切都取决于你的想法下一步需要什么。例如，这个视频始于这张纸，远离任何屏幕30分钟。只是片段、箭头、我还无法回答的问题。然后我用键盘来构建结构，然后用AI进行深度研究和完善，然后回到纸上。当我卡住时，我在纸上涂鸦，去散步。所以，从纸到键盘到AI再到纸，你知道，循环继续。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-30">
+      <div class="chunk-head">
+        <span class="chunk-no">块 30</span>
+        <span class="chunk-size">86 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Your system is based on what you need next. Is it freedom? Is it form? Is it feedback? Your vehicle will change on this journey accordingly. But in the end, the journey starts with you and ends with you. And that&#39;s the most important takeaway from all of this. AI can amplify your ideas, expand them, polish them, even execute your ideas at a scale you never imagined, but it cannot create them for you. For that, it&#39;s you and that piece of paper.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">what you need next, starts with you, AI cannot create</div>
+        <div class="hint-letters">Y S I B O W Y N N I I F I I F I I F Y V W C O T J A B I T E T J S W Y A E W Y A T T M I T F A O T A C A Y I E T P T E E Y I A A S Y N I B I C C T F Y F T I Y A T P O P</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">你的系统基于你下一步需要什么。是自由吗？是形式吗？是反馈吗？你的载体将在这段旅程中相应地改变。但最终，旅程始于你，终于你。这是所有这一切中最重要的收获。AI可以放大你的想法，扩展它们，润色它们，甚至以你从未想象过的规模执行你的想法，但它不能为你创造它们。为此，只有你和那张纸。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-31">
+      <div class="chunk-head">
+        <span class="chunk-no">块 31</span>
+        <span class="chunk-size">82 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Today, AI is already smarter than us in many ways and intelligence is becoming cheap, it&#39;s becoming a commodity. So, what makes you irreducibly human? Your creation, your emotion, your intuition. You know, the three originals and paper protects all three of them. Think of a sculptor. They don&#39;t begin with polish, first comes the rough shape, you know, the messy first cuts, all that work that nobody sees. And if you polish too early, you&#39;ll ruin the sculpture.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">intelligence commodity, three originals, sculptor</div>
+        <div class="hint-letters">T A I A S T U I M W A I I B C I B A C S W M Y I H Y C Y E Y I Y K T T O A P P A T O T T O A S T D B W P F C T R S Y K T M F C A T W T N S A I Y P T E Y R T S</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">今天，AI在许多方面已经比我们更聪明，智能正变得廉价，它正在成为一种商品。那么，是什么让你不可还原地成为人类？你的创造、你的情感、你的直觉。你知道，三个原创，而纸保护所有这三个。想想雕塑家。他们不是从抛光开始，首先出现的是粗糙的形状，你知道，凌乱的第一刀，所有那些没人看到的工作。如果你过早抛光，你会毁掉雕塑。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-32">
+      <div class="chunk-head">
+        <span class="chunk-no">块 32</span>
+        <span class="chunk-size">99 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">That&#39;s why thinking on paper is so crucial because, you know, from the beginning of human progress, every giant leap began as a small, innocent, original idea, but each one of them was forged in solitude through messy first cuts. Your ideas are the same. When you shape them in solitude, they shape who you become and they shape the world around you. So, make your first cut. Make it yourself on a piece of paper before the world or the machine gets to reshape it for you. Because it&#39;s the most human thing you can do.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">crucial, forged in solitude, first cut</div>
+        <div class="hint-letters">T W T O P I S C B Y K F T B O H P E G L B A A S I O I B E O O T W F I S T M F C Y I A T S W Y S T I S T S W Y B A T S T W A Y S M Y F C M I Y O A P O P B T W O T M G T R I F Y B I T M H T Y C D</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">这就是为什么在纸上思考如此关键，因为你知道，从人类进步的开始，每一次巨大的飞跃都始于一个微小、天真、原创的想法，但每一个都是在孤独中通过凌乱的第一刀锻造出来的。你的想法也是一样。当你在孤独中塑造它们时，它们塑造了你成为谁，也塑造了你周围的世界。所以，做出你的第一刀。在世界或机器为你重塑它之前，自己在一张纸上做出第一刀。因为这是你能做的最人性化的事情。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-33">
+      <div class="chunk-head">
+        <span class="chunk-no">块 33</span>
+        <span class="chunk-size">28 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">If you liked this video, here&#39;s the latest one on how you can have many interests and still be amazingly successful. &gt;&gt; &gt;&gt; Thank you and I love you.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">liked video, many interests, thank you</div>
+        <div class="hint-letters">I Y L T V H T L O O H Y C H M I A S B A S T Y A I L Y</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">如果你喜欢这个视频，这里有一个最新的视频，关于如何拥有许多兴趣并且仍然非常成功。谢谢，我爱你们。</div>
+      </details>
+      
+    </article>
+    
+  </section>
+
+  <!-- ── 逐块复习表 ── -->
+  <section class="card" id="review">
+    <h2>🗓 逐块复习表</h2>
+    <p class="hint-line">块 1…背完后，在以下间隔日复习（间隔：D+1 / D+2 / D+4 / D+7 / D+15）。</p>
+    <div class="table-scroll">
+      <table class="review-table">
+        <thead>
+          <tr>
+            <th>块</th><th>背诵日</th>
+            <th>复习 D+1</th><th>复习 D+2</th><th>复习 D+4</th><th>复习 D+7</th><th>复习 D+15</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            <td>块 1</td>
+            <td>第1天<span class="lbl">2026-12-07 周一</span></td>
+            
+            <td>2026-12-08<span class="lbl">第2天</span></td>
+            
+            <td>2026-12-09<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-11<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-22<span class="lbl">第16天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 2</td>
+            <td>第1天<span class="lbl">2026-12-07 周一</span></td>
+            
+            <td>2026-12-08<span class="lbl">第2天</span></td>
+            
+            <td>2026-12-09<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-11<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-22<span class="lbl">第16天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 3</td>
+            <td>第1天<span class="lbl">2026-12-07 周一</span></td>
+            
+            <td>2026-12-08<span class="lbl">第2天</span></td>
+            
+            <td>2026-12-09<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-11<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-22<span class="lbl">第16天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 4</td>
+            <td>第1天<span class="lbl">2026-12-07 周一</span></td>
+            
+            <td>2026-12-08<span class="lbl">第2天</span></td>
+            
+            <td>2026-12-09<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-11<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-22<span class="lbl">第16天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 5</td>
+            <td>第2天<span class="lbl">2026-12-08 周二</span></td>
+            
+            <td>2026-12-09<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-10<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-12<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第17天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 6</td>
+            <td>第2天<span class="lbl">2026-12-08 周二</span></td>
+            
+            <td>2026-12-09<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-10<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-12<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第17天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 7</td>
+            <td>第2天<span class="lbl">2026-12-08 周二</span></td>
+            
+            <td>2026-12-09<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-10<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-12<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第17天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 8</td>
+            <td>第2天<span class="lbl">2026-12-08 周二</span></td>
+            
+            <td>2026-12-09<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-10<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-12<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第17天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 9</td>
+            <td>第3天<span class="lbl">2026-12-09 周三</span></td>
+            
+            <td>2026-12-10<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-11<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-13<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第18天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 10</td>
+            <td>第3天<span class="lbl">2026-12-09 周三</span></td>
+            
+            <td>2026-12-10<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-11<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-13<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第18天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 11</td>
+            <td>第3天<span class="lbl">2026-12-09 周三</span></td>
+            
+            <td>2026-12-10<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-11<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-13<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第18天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 12</td>
+            <td>第3天<span class="lbl">2026-12-09 周三</span></td>
+            
+            <td>2026-12-10<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-11<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-13<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第18天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 13</td>
+            <td>第4天<span class="lbl">2026-12-10 周四</span></td>
+            
+            <td>2026-12-11<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-12<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-17<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第19天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 14</td>
+            <td>第4天<span class="lbl">2026-12-10 周四</span></td>
+            
+            <td>2026-12-11<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-12<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-17<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第19天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 15</td>
+            <td>第4天<span class="lbl">2026-12-10 周四</span></td>
+            
+            <td>2026-12-11<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-12<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-17<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第19天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 16</td>
+            <td>第4天<span class="lbl">2026-12-10 周四</span></td>
+            
+            <td>2026-12-11<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-12<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-17<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第19天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 17</td>
+            <td>第5天<span class="lbl">2026-12-11 周五</span></td>
+            
+            <td>2026-12-12<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-13<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第20天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 18</td>
+            <td>第5天<span class="lbl">2026-12-11 周五</span></td>
+            
+            <td>2026-12-12<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-13<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第20天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 19</td>
+            <td>第5天<span class="lbl">2026-12-11 周五</span></td>
+            
+            <td>2026-12-12<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-13<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第20天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 20</td>
+            <td>第5天<span class="lbl">2026-12-11 周五</span></td>
+            
+            <td>2026-12-12<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-13<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第20天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 21</td>
+            <td>第6天<span class="lbl">2026-12-12 周六</span></td>
+            
+            <td>2026-12-13<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-19<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第21天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 22</td>
+            <td>第6天<span class="lbl">2026-12-12 周六</span></td>
+            
+            <td>2026-12-13<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-19<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第21天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 23</td>
+            <td>第6天<span class="lbl">2026-12-12 周六</span></td>
+            
+            <td>2026-12-13<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-19<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第21天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 24</td>
+            <td>第6天<span class="lbl">2026-12-12 周六</span></td>
+            
+            <td>2026-12-13<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-19<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第21天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 25</td>
+            <td>第7天<span class="lbl">2026-12-13 周日</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-17<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-20<span class="lbl">第14天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第22天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 26</td>
+            <td>第7天<span class="lbl">2026-12-13 周日</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-17<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-20<span class="lbl">第14天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第22天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 27</td>
+            <td>第7天<span class="lbl">2026-12-13 周日</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-17<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-20<span class="lbl">第14天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第22天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 28</td>
+            <td>第7天<span class="lbl">2026-12-13 周日</span></td>
+            
+            <td>2026-12-14<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-17<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-20<span class="lbl">第14天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第22天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 29</td>
+            <td>第8天<span class="lbl">2026-12-14 周一</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-21<span class="lbl">第15天</span></td>
+            
+            <td>2026-12-29<span class="lbl">第23天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 30</td>
+            <td>第8天<span class="lbl">2026-12-14 周一</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-21<span class="lbl">第15天</span></td>
+            
+            <td>2026-12-29<span class="lbl">第23天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 31</td>
+            <td>第8天<span class="lbl">2026-12-14 周一</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-21<span class="lbl">第15天</span></td>
+            
+            <td>2026-12-29<span class="lbl">第23天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 32</td>
+            <td>第8天<span class="lbl">2026-12-14 周一</span></td>
+            
+            <td>2026-12-15<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-16<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-21<span class="lbl">第15天</span></td>
+            
+            <td>2026-12-29<span class="lbl">第23天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 33</td>
+            <td>第9天<span class="lbl">2026-12-15 周二</span></td>
+            
+            <td>2026-12-16<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-17<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-19<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-22<span class="lbl">第16天</span></td>
+            
+            <td>2026-12-30<span class="lbl">第24天</span></td>
+            
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ── 每日打卡清单 ── -->
+  <section class="card" id="daily">
+    <h2>✅ 每日打卡清单</h2>
+    <p class="hint-line">点一下块号打卡完成，进度自动保存到本机。每天「新背」若干块 + 复习之前背过的块。</p>
+    <div class="cpd-row">
+      <label>每天新背</label>
+      <select id="cpd-select" onchange="setCpd(this.value)">
+        
+        <option value="1" >1 块</option>
+        
+        <option value="2" >2 块</option>
+        
+        <option value="3" >3 块</option>
+        
+        <option value="4" selected>4 块</option>
+        
+        <option value="5" >5 块</option>
+        
+        <option value="6" >6 块</option>
+        
+      </select>
+      <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
+      <span id="progress-text">0/0</span>
+    </div>
+    <div id="daily-list"></div>
+  </section>
+
+  <div class="footer">智读 · 背诵 · 意群分块 + 艾宾浩斯复习 · 学习进度保存在本机浏览器<br>
+    <a href="/recite/_English__auto-generated___The_Notebook_System_That_Saved_My_Brain__DownSub_com_?force=1" style="color:#9ab5ad; text-decoration:underline;">♻️ 重新生成</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var CFG = {
+    materialId: "_English__auto-generated___The_Notebook_System_That_Saved_My_Brain__DownSub_com_",
+    chunkCount: 33,
+    startDate: "2026-12-07",
+    intervals: [1, 2, 4, 7, 15],
+    defaultCpd: 4
+  };
+  var WEEKDAYS = ["周日","周一","周二","周三","周四","周五","周六"];
+
+  function parseISO(s){ var p=s.split("-"); return new Date(+p[0],+p[1]-1,+p[2]); }
+  function addDays(d,n){ var r=new Date(d); r.setDate(r.getDate()+n); return r; }
+  function iso(d){ return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2); }
+  function fmt(d){ return (d.getMonth()+1)+"月"+d.getDate()+"日"; }
+
+  function buildSchedule(cpd){
+    var perChunk=[], maxDay=0, i, day;
+    for(i=0;i<CFG.chunkCount;i++){
+      var learnDay=Math.floor(i/cpd)+1;
+      var reviewDays=CFG.intervals.map(function(d){return learnDay+d;});
+      maxDay=Math.max(maxDay, learnDay, reviewDays[reviewDays.length-1]);
+      perChunk.push({index:i+1, learnDay:learnDay, reviewDays:reviewDays});
+    }
+    var daily=[];
+    for(day=1;day<=maxDay;day++){
+      daily.push({
+        day:day,
+        learn: perChunk.filter(function(c){return c.learnDay===day;}).map(function(c){return c.index;}),
+        review: perChunk.filter(function(c){return c.reviewDays.indexOf(day)!==-1;}).map(function(c){return c.index;})
+      });
+    }
+    return {perChunk:perChunk, daily:daily, totalDays:maxDay};
+  }
+
+  function storageKey(cpd){ return "recite-"+CFG.materialId+"-cpd"+cpd; }
+  function loadChecks(cpd){
+    try{ return new Set(JSON.parse(localStorage.getItem(storageKey(cpd))||"[]")); }
+    catch(e){ return new Set(); }
+  }
+  function saveChecks(cpd,set){ localStorage.setItem(storageKey(cpd), JSON.stringify(Array.from(set))); }
+  function chipKey(day,idx,type){ return day+":"+idx+":"+type; }
+
+  function todayIndex(){
+    var diff = new Date(new Date().getFullYear(), new Date().getMonth(), new Date().getDate()) - parseISO(CFG.startDate);
+    return Math.floor(diff/86400000)+1;
+  }
+
+  function renderDaily(cpd){
+    var data=buildSchedule(cpd), checks=loadChecks(cpd);
+    var list=document.getElementById("daily-list");
+    list.innerHTML="";
+    var total=0, done=0, today=todayIndex();
+
+    data.daily.forEach(function(dp){
+      var card=document.createElement("div");
+      card.className="day-card"+(dp.day===today?" today":"");
+      var date=addDays(parseISO(CFG.startDate), dp.day-1);
+
+      var head=document.createElement("div");
+      head.className="day-head";
+      var no=document.createElement("span"); no.className="day-no"; no.textContent="第 "+dp.day+" 天";
+      var dt=document.createElement("span"); dt.className="day-date"; dt.textContent=fmt(date)+" "+WEEKDAYS[date.getDay()];
+      head.appendChild(no); head.appendChild(dt);
+      card.appendChild(head);
+
+      function addRow(label,cls,indices,type){
+        var row=document.createElement("div");
+        row.className="day-row";
+        var lab=document.createElement("span"); lab.className="row-label "+cls; lab.textContent=label;
+        row.appendChild(lab);
+        if(!indices.length){
+          var e=document.createElement("span"); e.className="empty-day"; e.textContent="今日无"+label;
+          row.appendChild(e);
+        } else {
+          indices.forEach(function(idx){
+            var key=chipKey(dp.day,idx,type), checked=checks.has(key);
+            total++;
+            if(checked) done++;
+            var chip=document.createElement("button");
+            chip.className="chip "+cls+(checked?" on":"");
+            chip.textContent="块 "+idx;
+            chip.onclick=function(){
+              if(checks.has(key)) checks.delete(key); else checks.add(key);
+              saveChecks(cpd,checks);
+              renderDaily(cpd);
+            };
+            row.appendChild(chip);
+          });
+        }
+        card.appendChild(row);
+      }
+
+      addRow("新背","new",dp.learn,"new");
+      addRow("复习","review",dp.review,"review");
+      list.appendChild(card);
+    });
+
+    var fill=document.getElementById("progress-fill");
+    fill.style.width = total? (done/total*100)+"%" : "0%";
+    document.getElementById("progress-text").textContent=done+"/"+total;
+  }
+
+  window.setCpd=function(v){ renderDaily(parseInt(v,10)||2); };
+  renderDaily(CFG.defaultCpd);
+})();
+
+function toggleBlank(btn){
+  var card=btn.closest(".chunk");
+  card.classList.toggle("blanked");
+  btn.textContent = card.classList.contains("blanked") ? "👀 显示原文" : "🙈 遮住自测";
+}
+</script>
+<script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); }); }
+</script>
+</body>
+</html>
