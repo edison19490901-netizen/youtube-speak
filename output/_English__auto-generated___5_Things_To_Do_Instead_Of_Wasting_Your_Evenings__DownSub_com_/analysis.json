@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "language": "en",
+    "source_type": "article",
+    "title": "[English (auto-generated)] 5 Things To Do Instead Of Wasting Your Evenings [DownSub.com]",
+    "truncated": false
+  },
+  "spoken_summary": {
+    "summary_zh": "成年后你大约只有22000个夜晚，如何度过这些夜晚决定了你醒来时拥有怎样的人生。\n全职工作者每年约有1437小时自由时间，相当于36个工作周，但自由时间并不自动变成更好的生活，关键在于你能否掌控自己的注意力。\n把夜晚看作银行账户：睡眠、创作、陪伴是存款，无意识刷屏是取款，而熬夜透支则是负债。\n用3C框架做决策：时钟（顺应你的生物钟）、指南针（明确身体、情感、职业三个投资方向）、气候（区分和平时期与战时状态）。\n当夜晚失控时，追求“足够的夜晚”而非完美夜晚：移除小事、反思三问、保护睡眠。\n最好的夜晚不只是结束一天，而是让你回归自己。",
+    "summary_en": "You have roughly 22,000 evenings as an adult—how you spend them shapes the life you wake up to.\nA full-time worker gets about 1,437 free hours a year, nearly 36 workweeks, but free time doesn't automatically become a better life; owning your attention is what matters.\nTreat your evening like a bank account: sleep, creative work, and loved ones are deposits; doomscrolling is a withdrawal; late nights are debt.\nUse the 3C framework: Clock (work with your chronotype), Compass (invest in physical, emotional, and vocational directions), and Climate (distinguish peacetime from wartime).\nWhen evenings go off the rails, aim for an 'enough evening': remove small decisions, reflect with three questions, and protect your sleep.\nThe best evenings don't just end the day—they return you to yourself.",
+    "script_zh": [
+      "你有没有算过，成年后你大概只有两万两千个夜晚？这个数字听起来很多，但其实用一天少一天。今天我想跟你聊聊，怎么把这些夜晚变成真正属于你的时间，而不是让它们悄悄溜走。",
+      "很多人觉得下班后的时间就是放松，但研究告诉我们，放松和恢复是两回事。如果你白天压力很大，与其瘫在沙发上刷手机，不如做点能改变状态的事，比如做顿饭、读十页书、或者出门散个步。这些才是给夜晚账户存款。",
+      "那怎么决定今晚该做什么呢？有一个简单的3C框架：时钟、指南针和气候。时钟是让你顺应自己的生物钟，别盲目学别人早起；指南针是让你看清身体、情感和职业这三个投资方向；气候是让你分清现在是和平时期还是战时状态，战时就得收缩战线，只保生存。",
+      "当然，生活不会总是按计划来。如果今晚已经一团糟，别追求完美夜晚，追求“足够的夜晚”就好。做三件事：移除那些不必要的小决定，花两分钟问自己三个问题——今天学到了什么、改善了什麼、为什么而笑，然后好好保护你的睡眠。",
+      "两万两千个夜晚，说多不多，说少不少。关键不在于你做了多少事，而在于这些夜晚有没有让你回到自己。从今晚开始，试着把你的夜晚当成一个银行账户来经营吧。"
+    ],
+    "script_en": [
+      "Have you ever calculated how many evenings you actually have? If you live to 80, you get about 22,000 evenings as an adult. That's your entire allotment. Today I want to talk about how to make those evenings truly yours instead of letting them slip away.",
+      "A lot of people think after-work hours are just for relaxing, but research shows that relaxation and recovery are not the same thing. If you've had a stressful day, instead of collapsing on the couch and scrolling, do something that changes your state—cook a meal, read ten pages, or take a walk. That's a deposit into your evening bank account.",
+      "So how do you decide what tonight should be about? There's a simple 3C framework: Clock, Compass, and Climate. Clock means working with your chronotype instead of blindly copying someone else's morning routine. Compass means identifying which accounts need funding—your body, your relationships, or your career. And Climate means knowing whether you're in peacetime or wartime; in wartime, you narrow the fight and focus on survival.",
+      "Of course, life doesn't always go according to plan. If your evening has already gone off the rails, don't chase the perfect evening—aim for what I call an 'enough evening.' Do three things: remove small decisions, ask yourself three questions before bed—what did I learn, what did I improve, what made me smile—and protect your sleep.",
+      "You have about 22,000 evenings. That's not a lot, but it's enough. What matters isn't how much you cram in, but whether those evenings return you to yourself. Starting tonight, try treating your evenings like a bank account you actually want to grow."
+    ]
+  },
+  "deconstruction": {
+    "overview": "这篇文章以“夜晚是有限资源”为切入点，用数据（22000个夜晚、1437小时）建立紧迫感，然后提出“夜晚银行账户”的比喻和3C决策框架，再通过个人故事和商业案例论证，最后给出“足够的夜晚”的实操方案。整体结构是“问题—框架—论证—行动”的经典说服路径，风格亲切、口语化，善用比喻和对比，既有理性数据又有感性故事。",
+    "sections": [
+      {
+        "title": "开场：夜晚的有限性与重要性",
+        "role": "引入",
+        "argument": "成年后你只有约22000个夜晚，如何度过这些夜晚决定了你的人生质量。",
+        "evidence": "数据：活到80岁约有22000个夜晚；作者身份背书（CEO、投资人、董事会成员）。",
+        "technique": "数据冲击 + 权威背书 + 设问（“你拿它们做什么？”）"
+      },
+      {
+        "title": "自由时间的隐藏价值",
+        "role": "提出论点",
+        "argument": "全职工作者每年有1437小时自由时间，相当于36个工作周，这是一笔巨大的隐藏财富。",
+        "evidence": "美国劳工统计局数据：工作日每天3.18小时，周末/假日5.8小时；每年约45个工作周。",
+        "technique": "引用权威数据 + 类比（“几乎另一个职业藏在你的年份里”）"
+      },
+      {
+        "title": "注意力与夜晚银行账户",
+        "role": "论证",
+        "argument": "自由时间不等于掌控，只有掌控注意力才算真正拥有时间；夜晚像银行账户，有存款、取款和负债。",
+        "evidence": "对比白天有护栏（日历、团队、角色）和晚上护栏消失；引用《应用心理学杂志》研究说明放松与恢复不同；个人熬夜透支的例子。",
+        "technique": "对比 + 比喻（银行账户）+ 引用研究 + 个人经历"
+      },
+      {
+        "title": "3C框架之时钟：顺应生物钟",
+        "role": "论证",
+        "argument": "不要盲目模仿别人的作息，要根据自己的生物钟类型安排不同性质的工作。",
+        "evidence": "蒂姆·库克早起、奥巴马和丘吉尔晚睡的例子；作者自身晚睡型；按精力状态分配任务（精准工作、想象工作、收尾恢复）。",
+        "technique": "举例 + 对比 + 反问（“你的最佳时刻不是亿万富翁告诉你的那个小时”）"
+      },
+      {
+        "title": "3C框架之指南针：三个投资方向",
+        "role": "论证",
+        "argument": "夜晚投资要有明确方向：身体、情感、职业，三者不可偏废。",
+        "evidence": "作者在波士顿做help desk时利用夜晚学习技术、主动找项目、结识导师Paul Abramson并最终获得MIT推荐信的故事；反思自己忽视情感和锻炼的陷阱。",
+        "technique": "讲故事 + 个人反思 + 排比（三个方向）"
+      },
+      {
+        "title": "3C框架之气候：和平时期与战时状态",
+        "role": "论证",
+        "argument": "夜晚的安排要随人生阶段和外部环境变化，战时状态要收缩聚焦。",
+        "evidence": "OpenAI在Gemini竞争下宣布“红色代码”，推迟或取消多个项目，集中资源到ChatGPT；创始人融资、新生儿母亲、对冲基金分析师等不同场景的对比。",
+        "technique": "商业案例 + 类比 + 排比（不同人的夜晚不同）"
+      },
+      {
+        "title": "足够的夜晚：失控时的三个动作",
+        "role": "转折与行动方案",
+        "argument": "当夜晚失控时，不要追求完美，追求“足够的夜晚”：移除、反思、休息。",
+        "evidence": "奥巴马、乔布斯、安娜·温图尔的简化决策例子；作者睡前三问；尼尔·德格拉斯·泰森关于睡眠的幽默观点；哈佛医学院研究设备影响睡眠。",
+        "technique": "名人案例 + 排比 + 引用研究 + 幽默"
+      },
+      {
+        "title": "结尾：回归自我",
+        "role": "结论",
+        "argument": "最好的夜晚不只是结束一天，而是让你回归自己。",
+        "evidence": "重申22000个夜晚；人类是“human beings”却不善“being”的文字游戏。",
+        "technique": "首尾呼应 + 文字游戏 + 情感呼吁"
+      }
+    ],
+    "writing_techniques": [
+      {
+        "name": "数据冲击开场",
+        "example": "If you live to be 80, you'll have about 22,000 evenings as an adult. That is your entire allotment.",
+        "effect": "用具体数字制造紧迫感和稀缺感，让读者立刻意识到问题的严重性。"
+      },
+      {
+        "name": "核心比喻贯穿全文",
+        "example": "the best way to think about your evening is like a bank account. Some hours are deposits and some hours are withdrawals.",
+        "effect": "把抽象的时间管理具象化为银行账户，便于读者理解和记忆，并自然引出“存款、取款、负债”的细分。"
+      },
+      {
+        "name": "框架化命名（3C）",
+        "example": "I call it the 3C framework. Clock, compass, and climate.",
+        "effect": "用简洁易记的标签概括复杂决策，降低认知负担，增强传播力。"
+      },
+      {
+        "name": "个人故事增强可信度",
+        "example": "I was working as a help desk person. But for me, that room was such a gift because I didn't come from tech.",
+        "effect": "用亲身经历拉近与读者的距离，让方法论有血有肉，更具说服力。"
+      },
+      {
+        "name": "对比与排比",
+        "example": "A founder raising money for his startup, for example, does not have the same evening as someone in a stable career. A mother with a newborn does not have the same evening as a mother with a 12-year-old.",
+        "effect": "通过排比列举不同场景，强调“气候”差异，让读者对号入座，增强共鸣。"
+      },
+      {
+        "name": "首尾呼应",
+        "example": "开头：If you live to be 80, you'll have about 22,000 evenings as an adult. 结尾：60 years of adult life, roughly 22,000 evenings total. That's what you and I have.",
+        "effect": "强化核心数字，形成闭环，让文章结构完整，余味悠长。"
+      }
+    ]
+  },
+  "practical_application": {
+    "actionable_skills": [
+      {
+        "skill": "审计你的夜晚银行账户",
+        "how_to_apply": "拿一张纸，分三栏：存款（让你成长或恢复的事）、取款（消耗你的事）、负债（透支明天的事）。回顾过去一周的夜晚，把每项活动归类，计算大致时间比例。",
+        "example": "比如你发现过去一周有5个晚上刷短视频超过2小时（取款），只有1个晚上读书（存款），还有2天熬夜到凌晨（负债），那就明确了下周要减少取款、增加存款。"
+      },
+      {
+        "skill": "用3C框架做夜晚决策",
+        "how_to_apply": "每晚花1分钟问自己三个问题：1）我现在精力如何？（时钟）2）今晚哪个账户最需要投资——身体、情感还是职业？（指南针）3）我现在处于和平时期还是战时状态？（气候）。然后根据答案选择活动。",
+        "example": "如果你今天开了8小时会（精力低），明天有重要汇报（战时），那么今晚就选“恢复+准备”：散步20分钟（身体存款），然后花30分钟过一遍汇报材料（职业存款），其余时间放松。"
+      },
+      {
+        "skill": "设计“足够的夜晚”三动作",
+        "how_to_apply": "当夜晚失控时，不做完美计划，只做三件事：1）移除：关掉不必要的通知，简化晚餐选择；2）反思：睡前问自己“今天学到了什么？改善了什麼？为什么而笑？”；3）休息：设置15分钟睡前仪式（如读书、洗澡），并提前1小时远离屏幕。",
+        "example": "加班到9点回家，不要想着还要健身读书，而是：路上买好简单晚餐（移除决策），吃饭时回想三个问题（反思），然后洗澡、读几页书、11点前睡觉（休息）。"
+      },
+      {
+        "skill": "按生物钟分配任务类型",
+        "how_to_apply": "记录一周内自己不同时段的精力状态，找出“最清醒”“最有创意”“最疲惫”的时段，然后把精准工作（如写报告、算数据）放在最清醒时段，创意工作（如头脑风暴、写作）放在有创意时段，收尾和恢复（如整理邮件、放松）放在疲惫时段。",
+        "example": "如果你发现晚上8-10点思路最清晰，就把需要专注的学习或工作安排在这时；11点后脑子发木，就用来整理第二天待办和放松。"
+      },
+      {
+        "skill": "区分和平时期与战时状态",
+        "how_to_apply": "每周初评估本周是和平还是战时（如项目截止、家庭突发事件为战时）。和平时期按常规投资夜晚；战时则只保留一个核心目标，砍掉其他所有非必要活动。",
+        "example": "如果本周要上线产品（战时），就取消晚上的社交和课程，只保留睡眠和30分钟运动，其他时间全部投入工作；下周恢复和平时期再补回情感和健康投资。"
+      }
+    ],
+    "thinking_models": [
+      {
+        "model": "夜晚银行账户模型",
+        "explanation": "把时间看作金融账户，区分存款（增值）、取款（消耗）和负债（透支未来），强调长期复利效应。",
+        "how_to_use": "在做任何夜晚活动前，问自己：这是存款、取款还是负债？尽量让存款大于取款，避免负债。适用于时间管理、精力管理、习惯养成等场景。"
+      },
+      {
+        "model": "3C决策框架（时钟、指南针、气候）",
+        "explanation": "从生物节律、价值方向和外部环境三个维度综合决策，避免单一维度思考。",
+        "how_to_use": "面对任何需要分配时间和精力的选择时，依次检查：我的生物钟适合吗？这符合我的长期方向吗？当前环境是和平还是战时？适用于职业规划、学习安排、项目优先级排序。"
+      },
+      {
+        "model": "和平/战时思维",
+        "explanation": "根据外部威胁程度切换模式：和平时期广积粮、多投资；战时收缩战线、集中资源求生存。",
+        "how_to_use": "定期评估自己所处的阶段，在战时敢于放弃次要目标，在和平时期敢于长期投资。适用于创业、项目管理、个人生活重大变故时的应对。"
+      },
+      {
+        "model": "足够的夜晚（足够主义）",
+        "explanation": "放弃完美主义，设定一个可接受的最低标准，在混乱中仍能保持核心习惯。",
+        "how_to_use": "当计划被打乱时，不问“如何做到完美”，而问“什么是足够”。适用于高压工作期、育儿期、旅行期间等无法维持常规的场景。"
+      },
+      {
+        "model": "注意力所有权",
+        "explanation": "时间自由不等于注意力自由，只有主动掌控注意力才算真正拥有时间。",
+        "how_to_use": "在开始任何活动前，有意识地选择注意力的投向，而不是被动反应。适用于对抗信息过载、减少无意识刷屏、提升深度工作能力。"
+      }
+    ]
+  },
+  "golden_words": {
+    "golden_sentences": [
+      {
+        "sentence": "Your evenings decide what kind of life you wake up to.",
+        "why_good": "简洁有力，用“wake up to”双关（醒来面对的生活/意识到），把夜晚和早晨因果相连，观点鲜明。",
+        "chinese_meaning": "你的夜晚决定了你醒来时面对怎样的生活。"
+      },
+      {
+        "sentence": "You own your time only when you own your attention.",
+        "why_good": "对仗工整，用“own”重复强调所有权，把时间和注意力绑定，观点深刻。",
+        "chinese_meaning": "只有掌控了注意力，你才真正拥有时间。"
+      },
+      {
+        "sentence": "The phrase free time makes us think these hours cost nothing, but every hour has an opportunity cost.",
+        "why_good": "用“cost nothing”和“opportunity cost”形成对比，揭示“免费时间”的认知陷阱，逻辑清晰。",
+        "chinese_meaning": "“自由时间”这个词让我们以为这些时间没有成本，但每个小时都有机会成本。"
+      },
+      {
+        "sentence": "Chronotype is not a permission to steal from tomorrow. It's a permission to stop following someone else's clock.",
+        "why_good": "用“not a permission... It's a permission...”的对比句式，重新定义生物钟的意义，有力且易记。",
+        "chinese_meaning": "生物钟不是让你向明天偷时间的许可证，而是让你停止跟随别人时钟的许可证。"
+      },
+      {
+        "sentence": "If your body has been ignored, your success will become too heavy a burden for you to carry. If your relationships are ignored, your success will get very lonely.",
+        "why_good": "排比句式，用“too heavy a burden”和“very lonely”具象化忽视身体和关系的后果，情感冲击强。",
+        "chinese_meaning": "如果你忽视了身体，成功会变成你无法承受的重担；如果你忽视了关系，成功会变得非常孤独。"
+      },
+      {
+        "sentence": "In peace time, your evenings can compound. In wartime, your evenings have only one job, survival.",
+        "why_good": "对比鲜明，用“compound”和“survival”两个词精准概括两种模式，节奏感强。",
+        "chinese_meaning": "和平时期，你的夜晚可以复利增长；战时，你的夜晚只有一个任务——生存。"
+      },
+      {
+        "sentence": "If your evening only works when life is perfect, you don't have a system, you have a fiction.",
+        "why_good": "用“system”和“fiction”押韵对比，一针见血地指出完美计划的虚幻性，令人印象深刻。",
+        "chinese_meaning": "如果你的夜晚只有在生活完美时才能运转，那你拥有的不是系统，而是幻想。"
+      },
+      {
+        "sentence": "The best evenings do not just end the day. They are enough to return you to yourself.",
+        "why_good": "结尾句，用“end the day”和“return you to yourself”形成递进，升华主题，余味悠长。",
+        "chinese_meaning": "最好的夜晚不只是结束一天，它们足以让你回归自己。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "allotment",
+        "context_sentence": "If you live to be 80, you'll have about 22,000 evenings as an adult. That is your entire allotment.",
+        "difficulty": "★★☆",
+        "chinese_note": "分配额，份额；常用于描述有限资源，如时间、金钱的分配。"
+      },
+      {
+        "word": "guardrails",
+        "context_sentence": "During the day, your role gives you guardrails.",
+        "difficulty": "★★☆",
+        "chinese_note": "护栏，比喻提供保护和约束的机制；常用于工作、项目管理场景。"
+      },
+      {
+        "word": "doom scrolling",
+        "context_sentence": "What if you have doom scrolling, social media, withdrawal?",
+        "difficulty": "★★☆",
+        "chinese_note": "无意识刷负面信息；现代数字生活常用词，指强迫性浏览坏消息。"
+      },
+      {
+        "word": "unwind",
+        "context_sentence": "But, what if you have had a rough day and you need to unwind?",
+        "difficulty": "★☆☆",
+        "chinese_note": "放松，解压；日常口语常用，指从紧张状态中恢复。"
+      },
+      {
+        "word": "chronotype",
+        "context_sentence": "A chronotype is basically your biological rhythm.",
+        "difficulty": "★★★",
+        "chinese_note": "生物钟类型；专业术语，指个体在一天中不同时段的精力节律。"
+      },
+      {
+        "word": "second wind",
+        "context_sentence": "And remember, at night when you get that second wind, don't mistake treating it like a second day.",
+        "difficulty": "★★☆",
+        "chinese_note": "恢复精力，第二次呼吸；比喻在疲劳后重新获得能量。"
+      },
+      {
+        "word": "double down",
+        "context_sentence": "So, I just doubled down on investing in skills and a better future for myself, building networks.",
+        "difficulty": "★★☆",
+        "chinese_note": "加倍下注，全力投入；源自赌博，常用于商业和个人发展。"
+      },
+      {
+        "word": "code red",
+        "context_sentence": "the CEO of OpenAI, Sam Altman, reportedly declared a code red inside the company.",
+        "difficulty": "★★☆",
+        "chinese_note": "红色警报，紧急状态；指最高级别的危机响应。"
+      },
+      {
+        "word": "narrow the night, narrow the fight",
+        "context_sentence": "If it's a wartime, narrow the night, narrow the fight.",
+        "difficulty": "★★★",
+        "chinese_note": "收缩夜晚，收缩战线；押韵的创造性表达，意为聚焦核心。"
+      },
+      {
+        "word": "landing strip",
+        "context_sentence": "First, have a 15-minute landing strip. That's your ritual before you go to sleep.",
+        "difficulty": "★★☆",
+        "chinese_note": "着陆跑道，比喻睡前缓冲仪式；形象表达从清醒到睡眠的过渡。"
+      },
+      {
+        "word": "semi-comatose",
+        "context_sentence": "if aliens came to our planet and watched us humans lie down semi-comatose for 1/3 of Earth's rotation",
+        "difficulty": "★★★",
+        "chinese_note": "半昏迷的；幽默夸张地描述睡眠状态，增加语言趣味。"
+      },
+      {
+        "word": "grounded",
+        "context_sentence": "Because the most grounded people I know share one habit.",
+        "difficulty": "★★☆",
+        "chinese_note": "脚踏实地的，沉稳的；形容人心理稳定、不浮躁。"
+      }
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4484,
+    "completion_tokens": 5247,
+    "total_tokens": 9731,
+    "cost_cny": 0.014978
+  }
+}
