@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "material_id": "_English__Asian_stars_pressured_to_speak_on_Chinese_man_s_killing_-_Asia_Specific_podcast__BBC_World",
+    "title": "[English] Asian stars pressured to speak on Chinese man’s killing - Asia Specific podcast, BBC World",
+    "language": "en",
+    "source_type": "article",
+    "truncated": false,
+    "created": "2026-12-16"
+  },
+  "material": {
+    "title_suggested": "[English] Asian stars pressured to speak on Chinese man’s killing - Asia Specific podcast, BBC World Service",
+    "language": "en",
+    "advice": "This transcript is full of spoken fillers (um, you know, like) and self-corrections, so recite from the clean meaning rather than word-for-word; treat each chunk's hint as a recall anchor. Long chunks like the Eileen Gu and Wang Leehom examples are best split into two breaths at the 'Um, so...' or 'And he...' boundaries. Watch tricky terms: 'model minority trope', 'kill line meme', 'visceral reaction', 'scrutinised', and 'structural racism' — drill these as fixed phrases before reciting the surrounding sentences.",
+    "chunks": [
+      {
+        "index": 1,
+        "text": "Koh Ewe, it's the crime that really sparked a lot of anger and shock around the world. The brutal killing of a Chinese chef in New York. And it seems like in China, some people are seeing it as a test of Asian solidarity.",
+        "hint": "crime sparks global anger",
+        "translation": "Koh Ewe，这起犯罪确实在全球引发了大量愤怒和震惊。一名中国厨师在纽约被残忍杀害。而在中国，一些人似乎将其视为对亚洲团结的考验。"
+      },
+      {
+        "index": 2,
+        "text": "That's right, Mariko. A lot of people see themselves in Jackie Liang, this hard working immigrant going to America to chase the American dream. That's why his death has sparked this whole wave of activism in the Asian-American community. But we're seeing in China as well, there's serious pressure on Chinese celebrities to speak out on this case as well.",
+        "hint": "immigrant dream, activism, celebrity pressure",
+        "translation": "没错，Mariko。很多人从Jackie Liang身上看到了自己——这个勤奋的移民去美国追逐美国梦。这就是为什么他的死在整个亚裔美国人社区引发了这一波行动主义浪潮。但我们在中国也看到，中国名人面临着就此案发声的巨大压力。"
+      },
+      {
+        "index": 3,
+        "text": "Yeah. And you wrote about it, didn't you? And when I was reading, I was wondering if the victim was Singaporean or Japanese or Korean. You know, if the reaction would have been quite similar. So let's unpack why that is.",
+        "hint": "nationality question, unpack why",
+        "translation": "是的。而且你写过相关报道，对吧？我读的时候在想，如果受害者是新加坡人、日本人或韩国人，反应会不会也差不多。那我们来剖析一下为什么会这样。"
+      },
+      {
+        "index": 4,
+        "text": "I'm Mariko in Singapore and this is Asia Specific from the BBC World Service, the podcast that brings you the biggest stories from the region with people who know the stories inside out. Koh Ewe is a journalist with the BBC's digital team. Welcome to Asia Specific. Thanks for having me here.",
+        "hint": "podcast intro, welcome",
+        "translation": "我是驻新加坡的Mariko，这里是BBC国际台的Asia Specific播客，为你带来该地区最重要的故事，嘉宾都是对这些故事了如指掌的人。Koh Ewe是BBC数字团队的记者。欢迎来到Asia Specific。感谢邀请。"
+      },
+      {
+        "index": 5,
+        "text": "And Koh Ewe and I are joined by Kun Huang, who's the assistant professor at the College of the Holy Cross in the United States, who has done a lot of research on transnational racial issues, including Afro-Asian interactions as well as Chinese media. Thank you so much for coming on the pod. Thank you for having me.",
+        "hint": "guest introduction, research background",
+        "translation": "Koh Ewe和我还有Kun Huang一起，他是美国圣十字学院的助理教授，在跨国种族问题方面做了大量研究，包括非亚互动以及中国媒体。非常感谢你来参加播客。感谢邀请。"
+      },
+      {
+        "index": 6,
+        "text": "So before we dive in, we're of course, talking about the killing of a Chinese chef in New York. His name is Liang Jie Cai, who was also known as Jackie. He was attacked by three teenagers while he was while he was going home from work on the 25th of November, he was beaten on both the train as well as the platform, and he died from brain injuries days later.",
+        "hint": "victim details, attack timeline",
+        "translation": "在我们深入之前，我们当然是在谈论一名中国厨师在纽约被杀的事件。他叫梁杰才，也叫Jackie。11月25日下班回家途中，他遭到三名青少年袭击，在列车和站台上都遭到殴打，几天后因脑损伤去世。"
+      },
+      {
+        "index": 7,
+        "text": "Kun, maybe if I could start with you, what's been your reaction to how this incident has been reported in the US as well as in China? I guess you know his background has been emphasised quite a lot. You know, described as a hard working chef who was chasing his American dream, sending money home, hoping to one day bring his son to the United States.",
+        "hint": "reaction to reporting, background emphasis",
+        "translation": "Kun，也许我可以先从你开始，你对这起事件在美国和中国的报道有何反应？我想他的背景被强调了很多。他被描述为一位勤奋的厨师，追逐美国梦，往家里寄钱，希望有一天能把儿子带到美国。"
+      },
+      {
+        "index": 8,
+        "text": "Yes, this case is generating a lot of response from the Chinese diaspora community, from the Asian-American communities. Um, and I think, um, definitely, um, the, his image of being a hard working chef, um, who's unfairly kind of, um, killed in this incident is generating a lot of sympathy among a large, um, number of people.",
+        "hint": "diaspora response, sympathy",
+        "translation": "是的，这起案件在中国侨民社区和亚裔美国人社区引发了大量反响。而且我认为，他作为勤奋厨师、在这起事件中被不公正杀害的形象，确实在很多人中引发了大量同情。"
+      },
+      {
+        "index": 9,
+        "text": "Um, and I do agree with you, Mariko, about the trope of the model minority, how in a lot of media narratives is depicted as such? Um, but I also think this may be one of the reasons why this case has been gathering so much attention that people from different kind of walk of lives and different kind of, um, political opinions are rallying around this case.",
+        "hint": "model minority trope, broad rallying",
+        "translation": "我同意你的看法，Mariko，关于模范少数族裔的刻板印象，很多媒体叙事中是这样描绘的。但我也认为这可能是这起案件获得如此多关注的原因之一，来自不同阶层和不同政治观点的人都在围绕这起案件团结起来。"
+      },
+      {
+        "index": 10,
+        "text": "Um, and I've also been seeing, um, people around me who were previously quite apolitical, um, kind of like tuning in to this incident and attending rallies for the first time, for example, um, and also organising, um, visuals, um, where they're based in the United States. So it became, I think a case where, um, for, I think some first generation immigrants, um, it's a moment of political awakening of like, we need to speak up and we need to step up and take action.",
+        "hint": "political awakening, first-gen immigrants",
+        "translation": "我还看到身边以前相当不关心政治的人开始关注这起事件，比如第一次参加集会，还在他们所在的美国组织视觉素材。所以我认为这起案件对某些第一代移民来说成了一个政治觉醒的时刻，就像我们需要发声，我们需要站出来采取行动。"
+      },
+      {
+        "index": 11,
+        "text": "koh Ewe, Kun was just talking about, I guess, a huge amount of reaction in the United States. Of course, we heard from the Chinese government condemning the attack and also urging the US to severely punish the perpetrators and prevent discriminatory violence. Uh, but you've been reporting on reaction from the Chinese public. Can you maybe give us a sense of what people in China have been saying about this?",
+        "hint": "government response, public reaction",
+        "translation": "Koh Ewe，Kun刚才谈到了美国的大量反应。当然，我们听到了中国政府谴责袭击，并敦促美国严惩肇事者、防止歧视性暴力。但你一直在报道中国公众的反应。你能给我们讲讲中国人在说什么吗？"
+      },
+      {
+        "index": 12,
+        "text": "Yeah. So like you said, Mariko, the Chinese Foreign Ministry has basically used this case as an example, telling the US to safeguard the security of Chinese citizens in the US. Um, state media has also gone on this narrative that, you know, this case really exemplifies the dangers that Asians face in America. It's something that they have, um, leaned into before this idea that the US is really unsafe.",
+        "hint": "foreign ministry, state media narrative",
+        "translation": "是的。就像你说的，Mariko，中国外交部基本上把这起案件当作一个例子，告诉美国要保障在美中国公民的安全。官方媒体也一直在讲这个叙事，即这起案件真正体现了亚洲人在美国面临的危险。这是他们之前就倾向的一种说法，即美国真的很不安全。"
+      },
+      {
+        "index": 13,
+        "text": "Um, earlier this year, there was this, uh, meme called the \"kill line\" in Chinese media, basically this idea that in the US, you're really just one, um, medical crisis or one unfortunate event away from severe, abject poverty. And this whole thing kind of fits into the narrative that the US is an unsafe place to be. And in comparison, China is where, um, you have this sense of, um, security and predictability.",
+        "hint": "kill line meme, US unsafe vs China secure",
+        "translation": "今年早些时候，中国媒体上有一个叫“斩杀线”的梗，基本上是说在美国，你离严重赤贫真的只差一场医疗危机或一次不幸事件。这整件事正好契合了美国是不安全之地的叙事。相比之下，中国是一个让人有安全感和可预测感的地方。"
+      },
+      {
+        "index": 14,
+        "text": "As for the Chinese internet, this is also something that they have latched on to. A lot of people see themselves in Liang Jie Cai, the chef who was brutally killed on the New York subway. Um, there are like something like two million Chinese immigrants in the US and a lot of them like Jackie Liang. Um, you know, they are just everymen. They work normal jobs, they send money home trying to support their families in China, which is why I think this case really struck a nerve there, especially when there was such confronting footage coming out from the incident that really, um, you know, triggered a kind of visceral reaction among people.",
+        "hint": "Chinese internet, everymen, visceral reaction",
+        "translation": "至于中国互联网，这也是他们抓住不放的事情。很多人从梁杰才身上看到了自己——这位在纽约地铁上被残忍杀害的厨师。美国大约有两百万中国移民，很多人就像Jackie Liang。他们只是普通人，做普通工作，往家里寄钱支持在中国的家人，所以我认为这起案件真的触动了那里的神经，尤其是当事件中如此令人震惊的画面流出时，真的在人们中引发了一种本能的反应。"
+      },
+      {
+        "index": 15,
+        "text": "Yeah. I mean, it's important to emphasise that the investigation is still underway in terms of the motive for the attack. And prosecutors have said that there's probably not enough evidence to bring hate crime charges on this. But, Kun, you said you know, people who have been to these demonstrations, even though they've been quite apolitical in the past. I saw quite a lot of comments, especially of the Asian American community, people who saw this attack as one of the anti-Asian violence crime. Is that how they see this incident?",
+        "hint": "investigation ongoing, hate crime question",
+        "translation": "是的。我的意思是，重要的是要强调，关于袭击动机的调查仍在进行中。检察官表示，可能没有足够证据提出仇恨犯罪指控。但是，Kun，你说过，参加这些示威的人，尽管过去相当不关心政治。我看到很多评论，尤其是亚裔美国人社区的，人们把这起袭击视为反亚裔暴力犯罪之一。他们是这么看待这起事件的吗？"
+      },
+      {
+        "index": 16,
+        "text": "I think, um, for many, um, although the result of the investigation is not yet clear. Um, one thing that we know is that hate crime is extremely hard to establish in the United States. So, um, people need to establish, um, racial motive in the attack, but I think people care less about, um, what they do care a lot about this incident, but a lot of people are saying, um, or are kind of reading themselves in speeding. Um, and they are sharing about their lived experience of feeling vulnerable in public spaces. As Asians.",
+        "hint": "hate crime hard to prove, lived vulnerability",
+        "translation": "我认为对很多人来说，尽管调查结果尚不清楚。我们知道的一件事是，在美国仇恨犯罪极难认定。所以人们需要确立袭击中的种族动机，但我认为人们不太在意这个，他们非常在意这起事件，但很多人说，或者某种程度上把自己代入其中。他们在分享自己作为亚洲人在公共场所感到脆弱的亲身经历。"
+      },
+      {
+        "index": 17,
+        "text": "Um, and many of them are saying that, um, like they probably wouldn't talk about this, um, or like bring this up. Um, if this didn't happen, but, um, people are kind of like processing their own kind of fear and grief and shock and also identifying themselves, like with Jackie Liang.",
+        "hint": "processing fear and grief",
+        "translation": "很多人说，如果这件事没有发生，他们可能不会谈论这个，或者提起这个。但人们某种程度上在消化自己的恐惧、悲伤和震惊，也在认同Jackie Liang。"
+      },
+      {
+        "index": 18,
+        "text": "Um, so Kun, you've been living in the US for a decade now. How has the anger and the protest movement you are seeing now, compared to the kind of protests that we've seen with the Black Lives Matter movement? And what about the Asian Lives Matter movement during Covid?",
+        "hint": "compare protest movements",
+        "translation": "那么Kun，你在美国生活了十年了。你现在看到的愤怒和抗议运动，与我们在“黑人的命也是命”运动中看到的抗议相比如何？新冠期间的“亚裔的命也是命”运动呢？"
+      },
+      {
+        "index": 19,
+        "text": "From what I've been reading, from social media posts and from news, um, I think the, the scale of the protests and also how fast people are organising is, um, pretty, um, exceptional. Um, and. In the Black Lives Matter protests. Um, if I remember correctly, I don't think, um, we've seen some that much presence of um, especially first gen, um, Chinese immigrants.",
+        "hint": "scale and speed, first-gen presence",
+        "translation": "从我读到的社交媒体帖子和新闻来看，我认为抗议的规模以及人们组织起来的速度相当罕见。而在“黑人的命也是命”抗议中，如果我没记错的话，我不认为我们看到了那么多第一代中国移民的身影。"
+      },
+      {
+        "index": 20,
+        "text": "Um, and with the stop Asian hate protests during the Covid years, um, there's some also, there's a lot of rallying, um, a lot of mobilising by the Asian communities. Um, and this time, at least in, in my personal, um, experience, I think, um, the, um, many first gen, um, immigrants, students, um, and um, kind of, um, foreign workers, um, speaking up.",
+        "hint": "stop Asian hate, many speaking up",
+        "translation": "而在新冠期间的“停止仇恨亚裔”抗议中，也有一些，亚裔社区有大量集会和动员。而这一次，至少以我个人的经验，我认为很多第一代移民、学生以及外籍工人在发声。"
+      },
+      {
+        "index": 21,
+        "text": "Koh Ewe, you were doing some research on how celebrities of Chinese or I guess Asian descent. They've come under quite a lot of pressure to speak out. Can you just give us some examples of who did things right in the eyes of the Chinese netizens and who didn't get it right?",
+        "hint": "celebrity pressure, examples",
+        "translation": "Koh Ewe，你在研究华裔或亚裔名人如何面临相当大的发声压力。你能给我们举一些例子，说明谁在中国网民眼中做对了，谁没做对吗？"
+      },
+      {
+        "index": 22,
+        "text": "Right. So this whole pressure on celebrities, I think, is one of the more interesting threads that have come out of this protest movement. I have three celebrities that I think fall into different categories of, you know, their response and how they're being received. Um, so let's start with MC Jin. He's American born rapper. Um, but he really rose to prominence in China because of his performance on this really popular rap competition TV show.",
+        "hint": "three categories, MC Jin",
+        "translation": "好的。所以这种对名人的压力，我认为是这场抗议运动中更有趣的线索之一。我有三位名人，我认为他们属于不同的类别，根据他们的回应以及他们被接受的方式。我们先从MC Jin开始。他是美国出生的说唱歌手。但他因为在一档非常受欢迎的嘻哈比赛电视节目上的表现而在中国真正成名。"
+      },
+      {
+        "index": 23,
+        "text": "Um, he was one of the earliest to post about Liang. He made a rap song about Liang, and he sang it in his car. And the lyrics were it really touched a lot of Chinese social media users. Um, who said that? You know, a lot of them who had experience living in the West before said that they had faced These are. They had faced discrimination, but they never really put it into words until they heard this rap song. Um, so that response was really well received by Chinese social media users.",
+        "hint": "rap song, touched users",
+        "translation": "他是最早发布关于Liang内容的人之一。他写了一首关于Liang的说唱歌曲，在车里唱。歌词真的打动了很多中国社交媒体用户。他们说什么？很多以前在西方生活过的人说他们曾面临这些。他们曾面临歧视，但在听到这首说唱歌曲之前从未真正用语言表达出来。所以这个回应在中国社交媒体用户中非常受欢迎。"
+      },
+      {
+        "index": 24,
+        "text": "Uh, the second category, I'll use the example of Wang Leehom to talk about that. He's a Taiwanese-American. At one point, he was one of the biggest names in Mandopop. That's Mandarin pop music. Um, he was cancelled around 2021 for infidelity. That's a separate story. Um, but he came under a lot of pressure in recent days to speak out about Jackie Liang, just because he's still semi-active in the entertainment industry. And he was such a, a beacon of like, Asian American pride.",
+        "hint": "Wang Leehom, Mandopop, pressure",
+        "translation": "第二个类别，我用王力宏的例子来谈。他是台裔美国人。他曾是华语流行音乐界最大的名字之一。华语流行音乐就是普通话流行音乐。他在2021年左右因不忠被抵制。那是另一回事。但最近几天他面临很大压力，要就Jackie Liang发声，因为他在娱乐圈仍然半活跃。而且他曾是亚裔美国人自豪感的灯塔。"
+      },
+      {
+        "index": 25,
+        "text": "And he basically had his whole career made in the Mandarin speaking market. Um, there were a lot of people asking him where his statement was on Jacky Liang. Um, he had posted a tribute to Warren Buffett on the day of Buffett's death, and people were like, okay, where is your tribute to Liang? Um, he came under this kind of pressure and the statement came, um, he also pledged to donate the proceeds from his concert in Brooklyn, which just happened over this past weekend, uh, to Jackie Liang's campaign, as well as to these programmes to support youth mentorship and violence prevention. That was really well received.",
+        "hint": "statement, concert proceeds, well received",
+        "translation": "他的整个职业生涯基本上都是在普通话市场建立的。很多人问他关于Jacky Liang的声明在哪里。他在巴菲特去世当天发了一条悼念巴菲特的帖子，人们就说，好吧，你对Liang的悼念在哪里？他面临这种压力，声明来了，他还承诺把上周末刚在布鲁克林举行的演唱会收益捐给Jackie Liang的筹款活动，以及支持青年导师和暴力预防的项目。这非常受欢迎。"
+      },
+      {
+        "index": 26,
+        "text": "The third one, which I think is the most interesting, was Eileen Gu. She's a Chinese American freestyle skier. Uh, she's really young, just 23 years old, but she has already carved out a name for herself in China, where she's recognised by the entire country as this symbol of Chinese pride. Um, she was brought up in America, but she famously decided to ski for China during the Olympics, and she won several gold medals for them as well. Um, so after that, her career really took off in China.",
+        "hint": "Eileen Gu, Chinese pride symbol",
+        "translation": "第三个，我认为最有趣的是谷爱凌。她是中美混血自由式滑雪运动员。她很年轻，才23岁，但她已经在中国闯出了名堂，全国都认可她是中国自豪感的象征。她在美国长大，但著名的是她决定在奥运会期间为中国滑雪，并为中国赢得了几枚金牌。在那之后，她的事业在中国真正起飞了。"
+      },
+      {
+        "index": 27,
+        "text": "She was she came under a lot of pressure like many others, to speak out. Um, not just because she's a Chinese celebrity, but because she's an Asian American. And that really put her in the spotlight. Um, after days of pressure. Her statement also finally came. But unlike Wang Leehom, her statement was scrutinsed by people and kind of dismissed as an attempt to be defensive rather than portraying genuine sympathy for Liang.",
+        "hint": "Eileen Gu statement scrutinized",
+        "translation": "她像许多其他人一样面临很大压力要发声。不仅因为她是中国名人，还因为她是亚裔美国人。这真的让她成为焦点。在几天的压力之后，她的声明终于也来了。但与王力宏不同，她的声明被人审视，并被斥为一种防御性的尝试，而不是表达对Liang的真正同情。"
+      },
+      {
+        "index": 28,
+        "text": "That's quite interesting because I read your article and I was wondering, you know, if the victim was another nationality, if he was Singaporean, you know, would an Olympic medalist from Singapore come under pressure to speak about it? If the victim was Korean or Japanese, what was your reaction when you were doing the research about the situation that I guess she found herself in.",
+        "hint": "nationality comparison, research reaction",
+        "translation": "这很有趣，因为我读了你的文章，我在想，如果受害者是另一个国籍，如果他是新加坡人，那么新加坡的奥运奖牌得主会面临压力就此发声吗？如果受害者是韩国人或日本人呢？你在研究她所处的处境时，你的反应是什么？"
+      },
+      {
+        "index": 29,
+        "text": "Yeah. No, I think this is something, um, Kun maybe be able to comment on this as well. Um, but it seems like this is something unique to China, um, both as an official narrative and also an expectation held by the public. In the case of Eileen Gu, a lot of the, uh, criticism that she came under is that a lot of her success right now is built by her, is her capitalising on the Chinese market.",
+        "hint": "unique to China, capitalising on market",
+        "translation": "是的。不，我认为这是Kun也许也能评论的事情。但这似乎是中国特色，既是官方叙事，也是公众持有的期望。就谷爱凌而言，她受到的很多批评是，她现在的很多成功是由她建立的，是她在利用中国市场。"
+      },
+      {
+        "index": 30,
+        "text": "Um, so these Chinese consumers are basically the ones who are buying the brands that she is representing, supporting her at the Olympics, giving her this kind of fame and this platform. And people are now expecting her to use her platform to speak up for them, the Chinese people. I also find it quite fascinating and also puzzling that there, um, a lot of netizens are putting so much, um, pressure on Eileen Gu.",
+        "hint": "consumers expect platform use",
+        "translation": "所以这些中国消费者基本上就是购买她所代表品牌的人，在奥运会上支持她，给她这种名声和平台。人们现在期望她利用自己的平台为他们——中国人民——发声。我也觉得相当迷人和令人困惑的是，很多网民给谷爱凌施加了如此大的压力。"
+      },
+      {
+        "index": 31,
+        "text": "What I've been reading are kind of like really, really young women speaking out saying that they have been kind of like fan of Eileen Gu, and they had a lot of expectations for her to really speak up. Um, and I think one of the response that I had was this young people are placing a lot of unrealistic expectations on celebrities, um, expecting them to be spokesperson for some Chinese, the Chinese diaspora. Um, and also as a kind of like moral role models as well.",
+        "hint": "young fans, unrealistic expectations",
+        "translation": "我读到的是非常非常年轻的女性在发声，说她们曾是谷爱凌的粉丝，对她真正发声有很多期望。我认为我的一个回应是，这些年轻人对名人寄予了很多不切实际的期望，期望他们成为某些中国人、中国侨民的代言人。以及作为某种道德榜样。"
+      },
+      {
+        "index": 32,
+        "text": "I also think it's worth noting here that, um, like, you know, the pressure on public figures to speak out for a cause that you really care about. Um, it's not unique to China. We have seen it in the US as well as well as other countries. Um, but I think what makes China stand out here is also the kind of really specific and extraordinarily high standards that they place on their Celebrities.",
+        "hint": "not unique, high standards",
+        "translation": "我还认为这里值得指出的是，对公众人物为你真正关心的事业发声的压力。这并非中国独有。我们在美国和其他国家也见过。但我认为中国突出之处还在于他们对名人施加的那种非常具体且异常高的标准。"
+      },
+      {
+        "index": 33,
+        "text": "It's not just about, um, you know, speaking out against injustice. Celebrities have been cancelled for much less than that. Wang Leehom, for example, had to leave the entertainment industry after being exposed for serial infidelity, according to his wife. We have seen celebrities being canceled merely by posting a photo that seems to suggest that they support Taiwanese sovereignty.",
+        "hint": "cancelled for less, examples",
+        "translation": "这不仅仅是关于发声反对不公。名人因远不及此的事情被抵制。例如，王力宏据其妻子曝光多次不忠后不得不离开娱乐圈。我们见过名人仅仅因为发了一张似乎暗示支持台湾主权的照片就被抵制。"
+      },
+      {
+        "index": 34,
+        "text": "Um, we have also seen recently Taiwanese celebrities who are really big in the mainland canceled after being spotted attending political rallies, things that they do in their personal lives. Um, people, Chinese netizens, Chinese social media users seem to think that, you know, they have a say just because they can harness their massive spending power to, um, either boost the celebrity or shut them out.",
+        "hint": "personal life, spending power",
+        "translation": "我们还看到最近在大陆非常受欢迎的台湾名人因被发现在参加政治集会——他们在个人生活中做的事情——而被抵制。中国网民、中国社交媒体用户似乎认为，他们有权发言，仅仅因为他们可以利用巨大的消费力来提升或封杀名人。"
+      },
+      {
+        "index": 35,
+        "text": "There's one point that I think might be good to mention. Um, but we haven't really discussed yet. Xi Jinping has this slogan about the rejuvenation of the great Chinese nation. Um, people of Chinese ethnicity abroad. They are called. They are known as Chinese sons and daughters. Um, I think this sort of the idea that anyone who has Chinese blood in them belong to, um, one big family, they belong to the same collective roots.",
+        "hint": "rejuvenation slogan, Chinese sons and daughters",
+        "translation": "有一点我认为可能值得提一下。但我们还没有真正讨论。习近平有关于中华民族伟大复兴的口号。海外华裔。他们被称为。他们被称为中华儿女。我认为这种观念是，任何有中国血统的人都属于一个大家庭，他们属于同样的集体根源。"
+      },
+      {
+        "index": 36,
+        "text": "Um, it's a big part of the reason why I think even in China, there's such outrage over Jackie Liang and the reason why there's such expectations on people who are also Chinese, who speak out for them, even though they might not be, um, Asian-American or they might not even have, uh, you know, been to the US before. Chinese celebrities at home are being pressured to speak out the same way.",
+        "hint": "outrage and expectations, even at home",
+        "translation": "我认为这是为什么即使在中国，人们对Jackie Liang如此愤怒的重要原因，也是为什么对同样是中国人的、为他们发声的人有如此期望的原因，即使他们可能不是亚裔美国人，甚至可能从未去过美国。国内的中国名人也同样被施压发声。"
+      },
+      {
+        "index": 37,
+        "text": "What I'm actually seeing in the current rally is that people are debating and disagreeing with each other about what is, um, Chinese interest was Asian interest and also what is maybe a more expensive, uh, um, vision of justice that, um, they need to work towards and also in collaboration with other communities.",
+        "hint": "debating interests, vision of justice",
+        "translation": "我实际上在当前集会中看到的是，人们在争论和不同意彼此，关于什么是中国利益、什么是亚洲利益，以及也许什么是更广泛的正义愿景，他们需要努力实现，并与其他社区合作。"
+      },
+      {
+        "index": 38,
+        "text": "Can I just want to pick up on the point that you made earlier? You said that on Chinese social media. You spotted some commentaries, um, Anti-african comments regarding this incident. Of course, we should mention that the three teenagers, the alleged teenagers who killed him, they were of black and Hispanic background. You research is on China-Africa interactions. Can you tell us about maybe the historical relationship firstly, and why this incident, I guess, put such a spotlight on this?",
+        "hint": "anti-African comments, China-Africa research",
+        "translation": "我能接着你之前提出的观点说吗？你说在中国社交媒体上。你看到一些评论，关于这起事件的反非洲言论。当然，我们应该提到，杀害他的三名青少年——据称是青少年——是黑人和西班牙裔背景。你的研究是中国-非洲互动。你能先告诉我们历史关系，以及为什么这起事件如此聚焦于此吗？"
+      },
+      {
+        "index": 39,
+        "text": "I think that, um, a lot of, um, media narrative has exploited that trope of black on Asian violence. Um, and there's much attention put on how um Asians are this model minorities that um, are hardworking, um, that um, behave in a sense that are um, socially compliant, um, which is the classic, um, trope of the model minority, um, used to pit against the minority. And so the minority are um, perceived as the minorities that um, are troublemakers that um, have, that are culturally inferior. Um, and I think a lot, some of the mainstream media response is like buying into that comparison, um, which is highly problematic.",
+        "hint": "black-on-Asian trope, model minority pitting",
+        "translation": "我认为很多媒体叙事利用了黑人对亚洲人暴力的刻板印象。很多注意力放在亚洲人是模范少数族裔上，勤奋，行为上社会顺从，这是经典的模范少数族裔刻板印象，用来挑拨少数族裔。于是少数族裔被视为麻烦制造者、文化上低劣的少数族裔。我认为很多主流媒体的回应是在接受这种比较，这是非常有问题的。"
+      },
+      {
+        "index": 40,
+        "text": "What do you think? You said that this current movement that we're seeing in America, it's quite larger compared to other incidents that we've seen in the past. What do you think those protesters want? Because you said that there doesn't seem to be like a unified thing that they want from, whether that be the US authorities or whatever.",
+        "hint": "what protesters want, no unified demand",
+        "translation": "你怎么看？你说我们现在在美国看到的这场运动，与我们过去看到的其他事件相比规模相当大。你认为那些抗议者想要什么？因为你说他们似乎没有一个统一的要求，无论是向美国当局还是其他方面。"
+      },
+      {
+        "index": 41,
+        "text": "Some people are asking for harsher kind of punishments for the teenagers and even proposing to try one of the youngest member. Um, in a way that kind of bypass the age limits. Um, and there's also some people who demand a change of, um, the judge, the presiding judge, because they viewed him as overly lenient. Um, and so that is like, and also, um, increased policing, but of course there's also people on the left, um, working class organisations, um, activists, um, uh, who are, um, asking people to pay more attention to how this is um, working class issue and issue of commuters, um, needing safety.",
+        "hint": "harsher punishment, policing vs left critique",
+        "translation": "一些人要求对青少年更严厉的惩罚，甚至提议审判最年轻的成员之一。以某种绕过年龄限制的方式。还有一些人要求更换法官，主审法官，因为他们认为他过于宽容。所以就是这样，还有增加警力，但当然也有左翼、工人阶级组织、活动人士，他们要求人们更多关注这是工人阶级问题和通勤者需要安全的问题。"
+      },
+      {
+        "index": 42,
+        "text": "Um, and also how increased policing would not solve all the problem and may in fact bring more problems, um, on its own. This whole comparison between, you know, people calling for justice for the Asian community in the US versus people, um, asking one another to be more aware of this structural racism and the idea of pitting minorities against each other. Do you think this sparks a sort of turning point in the Asian American community? Um, how do you think this might play out?",
+        "hint": "policing critique, turning point question",
+        "translation": "以及增加警力不会解决所有问题，实际上可能自身带来更多问题。这整个比较，即人们为美国亚裔社区呼吁正义，与人们互相要求更意识到这种结构性种族主义和挑拨少数族裔对立的观念。你认为这会在亚裔美国人社区引发某种转折点吗？你认为这会如何发展？"
+      },
+      {
+        "index": 43,
+        "text": "Um, I think many in the Asian and Chinese diaspora community are asking exactly that question. Um, and I've been hearing a lot of, um, debates, confusion, even when people are kind of holding on to truths of like, um, I think people are processing this, um, right now thinking of like, is this more of an Asian issue of, um, Asian people need more police. Um, but then how do we, um, like not perpetuate, um, anti-Black racism and all? Um, the structural violence. Um, I think people are working this out. I don't know if this would be the turning point, but it would be the turning point for some people at least.",
+        "hint": "debates and confusion, working it out",
+        "translation": "我认为亚裔和中国侨民社区很多人正是在问这个问题。我听到很多争论、困惑，即使人们在坚持某些真相时，我认为人们现在正在消化这个，想着这是不是更多是亚洲问题，亚洲人需要更多警察。但然后我们如何不延续反黑人种族主义和所有结构性暴力？我认为人们正在解决这个问题。我不知道这是否会是转折点，但至少对一些人来说会是转折点。"
+      },
+      {
+        "index": 44,
+        "text": "Um, I realise it's a very complex issue, so it's been great to get your insights and expertise. Thank you so much for joining me, Kun. Thank you for having me. And thank you for joining me and bringing your excellent reporting on this tragic incident. Thanks, Mariko.",
+        "hint": "complex issue, thanks",
+        "translation": "我意识到这是一个非常复杂的问题，所以很高兴得到你的见解和专业知识。非常感谢你加入我，Kun。感谢邀请。也感谢你加入我，带来关于这起悲剧事件的出色报道。谢谢，Mariko。"
+      },
+      {
+        "index": 45,
+        "text": "You've been watching Asia Specific from the BBC World Service with me, Mariko Oi, in Singapore. If you have any comments or thoughts on what we covered in this episode or any other stories from the region, please leave us a comment below. You can also get in touch with us on email AsiaSpecific@bbc.co.uk and click like and subscribe so you never miss an episode. See you next time.",
+        "hint": "podcast outro, contact info",
+        "translation": "你一直在收看BBC国际台的Asia Specific，我是驻新加坡的Mariko Oi。如果你对我们本期节目或该地区任何其他故事有任何评论或想法，请在下方留言。你也可以通过电子邮件AsiaSpecific@bbc.co.uk联系我们，并点击点赞和订阅，这样你就不会错过任何一集。下次见。"
+      }
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4737,
+    "completion_tokens": 8209,
+    "total_tokens": 12946,
+    "cost_cny": 0.021155
+  }
+}

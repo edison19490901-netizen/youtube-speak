@@ -1,0 +1,2174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="智读 · 背诵">
+<link rel="icon" type="image/png" href="/static/understand_recite.png">
+<link rel="apple-touch-icon" href="/static/understand_recite.png">
+<link rel="manifest" href="/manifest.json">
+<title>背诵 · [English] Asian stars pressured to speak on Chinese man’s killing - Asia Specific podcast, BBC World</title>
+<style>
+:root{
+  --teal:#0e7c6b; --teal-dark:#0a5f52; --teal-soft:#e4f4ef;
+  --amber:#d97706; --amber-soft:#fdf1dd;
+  --bg:#f3faf7; --card:#ffffff; --text:#22332f; --muted:#86a09a;
+  --line:#e2efe9; --warn:#b03a4e;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+  background:var(--bg); color:var(--text); font-size:15px; line-height:1.7;
+}
+.topbar{
+  position:sticky; top:0; z-index:50;
+  background:linear-gradient(120deg,var(--teal),#0f8f7b);
+  color:#fff; padding:10px 16px;
+  display:flex; align-items:center; justify-content:space-between;
+}
+.topbar .brand{font-weight:800; font-size:17px; letter-spacing:.5px;}
+.topbar .brand span{opacity:.85; font-weight:400; font-size:12px; margin-left:8px;}
+.btn-print{
+  background:rgba(255,255,255,.18); color:#fff; border:none;
+  padding:6px 12px; border-radius:8px; font-size:13px; cursor:pointer;
+}
+.btn-print:hover{background:rgba(255,255,255,.3);}
+.wrap{max-width:680px; margin:0 auto; padding:14px 12px 40px;}
+.card{
+  background:var(--card); border-radius:14px; padding:18px 16px;
+  margin-bottom:14px; box-shadow:0 1px 5px rgba(14,124,107,.07);
+}
+.card h2{font-size:15px; color:var(--teal-dark); margin-bottom:10px;}
+.hint-line{font-size:12px; color:var(--muted); margin-bottom:8px;}
+
+/* ── hero ── */
+.hero .badges{margin-bottom:8px;}
+.badge{
+  display:inline-block; font-size:11px; padding:2px 10px; border-radius:12px;
+  background:var(--teal-soft); color:var(--teal-dark); margin-right:6px; font-weight:600;
+}
+.badge.lang-en{background:#e8f4fd; color:#1a6aaa;}
+.hero h1{font-size:20px; color:var(--text); margin-bottom:4px; line-height:1.4;}
+.hero .meta{font-size:12px; color:var(--muted); margin-bottom:14px;}
+.stats{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:8px;
+}
+.stat{background:var(--bg); border-radius:10px; padding:10px 6px; text-align:center;}
+.stat b{display:block; font-size:18px; color:var(--teal-dark);}
+.stat span{font-size:11px; color:var(--muted);}
+
+/* ── steps ── */
+.steps{display:flex; gap:8px; flex-wrap:wrap;}
+.step{
+  flex:1 1 150px; background:var(--bg); border-radius:10px; padding:10px 12px; font-size:12.5px;
+}
+.step b{color:var(--teal-dark); display:block; margin-bottom:2px; font-size:13px;}
+
+/* ── warn / advice ── */
+.warn{
+  background:#fdecee; color:var(--warn); border-radius:10px; padding:10px 14px;
+  font-size:12.5px; margin-bottom:14px;
+}
+.advice{font-size:13.5px; color:#33453f; background:#fbfdfc; border-left:3px solid var(--teal); padding:8px 12px; border-radius:4px;}
+
+/* ── chunks ── */
+.chunk{
+  border:1px solid var(--line); border-radius:12px; margin-bottom:12px;
+  overflow:hidden; background:#fff;
+}
+.chunk-head{
+  display:flex; align-items:center; gap:8px; padding:8px 12px;
+  background:#f7fbf9; border-bottom:1px solid var(--line);
+}
+.chunk-no{
+  background:var(--teal); color:#fff; font-weight:700; font-size:12px;
+  padding:2px 10px; border-radius:12px;
+}
+.chunk-size{font-size:11px; color:var(--muted);}
+.chunk-head .spacer{flex:1;}
+.chunk .btn{
+  font-size:12px; border:none; border-radius:8px; padding:5px 10px; cursor:pointer;
+  background:var(--teal-soft); color:var(--teal-dark); font-weight:600;
+}
+.chunk .btn:hover{background:#d3ece4;}
+.chunk .btn.btn-amber{background:var(--amber-soft); color:var(--amber);}
+.chunk .btn.btn-amber:hover{background:#fae6c4;}
+.chunk-text{padding:12px 14px; font-size:16.5px; line-height:1.95;}
+.chunk .btn-blank{background:var(--amber-soft); color:var(--amber);}
+.chunk .btn-blank:hover{background:#fae6c4;}
+.chunk.blanked .chunk-text{display:none;}
+.chunk.blanked .blank-cover{display:flex;}
+.blank-cover{
+  display:none; flex-direction:column; align-items:center; justify-content:center;
+  padding:22px 14px; gap:10px; color:var(--muted); font-size:13px;
+  background:repeating-linear-gradient(45deg,#f6faf8,#f6faf8 8px,#eef6f2 8px,#eef6f2 16px);
+}
+.blank-cover .lock{font-size:22px;}
+.hint-card{display:none; padding:10px 14px 12px; background:var(--amber-soft); border-top:1px dashed #f0d9a8;}
+.chunk.blanked .hint-card{display:block;}
+.hint-card .hint-label{font-size:11px; color:var(--amber); font-weight:700; margin-bottom:4px;}
+.hint-card .hint-kw{font-size:14px; color:#7a4a00; font-weight:600; margin-bottom:6px;}
+.hint-card .hint-letters{
+  font-size:13px; color:#9a7b4f; letter-spacing:1.5px; line-height:1.9;
+  border-top:1px dashed #f0d9a8; padding-top:6px;
+}
+.chunk.reveal-hint .hint-card{display:block;}
+
+/* ── translation（可折叠） ── */
+.trans{border-top:1px dashed var(--line); background:#fbfdfc;}
+.trans summary{
+  cursor:pointer; list-style:none; user-select:none;
+  padding:8px 14px; font-size:12.5px; color:var(--teal-dark); font-weight:600;
+}
+.trans summary::-webkit-details-marker{display:none;}
+.trans summary::before{content:"▸ "; color:var(--muted);}
+.trans[open] summary::before{content:"▾ ";}
+.trans summary:hover{background:#f2f9f6;}
+.trans-text{
+  padding:0 14px 12px; font-size:14px; line-height:1.85; color:#4a5f59;
+}
+
+/* ── review table ── */
+.table-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch;}
+.review-table{border-collapse:collapse; width:100%; font-size:12px; min-width:560px;}
+.review-table th,.review-table td{
+  border:1px solid var(--line); padding:6px 8px; text-align:center; white-space:nowrap;
+}
+.review-table th{background:var(--teal-soft); color:var(--teal-dark); font-weight:700;}
+.review-table td:first-child{font-weight:700; color:var(--teal-dark); background:#f7fbf9;}
+.review-table .lbl{display:block; color:var(--muted); font-size:10px;}
+
+/* ── daily plan ── */
+.cpd-row{display:flex; align-items:center; gap:8px; margin-bottom:12px; flex-wrap:wrap;}
+.cpd-row label{font-size:13px; color:var(--text);}
+.cpd-row select{
+  padding:6px 8px; border:1px solid var(--line); border-radius:8px;
+  background:#fff; color:var(--teal-dark); font-size:14px; font-weight:700;
+}
+.progress{
+  flex:1; min-width:80px; height:8px; background:var(--line); border-radius:6px; overflow:hidden;
+}
+.progress-fill{height:100%; width:0%; background:linear-gradient(90deg,var(--teal),#14a58f); transition:width .3s;}
+#progress-text{font-size:12px; color:var(--muted); white-space:nowrap;}
+.day-card{
+  border:1px solid var(--line); border-radius:12px; margin-bottom:10px; overflow:hidden;
+}
+.day-card.today{border-color:var(--teal); box-shadow:0 0 0 1px var(--teal);}
+.day-head{
+  display:flex; justify-content:space-between; align-items:center;
+  padding:8px 12px; background:#f7fbf9;
+}
+.day-no{font-weight:800; color:var(--teal-dark); font-size:14px;}
+.day-date{font-size:12px; color:var(--muted);}
+.day-row{display:flex; align-items:center; gap:6px; padding:6px 12px; flex-wrap:wrap;}
+.day-row + .day-row{border-top:1px dashed var(--line);}
+.row-label{font-size:11px; font-weight:700; padding:2px 8px; border-radius:10px; flex-shrink:0;}
+.row-label.new{background:var(--teal-soft); color:var(--teal-dark);}
+.row-label.review{background:var(--amber-soft); color:var(--amber);}
+.chip{
+  border:1px solid var(--line); background:#fff; color:var(--text);
+  border-radius:10px; padding:4px 10px; font-size:12.5px; cursor:pointer;
+  transition:all .15s;
+}
+.chip:hover{border-color:var(--teal);}
+.chip.on.new{background:var(--teal); border-color:var(--teal); color:#fff;}
+.chip.on.review{background:var(--amber); border-color:var(--amber); color:#fff;}
+.chip.done{opacity:.55; text-decoration:line-through;}
+.empty-day{font-size:12px; color:var(--muted); padding:8px 12px;}
+
+/* ── footer ── */
+.footer{text-align:center; color:#9ab5ad; font-size:11px; padding:10px 0 30px;}
+
+@media print{
+  .topbar,.cpd-row,.btn,.no-print{display:none !important;}
+  body{background:#fff; font-size:12px;}
+  .card{box-shadow:none; border:1px solid #ddd; break-inside:avoid;}
+  .chunk-text{display:block !important;}
+  .hint-card,.blank-cover,.trans{display:none !important;}
+  .review-table th{background:#f0f0f0 !important;}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand">📖 背诵<span>智读 · English · 文章</span></div>
+  <a class="btn-print" href="/result/_English__Asian_stars_pressured_to_speak_on_Chinese_man_s_killing_-_Asia_Specific_podcast__BBC_World" style="text-decoration:none">🧠 智读看板</a>
+  <button class="btn-print" onclick="window.print()">🖨 打印/存 PDF</button>
+</div>
+
+<div class="wrap">
+
+  <!-- ── 头部 ── -->
+  <section class="card hero">
+    <div class="badges">
+      <span class="badge lang-en">🌐 English</span>
+      <span class="badge">📄 文章</span>
+      <span class="badge">🗓 生成于 2026-12-16</span>
+    </div>
+    <h1>[English] Asian stars pressured to speak on Chinese man’s killing - Asia Specific podcast, BBC World</h1>
+    <div class="meta">
+      3419 字 · 45 块 · 预计背诵 38 分钟
+      
+    </div>
+    <div class="stats">
+      <div class="stat"><b>3419</b><span>总字数</span></div>
+      <div class="stat"><b>45</b><span>意群块</span></div>
+      <div class="stat"><b>38</b><span>背诵/分钟</span></div>
+      <div class="stat"><b>225</b><span>复习次数</span></div>
+    </div>
+  </section>
+
+  <!-- ── 怎么背 ── -->
+  <section class="card">
+    <h2>📖 三步背诵法</h2>
+    <div class="steps">
+      <div class="step"><b>① 看提示卡</b>先读每块下方的 💡 提示卡，用关键词/首字回忆内容</div>
+      <div class="step"><b>② 遮住自测</b>点「🙈 遮住自测」把原文盖住，看着提示卡试着背出来</div>
+      <div class="step"><b>③ 按时复习</b>按下方艾宾浩斯清单打卡，第 1/2/4/7/15 天复习巩固</div>
+    </div>
+  </section>
+
+  
+  <section class="card">
+    <h2>💡 背诵建议</h2>
+    <div class="advice">This transcript is full of spoken fillers (um, you know, like) and self-corrections, so recite from the clean meaning rather than word-for-word; treat each chunk&#39;s hint as a recall anchor. Long chunks like the Eileen Gu and Wang Leehom examples are best split into two breaths at the &#39;Um, so...&#39; or &#39;And he...&#39; boundaries. Watch tricky terms: &#39;model minority trope&#39;, &#39;kill line meme&#39;, &#39;visceral reaction&#39;, &#39;scrutinised&#39;, and &#39;structural racism&#39; — drill these as fixed phrases before reciting the surrounding sentences.</div>
+  </section>
+  
+
+  
+
+  <!-- ── 原文分块 ── -->
+  <section class="card" id="chunks">
+    <h2>🧱 原文分块（45 块）</h2>
+    <p class="hint-line">每块是完整语义单元。先通读，点开底部「🌐 翻译」对照理解，再逐块「遮住自测」。</p>
+    
+    <article class="chunk" id="chunk-1">
+      <div class="chunk-head">
+        <span class="chunk-no">块 1</span>
+        <span class="chunk-size">45 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Koh Ewe, it&#39;s the crime that really sparked a lot of anger and shock around the world. The brutal killing of a Chinese chef in New York. And it seems like in China, some people are seeing it as a test of Asian solidarity.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">crime sparks global anger</div>
+        <div class="hint-letters">K E I T C T R S A L O A A S A T W T B K O A C C I N Y A I S L I C S P A S I A A T O A S</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">Koh Ewe，这起犯罪确实在全球引发了大量愤怒和震惊。一名中国厨师在纽约被残忍杀害。而在中国，一些人似乎将其视为对亚洲团结的考验。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-2">
+      <div class="chunk-head">
+        <span class="chunk-no">块 2</span>
+        <span class="chunk-size">65 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">That&#39;s right, Mariko. A lot of people see themselves in Jackie Liang, this hard working immigrant going to America to chase the American dream. That&#39;s why his death has sparked this whole wave of activism in the Asian-American community. But we&#39;re seeing in China as well, there&#39;s serious pressure on Chinese celebrities to speak out on this case as well.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">immigrant dream, activism, celebrity pressure</div>
+        <div class="hint-letters">T R M A L O P S T I J L T H W I G T A T C T A D T W H D H S T W W O A I T A A C B W S I C A W T S P O C C T S O O T C A W</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">没错，Mariko。很多人从Jackie Liang身上看到了自己——这个勤奋的移民去美国追逐美国梦。这就是为什么他的死在整个亚裔美国人社区引发了这一波行动主义浪潮。但我们在中国也看到，中国名人面临着就此案发声的巨大压力。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-3">
+      <div class="chunk-head">
+        <span class="chunk-no">块 3</span>
+        <span class="chunk-size">43 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Yeah. And you wrote about it, didn&#39;t you? And when I was reading, I was wondering if the victim was Singaporean or Japanese or Korean. You know, if the reaction would have been quite similar. So let&#39;s unpack why that is.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">nationality question, unpack why</div>
+        <div class="hint-letters">Y A Y W A I D Y A W I W R I W W I T V W S O J O K Y K I T R W H B Q S S L U W T I</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">是的。而且你写过相关报道，对吧？我读的时候在想，如果受害者是新加坡人、日本人或韩国人，反应会不会也差不多。那我们来剖析一下为什么会这样。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-4">
+      <div class="chunk-head">
+        <span class="chunk-no">块 4</span>
+        <span class="chunk-size">54 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">I&#39;m Mariko in Singapore and this is Asia Specific from the BBC World Service, the podcast that brings you the biggest stories from the region with people who know the stories inside out. Koh Ewe is a journalist with the BBC&#39;s digital team. Welcome to Asia Specific. Thanks for having me here.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">podcast intro, welcome</div>
+        <div class="hint-letters">I M I S A T I A S F T B W S T P T B Y T B S F T R W P W K T S I O K E I A J W T B D T W T A S T F H M H</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我是驻新加坡的Mariko，这里是BBC国际台的Asia Specific播客，为你带来该地区最重要的故事，嘉宾都是对这些故事了如指掌的人。Koh Ewe是BBC数字团队的记者。欢迎来到Asia Specific。感谢邀请。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-5">
+      <div class="chunk-head">
+        <span class="chunk-no">块 5</span>
+        <span class="chunk-size">60 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">And Koh Ewe and I are joined by Kun Huang, who&#39;s the assistant professor at the College of the Holy Cross in the United States, who has done a lot of research on transnational racial issues, including Afro-Asian interactions as well as Chinese media. Thank you so much for coming on the pod. Thank you for having me.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">guest introduction, research background</div>
+        <div class="hint-letters">A K E A I A J B K H W T A P A T C O T H C I T U S W H D A L O R O T R I I A A I A W A C M T Y S M F C O T P T Y F H M</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">Koh Ewe和我还有Kun Huang一起，他是美国圣十字学院的助理教授，在跨国种族问题方面做了大量研究，包括非亚互动以及中国媒体。非常感谢你来参加播客。感谢邀请。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-6">
+      <div class="chunk-head">
+        <span class="chunk-no">块 6</span>
+        <span class="chunk-size">73 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">So before we dive in, we&#39;re of course, talking about the killing of a Chinese chef in New York. His name is Liang Jie Cai, who was also known as Jackie. He was attacked by three teenagers while he was while he was going home from work on the 25th of November, he was beaten on both the train as well as the platform, and he died from brain injuries days later.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">victim details, attack timeline</div>
+        <div class="hint-letters">S B W D I W O C T A T K O A C C I N Y H N I L J C W W A K A J H W A B T T W H W W H W G H F W O T T O N H W B O B T T A W A T P A H D F B I D L</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">在我们深入之前，我们当然是在谈论一名中国厨师在纽约被杀的事件。他叫梁杰才，也叫Jackie。11月25日下班回家途中，他遭到三名青少年袭击，在列车和站台上都遭到殴打，几天后因脑损伤去世。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-7">
+      <div class="chunk-head">
+        <span class="chunk-no">块 7</span>
+        <span class="chunk-size">68 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Kun, maybe if I could start with you, what&#39;s been your reaction to how this incident has been reported in the US as well as in China? I guess you know his background has been emphasised quite a lot. You know, described as a hard working chef who was chasing his American dream, sending money home, hoping to one day bring his son to the United States.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">reaction to reporting, background emphasis</div>
+        <div class="hint-letters">K M I I C S W Y W B Y R T H T I H B R I T U A W A I C I G Y K H B H B E Q A L Y K D A A H W C W W C H A D S M H H T O D B H S T T U S</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">Kun，也许我可以先从你开始，你对这起事件在美国和中国的报道有何反应？我想他的背景被强调了很多。他被描述为一位勤奋的厨师，追逐美国梦，往家里寄钱，希望有一天能把儿子带到美国。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-8">
+      <div class="chunk-head">
+        <span class="chunk-no">块 8</span>
+        <span class="chunk-size">59 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Yes, this case is generating a lot of response from the Chinese diaspora community, from the Asian-American communities. Um, and I think, um, definitely, um, the, his image of being a hard working chef, um, who&#39;s unfairly kind of, um, killed in this incident is generating a lot of sympathy among a large, um, number of people.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">diaspora response, sympathy</div>
+        <div class="hint-letters">Y T C I G A L O R F T C D C F T A A C U A I T U D U T H I O B A H W C U W U K O U K I T I I G A L O S A A L U N O P</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">是的，这起案件在中国侨民社区和亚裔美国人社区引发了大量反响。而且我认为，他作为勤奋厨师、在这起事件中被不公正杀害的形象，确实在很多人中引发了大量同情。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-9">
+      <div class="chunk-head">
+        <span class="chunk-no">块 9</span>
+        <span class="chunk-size">68 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Um, and I do agree with you, Mariko, about the trope of the model minority, how in a lot of media narratives is depicted as such? Um, but I also think this may be one of the reasons why this case has been gathering so much attention that people from different kind of walk of lives and different kind of, um, political opinions are rallying around this case.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">model minority trope, broad rallying</div>
+        <div class="hint-letters">U A I D A W Y M A T T O T M M H I A L O M N I D A S U B I A T T M B O O T R W T C H B G S M A T P F D K O W O L A D K O U P O A R A T C</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我同意你的看法，Mariko，关于模范少数族裔的刻板印象，很多媒体叙事中是这样描绘的。但我也认为这可能是这起案件获得如此多关注的原因之一，来自不同阶层和不同政治观点的人都在围绕这起案件团结起来。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-10">
+      <div class="chunk-head">
+        <span class="chunk-no">块 10</span>
+        <span class="chunk-size">89 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Um, and I&#39;ve also been seeing, um, people around me who were previously quite apolitical, um, kind of like tuning in to this incident and attending rallies for the first time, for example, um, and also organising, um, visuals, um, where they&#39;re based in the United States. So it became, I think a case where, um, for, I think some first generation immigrants, um, it&#39;s a moment of political awakening of like, we need to speak up and we need to step up and take action.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">political awakening, first-gen immigrants</div>
+        <div class="hint-letters">U A I A B S U P A M W W P Q A U K O L T I T T I A A R F T F T F E U A A O U V U W T B I T U S S I B I T A C W U F I T S F G I U I A M O P A O L W N T S U A W N T S U A T A</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我还看到身边以前相当不关心政治的人开始关注这起事件，比如第一次参加集会，还在他们所在的美国组织视觉素材。所以我认为这起案件对某些第一代移民来说成了一个政治觉醒的时刻，就像我们需要发声，我们需要站出来采取行动。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-11">
+      <div class="chunk-head">
+        <span class="chunk-no">块 11</span>
+        <span class="chunk-size">72 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">koh Ewe, Kun was just talking about, I guess, a huge amount of reaction in the United States. Of course, we heard from the Chinese government condemning the attack and also urging the US to severely punish the perpetrators and prevent discriminatory violence. Uh, but you&#39;ve been reporting on reaction from the Chinese public. Can you maybe give us a sense of what people in China have been saying about this?</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">government response, public reaction</div>
+        <div class="hint-letters">K E K W J T A I G A H A O R I T U S O C W H F T C G C T A A A U T U T S P T P A P D V U B Y B R O R F T C P C Y M G U A S O W P I C H B S A T</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">Koh Ewe，Kun刚才谈到了美国的大量反应。当然，我们听到了中国政府谴责袭击，并敦促美国严惩肇事者、防止歧视性暴力。但你一直在报道中国公众的反应。你能给我们讲讲中国人在说什么吗？</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-12">
+      <div class="chunk-head">
+        <span class="chunk-no">块 12</span>
+        <span class="chunk-size">72 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Yeah. So like you said, Mariko, the Chinese Foreign Ministry has basically used this case as an example, telling the US to safeguard the security of Chinese citizens in the US. Um, state media has also gone on this narrative that, you know, this case really exemplifies the dangers that Asians face in America. It&#39;s something that they have, um, leaned into before this idea that the US is really unsafe.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">foreign ministry, state media narrative</div>
+        <div class="hint-letters">Y S L Y S M T C F M H B U T C A A E T T U T S T S O C C I T U U S M H A G O T N T Y K T C R E T D T A F I A I S T T H U L I B T I T T U I R U</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">是的。就像你说的，Mariko，中国外交部基本上把这起案件当作一个例子，告诉美国要保障在美中国公民的安全。官方媒体也一直在讲这个叙事，即这起案件真正体现了亚洲人在美国面临的危险。这是他们之前就倾向的一种说法，即美国真的很不安全。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-13">
+      <div class="chunk-head">
+        <span class="chunk-no">块 13</span>
+        <span class="chunk-size">75 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Um, earlier this year, there was this, uh, meme called the &#34;kill line&#34; in Chinese media, basically this idea that in the US, you&#39;re really just one, um, medical crisis or one unfortunate event away from severe, abject poverty. And this whole thing kind of fits into the narrative that the US is an unsafe place to be. And in comparison, China is where, um, you have this sense of, um, security and predictability.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">kill line meme, US unsafe vs China secure</div>
+        <div class="hint-letters">U E T Y T W T U M C T K L I C M B T I T I T U Y R J O U M C O O U E A F S A P A T W T K O F I T N T T U I A U P T B A I C C I W U Y H T S O U S A P</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">今年早些时候，中国媒体上有一个叫“斩杀线”的梗，基本上是说在美国，你离严重赤贫真的只差一场医疗危机或一次不幸事件。这整件事正好契合了美国是不安全之地的叙事。相比之下，中国是一个让人有安全感和可预测感的地方。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-14">
+      <div class="chunk-head">
+        <span class="chunk-no">块 14</span>
+        <span class="chunk-size">116 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">As for the Chinese internet, this is also something that they have latched on to. A lot of people see themselves in Liang Jie Cai, the chef who was brutally killed on the New York subway. Um, there are like something like two million Chinese immigrants in the US and a lot of them like Jackie Liang. Um, you know, they are just everymen. They work normal jobs, they send money home trying to support their families in China, which is why I think this case really struck a nerve there, especially when there was such confronting footage coming out from the incident that really, um, you know, triggered a kind of visceral reaction among people.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">Chinese internet, everymen, visceral reaction</div>
+        <div class="hint-letters">A F T C I T I A S T T H L O T A L O P S T I L J C T C W W B K O T N Y S U T A L S L T M C I I T U A A L O T L J L U Y K T A J E T W N J T S M H T T S T F I C W I W I T T C R S A N T E W T W S C F C O F T I T R U Y K T A K O V R A P</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">至于中国互联网，这也是他们抓住不放的事情。很多人从梁杰才身上看到了自己——这位在纽约地铁上被残忍杀害的厨师。美国大约有两百万中国移民，很多人就像Jackie Liang。他们只是普通人，做普通工作，往家里寄钱支持在中国的家人，所以我认为这起案件真的触动了那里的神经，尤其是当事件中如此令人震惊的画面流出时，真的在人们中引发了一种本能的反应。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-15">
+      <div class="chunk-head">
+        <span class="chunk-no">块 15</span>
+        <span class="chunk-size">96 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Yeah. I mean, it&#39;s important to emphasise that the investigation is still underway in terms of the motive for the attack. And prosecutors have said that there&#39;s probably not enough evidence to bring hate crime charges on this. But, Kun, you said you know, people who have been to these demonstrations, even though they&#39;ve been quite apolitical in the past. I saw quite a lot of comments, especially of the Asian American community, people who saw this attack as one of the anti-Asian violence crime. Is that how they see this incident?</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">investigation ongoing, hate crime question</div>
+        <div class="hint-letters">Y I M I I T E T T I I S U I T O T M F T A A P H S T T P N E E T B H C C O T B K Y S Y K P W H B T T D E T T B Q A I T P I S Q A L O C E O T A A C P W S T A A O O T A A V C I T H T S T I</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">是的。我的意思是，重要的是要强调，关于袭击动机的调查仍在进行中。检察官表示，可能没有足够证据提出仇恨犯罪指控。但是，Kun，你说过，参加这些示威的人，尽管过去相当不关心政治。我看到很多评论，尤其是亚裔美国人社区的，人们把这起袭击视为反亚裔暴力犯罪之一。他们是这么看待这起事件的吗？</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-16">
+      <div class="chunk-head">
+        <span class="chunk-no">块 16</span>
+        <span class="chunk-size">97 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">I think, um, for many, um, although the result of the investigation is not yet clear. Um, one thing that we know is that hate crime is extremely hard to establish in the United States. So, um, people need to establish, um, racial motive in the attack, but I think people care less about, um, what they do care a lot about this incident, but a lot of people are saying, um, or are kind of reading themselves in speeding. Um, and they are sharing about their lived experience of feeling vulnerable in public spaces. As Asians.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">hate crime hard to prove, lived vulnerability</div>
+        <div class="hint-letters">I T U F M U A T R O T I I N Y C U O T T W K I T H C I E H T E I T U S S U P N T E U R M I T A B I T P C L A U W T D C A L A T I B A L O P A S U O A K O R T I S U A T A S A T L E O F V I P S A A</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我认为对很多人来说，尽管调查结果尚不清楚。我们知道的一件事是，在美国仇恨犯罪极难认定。所以人们需要确立袭击中的种族动机，但我认为人们不太在意这个，他们非常在意这起事件，但很多人说，或者某种程度上把自己代入其中。他们在分享自己作为亚洲人在公共场所感到脆弱的亲身经历。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-17">
+      <div class="chunk-head">
+        <span class="chunk-no">块 17</span>
+        <span class="chunk-size">54 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Um, and many of them are saying that, um, like they probably wouldn&#39;t talk about this, um, or like bring this up. Um, if this didn&#39;t happen, but, um, people are kind of like processing their own kind of fear and grief and shock and also identifying themselves, like with Jackie Liang.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">processing fear and grief</div>
+        <div class="hint-letters">U A M O T A S T U L T P W T A T U O L B T U U I T D H B U P A K O L P T O K O F A G A S A A I T L W J L</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">很多人说，如果这件事没有发生，他们可能不会谈论这个，或者提起这个。但人们某种程度上在消化自己的恐惧、悲伤和震惊，也在认同Jackie Liang。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-18">
+      <div class="chunk-head">
+        <span class="chunk-no">块 18</span>
+        <span class="chunk-size">52 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Um, so Kun, you&#39;ve been living in the US for a decade now. How has the anger and the protest movement you are seeing now, compared to the kind of protests that we&#39;ve seen with the Black Lives Matter movement? And what about the Asian Lives Matter movement during Covid?</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">compare protest movements</div>
+        <div class="hint-letters">U S K Y B L I T U F A D N H H T A A T P M Y A S N C T T K O P T W S W T B L M M A W A T A L M M D C</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">那么Kun，你在美国生活了十年了。你现在看到的愤怒和抗议运动，与我们在“黑人的命也是命”运动中看到的抗议相比如何？新冠期间的“亚裔的命也是命”运动呢？</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-19">
+      <div class="chunk-head">
+        <span class="chunk-no">块 19</span>
+        <span class="chunk-size">67 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">From what I&#39;ve been reading, from social media posts and from news, um, I think the, the scale of the protests and also how fast people are organising is, um, pretty, um, exceptional. Um, and. In the Black Lives Matter protests. Um, if I remember correctly, I don&#39;t think, um, we&#39;ve seen some that much presence of um, especially first gen, um, Chinese immigrants.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">scale and speed, first-gen presence</div>
+        <div class="hint-letters">F W I B R F S M P A F N U I T T T S O T P A A H F P A O I U P U E U A I T B L M P U I I R C I D T U W S S T M P O U E F G U C I</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">从我读到的社交媒体帖子和新闻来看，我认为抗议的规模以及人们组织起来的速度相当罕见。而在“黑人的命也是命”抗议中，如果我没记错的话，我不认为我们看到了那么多第一代中国移民的身影。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-20">
+      <div class="chunk-head">
+        <span class="chunk-no">块 20</span>
+        <span class="chunk-size">66 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Um, and with the stop Asian hate protests during the Covid years, um, there&#39;s some also, there&#39;s a lot of rallying, um, a lot of mobilising by the Asian communities. Um, and this time, at least in, in my personal, um, experience, I think, um, the, um, many first gen, um, immigrants, students, um, and um, kind of, um, foreign workers, um, speaking up.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">stop Asian hate, many speaking up</div>
+        <div class="hint-letters">U A W T S A H P D T C Y U T S A T A L O R U A L O M B T A C U A T T A L I I M P U E I T U T U M F G U I S U A U K O U F W U S U</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">而在新冠期间的“停止仇恨亚裔”抗议中，也有一些，亚裔社区有大量集会和动员。而这一次，至少以我个人的经验，我认为很多第一代移民、学生以及外籍工人在发声。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-21">
+      <div class="chunk-head">
+        <span class="chunk-no">块 21</span>
+        <span class="chunk-size">55 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Koh Ewe, you were doing some research on how celebrities of Chinese or I guess Asian descent. They&#39;ve come under quite a lot of pressure to speak out. Can you just give us some examples of who did things right in the eyes of the Chinese netizens and who didn&#39;t get it right?</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">celebrity pressure, examples</div>
+        <div class="hint-letters">K E Y W D S R O H C O C O I G A D T C U Q A L O P T S O C Y J G U S E O W D T R I T E O T C N A W D G I R</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">Koh Ewe，你在研究华裔或亚裔名人如何面临相当大的发声压力。你能给我们举一些例子，说明谁在中国网民眼中做对了，谁没做对吗？</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-22">
+      <div class="chunk-head">
+        <span class="chunk-no">块 22</span>
+        <span class="chunk-size">80 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Right. So this whole pressure on celebrities, I think, is one of the more interesting threads that have come out of this protest movement. I have three celebrities that I think fall into different categories of, you know, their response and how they&#39;re being received. Um, so let&#39;s start with MC Jin. He&#39;s American born rapper. Um, but he really rose to prominence in China because of his performance on this really popular rap competition TV show.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">three categories, MC Jin</div>
+        <div class="hint-letters">R S T W P O C I T I O O T M I T T H C O O T P M I H T C T I T F I D C O Y K T R A H T B R U S L S W M J H A B R U B H R R T P I C B O H P O T R P R C T S</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">好的。所以这种对名人的压力，我认为是这场抗议运动中更有趣的线索之一。我有三位名人，我认为他们属于不同的类别，根据他们的回应以及他们被接受的方式。我们先从MC Jin开始。他是美国出生的说唱歌手。但他因为在一档非常受欢迎的嘻哈比赛电视节目上的表现而在中国真正成名。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-23">
+      <div class="chunk-head">
+        <span class="chunk-no">块 23</span>
+        <span class="chunk-size">95 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Um, he was one of the earliest to post about Liang. He made a rap song about Liang, and he sang it in his car. And the lyrics were it really touched a lot of Chinese social media users. Um, who said that? You know, a lot of them who had experience living in the West before said that they had faced These are. They had faced discrimination, but they never really put it into words until they heard this rap song. Um, so that response was really well received by Chinese social media users.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">rap song, touched users</div>
+        <div class="hint-letters">U H W O O T E T P A L H M A R S A L A H S I I H C A T L W I R T A L O C S M U U W S T Y K A L O T W H E L I T W B S T T H F T A T H F D B T N R P I I W U T H T R S U S T R W R W R B C S M U</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">他是最早发布关于Liang内容的人之一。他写了一首关于Liang的说唱歌曲，在车里唱。歌词真的打动了很多中国社交媒体用户。他们说什么？很多以前在西方生活过的人说他们曾面临这些。他们曾面临歧视，但在听到这首说唱歌曲之前从未真正用语言表达出来。所以这个回应在中国社交媒体用户中非常受欢迎。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-24">
+      <div class="chunk-head">
+        <span class="chunk-no">块 24</span>
+        <span class="chunk-size">92 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Uh, the second category, I&#39;ll use the example of Wang Leehom to talk about that. He&#39;s a Taiwanese-American. At one point, he was one of the biggest names in Mandopop. That&#39;s Mandarin pop music. Um, he was cancelled around 2021 for infidelity. That&#39;s a separate story. Um, but he came under a lot of pressure in recent days to speak out about Jackie Liang, just because he&#39;s still semi-active in the entertainment industry. And he was such a, a beacon of like, Asian American pride.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">Wang Leehom, Mandopop, pressure</div>
+        <div class="hint-letters">U T S C I U T E O W L T T A T H A T A A O P H W O O T B N I M T M P M U H W C A F I T A S S U B H C U A L O P I R D T S O A J L J B H S S A I T E I A H W S A A B O L A A P</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">第二个类别，我用王力宏的例子来谈。他是台裔美国人。他曾是华语流行音乐界最大的名字之一。华语流行音乐就是普通话流行音乐。他在2021年左右因不忠被抵制。那是另一回事。但最近几天他面临很大压力，要就Jackie Liang发声，因为他在娱乐圈仍然半活跃。而且他曾是亚裔美国人自豪感的灯塔。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-25">
+      <div class="chunk-head">
+        <span class="chunk-no">块 25</span>
+        <span class="chunk-size">112 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">And he basically had his whole career made in the Mandarin speaking market. Um, there were a lot of people asking him where his statement was on Jacky Liang. Um, he had posted a tribute to Warren Buffett on the day of Buffett&#39;s death, and people were like, okay, where is your tribute to Liang? Um, he came under this kind of pressure and the statement came, um, he also pledged to donate the proceeds from his concert in Brooklyn, which just happened over this past weekend, uh, to Jackie Liang&#39;s campaign, as well as to these programmes to support youth mentorship and violence prevention. That was really well received.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">statement, concert proceeds, well received</div>
+        <div class="hint-letters">A H B H H W C M I T M S M U T W A L O P A H W H S W O J L U H H P A T T W B O T D O B D A P W L O W I Y T T L U H C U T K O P A T S C U H A P T D T P F H C I B W J H O T P W U T J L C A W A T T P T S Y M A V P T W R W R</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">他的整个职业生涯基本上都是在普通话市场建立的。很多人问他关于Jacky Liang的声明在哪里。他在巴菲特去世当天发了一条悼念巴菲特的帖子，人们就说，好吧，你对Liang的悼念在哪里？他面临这种压力，声明来了，他还承诺把上周末刚在布鲁克林举行的演唱会收益捐给Jackie Liang的筹款活动，以及支持青年导师和暴力预防的项目。这非常受欢迎。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-26">
+      <div class="chunk-head">
+        <span class="chunk-no">块 26</span>
+        <span class="chunk-size">94 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">The third one, which I think is the most interesting, was Eileen Gu. She&#39;s a Chinese American freestyle skier. Uh, she&#39;s really young, just 23 years old, but she has already carved out a name for herself in China, where she&#39;s recognised by the entire country as this symbol of Chinese pride. Um, she was brought up in America, but she famously decided to ski for China during the Olympics, and she won several gold medals for them as well. Um, so after that, her career really took off in China.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">Eileen Gu, Chinese pride symbol</div>
+        <div class="hint-letters">T T O W I T I T M I W E G S A C A F S U S R Y J Y O B S H A C O A N F H I C W S R B T E C A T S O C P U S W B U I A B S F D T S F C D T O A S W S G M F T A W U S A T H C R T O I C</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">第三个，我认为最有趣的是谷爱凌。她是中美混血自由式滑雪运动员。她很年轻，才23岁，但她已经在中国闯出了名堂，全国都认可她是中国自豪感的象征。她在美国长大，但著名的是她决定在奥运会期间为中国滑雪，并为中国赢得了几枚金牌。在那之后，她的事业在中国真正起飞了。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-27">
+      <div class="chunk-head">
+        <span class="chunk-no">块 27</span>
+        <span class="chunk-size">76 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">She was she came under a lot of pressure like many others, to speak out. Um, not just because she&#39;s a Chinese celebrity, but because she&#39;s an Asian American. And that really put her in the spotlight. Um, after days of pressure. Her statement also finally came. But unlike Wang Leehom, her statement was scrutinsed by people and kind of dismissed as an attempt to be defensive rather than portraying genuine sympathy for Liang.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">Eileen Gu statement scrutinized</div>
+        <div class="hint-letters">S W S C U A L O P L M O T S O U N J B S A C C B B S A A A A T R P H I T S U A D O P H S A F C B U W L H S W S B P A K O D A A A T B D R T P G S F L</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">她像许多其他人一样面临很大压力要发声。不仅因为她是中国名人，还因为她是亚裔美国人。这真的让她成为焦点。在几天的压力之后，她的声明终于也来了。但与王力宏不同，她的声明被人审视，并被斥为一种防御性的尝试，而不是表达对Liang的真正同情。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-28">
+      <div class="chunk-head">
+        <span class="chunk-no">块 28</span>
+        <span class="chunk-size">67 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">That&#39;s quite interesting because I read your article and I was wondering, you know, if the victim was another nationality, if he was Singaporean, you know, would an Olympic medalist from Singapore come under pressure to speak about it? If the victim was Korean or Japanese, what was your reaction when you were doing the research about the situation that I guess she found herself in.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">nationality comparison, research reaction</div>
+        <div class="hint-letters">T Q I B I R Y A A I W W Y K I T V W A N I H W S Y K W A O M F S C U P T S A I I T V W K O J W W Y R W Y W D T R A T S T I G S F H I</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">这很有趣，因为我读了你的文章，我在想，如果受害者是另一个国籍，如果他是新加坡人，那么新加坡的奥运奖牌得主会面临压力就此发声吗？如果受害者是韩国人或日本人呢？你在研究她所处的处境时，你的反应是什么？</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-29">
+      <div class="chunk-head">
+        <span class="chunk-no">块 29</span>
+        <span class="chunk-size">79 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Yeah. No, I think this is something, um, Kun maybe be able to comment on this as well. Um, but it seems like this is something unique to China, um, both as an official narrative and also an expectation held by the public. In the case of Eileen Gu, a lot of the, uh, criticism that she came under is that a lot of her success right now is built by her, is her capitalising on the Chinese market.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">unique to China, capitalising on market</div>
+        <div class="hint-letters">Y N I T T I S U K M B A T C O T A W U B I S L T I S U T C U B A A O N A A A E H B T P I T C O E G A L O T U C T S C U I T A L O H S R N I B B H I H C O T C M</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">是的。不，我认为这是Kun也许也能评论的事情。但这似乎是中国特色，既是官方叙事，也是公众持有的期望。就谷爱凌而言，她受到的很多批评是，她现在的很多成功是由她建立的，是她在利用中国市场。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-30">
+      <div class="chunk-head">
+        <span class="chunk-no">块 30</span>
+        <span class="chunk-size">75 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Um, so these Chinese consumers are basically the ones who are buying the brands that she is representing, supporting her at the Olympics, giving her this kind of fame and this platform. And people are now expecting her to use her platform to speak up for them, the Chinese people. I also find it quite fascinating and also puzzling that there, um, a lot of netizens are putting so much, um, pressure on Eileen Gu.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">consumers expect platform use</div>
+        <div class="hint-letters">U S T C C A B T O W A B T B T S I R S H A T O G H T K O F A T P A P A N E H T U H P T S U F T T C P I A F I Q F A A P T T U A L O N A P S M U P O E G</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">所以这些中国消费者基本上就是购买她所代表品牌的人，在奥运会上支持她，给她这种名声和平台。人们现在期望她利用自己的平台为他们——中国人民——发声。我也觉得相当迷人和令人困惑的是，很多网民给谷爱凌施加了如此大的压力。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-31">
+      <div class="chunk-head">
+        <span class="chunk-no">块 31</span>
+        <span class="chunk-size">89 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">What I&#39;ve been reading are kind of like really, really young women speaking out saying that they have been kind of like fan of Eileen Gu, and they had a lot of expectations for her to really speak up. Um, and I think one of the response that I had was this young people are placing a lot of unrealistic expectations on celebrities, um, expecting them to be spokesperson for some Chinese, the Chinese diaspora. Um, and also as a kind of like moral role models as well.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">young fans, unrealistic expectations</div>
+        <div class="hint-letters">W I B R A K O L R R Y W S O S T T H B K O L F O E G A T H A L O E F H T R S U U A I T O O T R T I H W T Y P A P A L O U E O C U E T T B S F S C T C D U A A A A K O L M R M A W</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我读到的是非常非常年轻的女性在发声，说她们曾是谷爱凌的粉丝，对她真正发声有很多期望。我认为我的一个回应是，这些年轻人对名人寄予了很多不切实际的期望，期望他们成为某些中国人、中国侨民的代言人。以及作为某种道德榜样。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-32">
+      <div class="chunk-head">
+        <span class="chunk-no">块 32</span>
+        <span class="chunk-size">77 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">I also think it&#39;s worth noting here that, um, like, you know, the pressure on public figures to speak out for a cause that you really care about. Um, it&#39;s not unique to China. We have seen it in the US as well as well as other countries. Um, but I think what makes China stand out here is also the kind of really specific and extraordinarily high standards that they place on their Celebrities.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">not unique, high standards</div>
+        <div class="hint-letters">I A T I W N H T U L Y K T P O P F T S O F A C T Y R C A U I N U T C W H S I I T U A W A W A O C U B I T W M C S O H I A T K O R S A E H S T T P O T C</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我还认为这里值得指出的是，对公众人物为你真正关心的事业发声的压力。这并非中国独有。我们在美国和其他国家也见过。但我认为中国突出之处还在于他们对名人施加的那种非常具体且异常高的标准。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-33">
+      <div class="chunk-head">
+        <span class="chunk-no">块 33</span>
+        <span class="chunk-size">61 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">It&#39;s not just about, um, you know, speaking out against injustice. Celebrities have been cancelled for much less than that. Wang Leehom, for example, had to leave the entertainment industry after being exposed for serial infidelity, according to his wife. We have seen celebrities being canceled merely by posting a photo that seems to suggest that they support Taiwanese sovereignty.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">cancelled for less, examples</div>
+        <div class="hint-letters">I N J A U Y K S O A I C H B C F M L T T W L F E H T L T E I A B E F S I A T H W W H S C B C M B P A P T S T S T T S T S</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">这不仅仅是关于发声反对不公。名人因远不及此的事情被抵制。例如，王力宏据其妻子曝光多次不忠后不得不离开娱乐圈。我们见过名人仅仅因为发了一张似乎暗示支持台湾主权的照片就被抵制。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-34">
+      <div class="chunk-head">
+        <span class="chunk-no">块 34</span>
+        <span class="chunk-size">67 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Um, we have also seen recently Taiwanese celebrities who are really big in the mainland canceled after being spotted attending political rallies, things that they do in their personal lives. Um, people, Chinese netizens, Chinese social media users seem to think that, you know, they have a say just because they can harness their massive spending power to, um, either boost the celebrity or shut them out.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">personal life, spending power</div>
+        <div class="hint-letters">U W H A S R T C W A R B I T M C A B S A P R T T T D I T P L U P C N C S M U S T T T Y K T H A S J B T C H T M S P T U E B T C O S T O</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我们还看到最近在大陆非常受欢迎的台湾名人因被发现在参加政治集会——他们在个人生活中做的事情——而被抵制。中国网民、中国社交媒体用户似乎认为，他们有权发言，仅仅因为他们可以利用巨大的消费力来提升或封杀名人。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-35">
+      <div class="chunk-head">
+        <span class="chunk-no">块 35</span>
+        <span class="chunk-size">79 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">There&#39;s one point that I think might be good to mention. Um, but we haven&#39;t really discussed yet. Xi Jinping has this slogan about the rejuvenation of the great Chinese nation. Um, people of Chinese ethnicity abroad. They are called. They are known as Chinese sons and daughters. Um, I think this sort of the idea that anyone who has Chinese blood in them belong to, um, one big family, they belong to the same collective roots.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">rejuvenation slogan, Chinese sons and daughters</div>
+        <div class="hint-letters">T O P T I T M B G T M U B W H R D Y X J H T S A T R O T G C N U P O C E A T A C T A K A C S A D U I T T S O T I T A W H C B I T B T U O B F T B T T S C R</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">有一点我认为可能值得提一下。但我们还没有真正讨论。习近平有关于中华民族伟大复兴的口号。海外华裔。他们被称为。他们被称为中华儿女。我认为这种观念是，任何有中国血统的人都属于一个大家庭，他们属于同样的集体根源。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-36">
+      <div class="chunk-head">
+        <span class="chunk-no">块 36</span>
+        <span class="chunk-size">77 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Um, it&#39;s a big part of the reason why I think even in China, there&#39;s such outrage over Jackie Liang and the reason why there&#39;s such expectations on people who are also Chinese, who speak out for them, even though they might not be, um, Asian-American or they might not even have, uh, you know, been to the US before. Chinese celebrities at home are being pressured to speak out the same way.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">outrage and expectations, even at home</div>
+        <div class="hint-letters">U I A B P O T R W I T E I C T S O O J L A T R W T S E O P W A A C W S O F T E T T M N B U A A O T M N E H U Y K B T T U B C C A H A B P T S O T S W</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我认为这是为什么即使在中国，人们对Jackie Liang如此愤怒的重要原因，也是为什么对同样是中国人的、为他们发声的人有如此期望的原因，即使他们可能不是亚裔美国人，甚至可能从未去过美国。国内的中国名人也同样被施压发声。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-37">
+      <div class="chunk-head">
+        <span class="chunk-no">块 37</span>
+        <span class="chunk-size">55 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">What I&#39;m actually seeing in the current rally is that people are debating and disagreeing with each other about what is, um, Chinese interest was Asian interest and also what is maybe a more expensive, uh, um, vision of justice that, um, they need to work towards and also in collaboration with other communities.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">debating interests, vision of justice</div>
+        <div class="hint-letters">W I A S I T C R I T P A D A D W E O A W I U C I W A I A A W I M A M E U U V O J T U T N T W T A A I C W O C</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我实际上在当前集会中看到的是，人们在争论和不同意彼此，关于什么是中国利益、什么是亚洲利益，以及也许什么是更广泛的正义愿景，他们需要努力实现，并与其他社区合作。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-38">
+      <div class="chunk-head">
+        <span class="chunk-no">块 38</span>
+        <span class="chunk-size">83 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Can I just want to pick up on the point that you made earlier? You said that on Chinese social media. You spotted some commentaries, um, Anti-african comments regarding this incident. Of course, we should mention that the three teenagers, the alleged teenagers who killed him, they were of black and Hispanic background. You research is on China-Africa interactions. Can you tell us about maybe the historical relationship firstly, and why this incident, I guess, put such a spotlight on this?</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">anti-African comments, China-Africa research</div>
+        <div class="hint-letters">C I J W T P U O T P T Y M E Y S T O C S M Y S S C U A A C R T I O C W S M T T T T T A T W K H T W O B A H B Y R I O C A I C Y T U A M T H R F A W T I I G P S A S O T</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我能接着你之前提出的观点说吗？你说在中国社交媒体上。你看到一些评论，关于这起事件的反非洲言论。当然，我们应该提到，杀害他的三名青少年——据称是青少年——是黑人和西班牙裔背景。你的研究是中国-非洲互动。你能先告诉我们历史关系，以及为什么这起事件如此聚焦于此吗？</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-39">
+      <div class="chunk-head">
+        <span class="chunk-no">块 39</span>
+        <span class="chunk-size">112 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">I think that, um, a lot of, um, media narrative has exploited that trope of black on Asian violence. Um, and there&#39;s much attention put on how um Asians are this model minorities that um, are hardworking, um, that um, behave in a sense that are um, socially compliant, um, which is the classic, um, trope of the model minority, um, used to pit against the minority. And so the minority are um, perceived as the minorities that um, are troublemakers that um, have, that are culturally inferior. Um, and I think a lot, some of the mainstream media response is like buying into that comparison, um, which is highly problematic.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">black-on-Asian trope, model minority pitting</div>
+        <div class="hint-letters">I T T U A L O U M N H E T T O B O A V U A T M A P O H U A A T M M T U A H U T U B I A S T A U S C U W I T C U T O T M M U U T P A T M A S T M A U P A T M T U A T T U H T A C I U A I T A L S O T M M R I L B I T C U W I H P</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我认为很多媒体叙事利用了黑人对亚洲人暴力的刻板印象。很多注意力放在亚洲人是模范少数族裔上，勤奋，行为上社会顺从，这是经典的模范少数族裔刻板印象，用来挑拨少数族裔。于是少数族裔被视为麻烦制造者、文化上低劣的少数族裔。我认为很多主流媒体的回应是在接受这种比较，这是非常有问题的。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-40">
+      <div class="chunk-head">
+        <span class="chunk-no">块 40</span>
+        <span class="chunk-size">64 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">What do you think? You said that this current movement that we&#39;re seeing in America, it&#39;s quite larger compared to other incidents that we&#39;ve seen in the past. What do you think those protesters want? Because you said that there doesn&#39;t seem to be like a unified thing that they want from, whether that be the US authorities or whatever.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">what protesters want, no unified demand</div>
+        <div class="hint-letters">W D Y T Y S T T C M T W S I A I Q L C T O I T W S I T P W D Y T T P W B Y S T T D S T B L A U T T T W F W T B T U A O W</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">你怎么看？你说我们现在在美国看到的这场运动，与我们过去看到的其他事件相比规模相当大。你认为那些抗议者想要什么？因为你说他们似乎没有一个统一的要求，无论是向美国当局还是其他方面。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-41">
+      <div class="chunk-head">
+        <span class="chunk-no">块 41</span>
+        <span class="chunk-size">111 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Some people are asking for harsher kind of punishments for the teenagers and even proposing to try one of the youngest member. Um, in a way that kind of bypass the age limits. Um, and there&#39;s also some people who demand a change of, um, the judge, the presiding judge, because they viewed him as overly lenient. Um, and so that is like, and also, um, increased policing, but of course there&#39;s also people on the left, um, working class organisations, um, activists, um, uh, who are, um, asking people to pay more attention to how this is um, working class issue and issue of commuters, um, needing safety.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">harsher punishment, policing vs left critique</div>
+        <div class="hint-letters">S P A A F H K O P F T T A E P T T O O T Y M U I A W T K O B T A L U A T A S P W D A C O U T J T P J B T V H A O L U A S T I L A A U I P B O C T A P O T L U W C O U A U U W A U A P T P M A T H T I U W C I A I O C U N S</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">一些人要求对青少年更严厉的惩罚，甚至提议审判最年轻的成员之一。以某种绕过年龄限制的方式。还有一些人要求更换法官，主审法官，因为他们认为他过于宽容。所以就是这样，还有增加警力，但当然也有左翼、工人阶级组织、活动人士，他们要求人们更多关注这是工人阶级问题和通勤者需要安全的问题。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-42">
+      <div class="chunk-head">
+        <span class="chunk-no">块 42</span>
+        <span class="chunk-size">87 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Um, and also how increased policing would not solve all the problem and may in fact bring more problems, um, on its own. This whole comparison between, you know, people calling for justice for the Asian community in the US versus people, um, asking one another to be more aware of this structural racism and the idea of pitting minorities against each other. Do you think this sparks a sort of turning point in the Asian American community? Um, how do you think this might play out?</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">policing critique, turning point question</div>
+        <div class="hint-letters">U A A H I P W N S A T P A M I F B M P U O I O T W C B Y K P C F J F T A C I T U V P U A O A T B M A O T S R A T I O P M A E O D Y T T S A S O T P I T A A C U H D Y T T M P O</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">以及增加警力不会解决所有问题，实际上可能自身带来更多问题。这整个比较，即人们为美国亚裔社区呼吁正义，与人们互相要求更意识到这种结构性种族主义和挑拨少数族裔对立的观念。你认为这会在亚裔美国人社区引发某种转折点吗？你认为这会如何发展？</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-43">
+      <div class="chunk-head">
+        <span class="chunk-no">块 43</span>
+        <span class="chunk-size">118 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Um, I think many in the Asian and Chinese diaspora community are asking exactly that question. Um, and I&#39;ve been hearing a lot of, um, debates, confusion, even when people are kind of holding on to truths of like, um, I think people are processing this, um, right now thinking of like, is this more of an Asian issue of, um, Asian people need more police. Um, but then how do we, um, like not perpetuate, um, anti-Black racism and all? Um, the structural violence. Um, I think people are working this out. I don&#39;t know if this would be the turning point, but it would be the turning point for some people at least.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">debates and confusion, working it out</div>
+        <div class="hint-letters">U I T M I T A A C D C A A E T Q U A I B H A L O U D C E W P A K O H O T T O L U I T P A P T U R N T O L I T M O A A I O U A P N M P U B T H D W U L N P U A B R A A U T S V U I T P A W T O I D K I T W B T T P B I W B T T P F S P A L</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我认为亚裔和中国侨民社区很多人正是在问这个问题。我听到很多争论、困惑，即使人们在坚持某些真相时，我认为人们现在正在消化这个，想着这是不是更多是亚洲问题，亚洲人需要更多警察。但然后我们如何不延续反黑人种族主义和所有结构性暴力？我认为人们正在解决这个问题。我不知道这是否会是转折点，但至少对一些人来说会是转折点。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-44">
+      <div class="chunk-head">
+        <span class="chunk-no">块 44</span>
+        <span class="chunk-size">50 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">Um, I realise it&#39;s a very complex issue, so it&#39;s been great to get your insights and expertise. Thank you so much for joining me, Kun. Thank you for having me. And thank you for joining me and bringing your excellent reporting on this tragic incident. Thanks, Mariko.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">complex issue, thanks</div>
+        <div class="hint-letters">U I R I A V C I S I B G T G Y I A E T Y S M F J M K T Y F H M A T Y F J M A B Y E R O T T I T M</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">我意识到这是一个非常复杂的问题，所以很高兴得到你的见解和专业知识。非常感谢你加入我，Kun。感谢邀请。也感谢你加入我，带来关于这起悲剧事件的出色报道。谢谢，Mariko。</div>
+      </details>
+      
+    </article>
+    
+    <article class="chunk" id="chunk-45">
+      <div class="chunk-head">
+        <span class="chunk-no">块 45</span>
+        <span class="chunk-size">73 字</span>
+        <span class="spacer"></span>
+        <button class="btn btn-hint" onclick="this.closest('.chunk').classList.toggle('reveal-hint')">💡 提示</button>
+        <button class="btn btn-blank" onclick="toggleBlank(this)">🙈 遮住自测</button>
+      </div>
+      <p class="chunk-text">You&#39;ve been watching Asia Specific from the BBC World Service with me, Mariko Oi, in Singapore. If you have any comments or thoughts on what we covered in this episode or any other stories from the region, please leave us a comment below. You can also get in touch with us on email AsiaSpecific@bbc.co.uk and click like and subscribe so you never miss an episode. See you next time.</p>
+      <div class="blank-cover"><span class="lock">🔒</span>正在自测……试着背出这一块</div>
+      <div class="hint-card">
+        <div class="hint-label">💡 提示卡</div>
+        <div class="hint-kw">podcast outro, contact info</div>
+        <div class="hint-letters">Y B W A S F T B W S W M M O I S I Y H A C O T O W W C I T E O A O S F T R P L U A C B Y C A G I T W U O E A B C U A C L A S S Y N M A E S Y N T</div>
+      </div>
+      
+      <details class="trans">
+        <summary>🌐 中文翻译</summary>
+        <div class="trans-text">你一直在收看BBC国际台的Asia Specific，我是驻新加坡的Mariko Oi。如果你对我们本期节目或该地区任何其他故事有任何评论或想法，请在下方留言。你也可以通过电子邮件AsiaSpecific@bbc.co.uk联系我们，并点击点赞和订阅，这样你就不会错过任何一集。下次见。</div>
+      </details>
+      
+    </article>
+    
+  </section>
+
+  <!-- ── 逐块复习表 ── -->
+  <section class="card" id="review">
+    <h2>🗓 逐块复习表</h2>
+    <p class="hint-line">块 1…背完后，在以下间隔日复习（间隔：D+1 / D+2 / D+4 / D+7 / D+15）。</p>
+    <div class="table-scroll">
+      <table class="review-table">
+        <thead>
+          <tr>
+            <th>块</th><th>背诵日</th>
+            <th>复习 D+1</th><th>复习 D+2</th><th>复习 D+4</th><th>复习 D+7</th><th>复习 D+15</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            <td>块 1</td>
+            <td>第1天<span class="lbl">2026-12-16 周三</span></td>
+            
+            <td>2026-12-17<span class="lbl">第2天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-20<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-31<span class="lbl">第16天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 2</td>
+            <td>第1天<span class="lbl">2026-12-16 周三</span></td>
+            
+            <td>2026-12-17<span class="lbl">第2天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-20<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-31<span class="lbl">第16天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 3</td>
+            <td>第1天<span class="lbl">2026-12-16 周三</span></td>
+            
+            <td>2026-12-17<span class="lbl">第2天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-20<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-31<span class="lbl">第16天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 4</td>
+            <td>第1天<span class="lbl">2026-12-16 周三</span></td>
+            
+            <td>2026-12-17<span class="lbl">第2天</span></td>
+            
+            <td>2026-12-18<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-20<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-31<span class="lbl">第16天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 5</td>
+            <td>第2天<span class="lbl">2026-12-17 周四</span></td>
+            
+            <td>2026-12-18<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-19<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-21<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2027-01-01<span class="lbl">第17天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 6</td>
+            <td>第2天<span class="lbl">2026-12-17 周四</span></td>
+            
+            <td>2026-12-18<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-19<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-21<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2027-01-01<span class="lbl">第17天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 7</td>
+            <td>第2天<span class="lbl">2026-12-17 周四</span></td>
+            
+            <td>2026-12-18<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-19<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-21<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2027-01-01<span class="lbl">第17天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 8</td>
+            <td>第2天<span class="lbl">2026-12-17 周四</span></td>
+            
+            <td>2026-12-18<span class="lbl">第3天</span></td>
+            
+            <td>2026-12-19<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-21<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2027-01-01<span class="lbl">第17天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 9</td>
+            <td>第3天<span class="lbl">2026-12-18 周五</span></td>
+            
+            <td>2026-12-19<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-20<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-22<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2027-01-02<span class="lbl">第18天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 10</td>
+            <td>第3天<span class="lbl">2026-12-18 周五</span></td>
+            
+            <td>2026-12-19<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-20<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-22<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2027-01-02<span class="lbl">第18天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 11</td>
+            <td>第3天<span class="lbl">2026-12-18 周五</span></td>
+            
+            <td>2026-12-19<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-20<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-22<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2027-01-02<span class="lbl">第18天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 12</td>
+            <td>第3天<span class="lbl">2026-12-18 周五</span></td>
+            
+            <td>2026-12-19<span class="lbl">第4天</span></td>
+            
+            <td>2026-12-20<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-22<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2027-01-02<span class="lbl">第18天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 13</td>
+            <td>第4天<span class="lbl">2026-12-19 周六</span></td>
+            
+            <td>2026-12-20<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-21<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2027-01-03<span class="lbl">第19天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 14</td>
+            <td>第4天<span class="lbl">2026-12-19 周六</span></td>
+            
+            <td>2026-12-20<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-21<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2027-01-03<span class="lbl">第19天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 15</td>
+            <td>第4天<span class="lbl">2026-12-19 周六</span></td>
+            
+            <td>2026-12-20<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-21<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2027-01-03<span class="lbl">第19天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 16</td>
+            <td>第4天<span class="lbl">2026-12-19 周六</span></td>
+            
+            <td>2026-12-20<span class="lbl">第5天</span></td>
+            
+            <td>2026-12-21<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2027-01-03<span class="lbl">第19天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 17</td>
+            <td>第5天<span class="lbl">2026-12-20 周日</span></td>
+            
+            <td>2026-12-21<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-22<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2027-01-04<span class="lbl">第20天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 18</td>
+            <td>第5天<span class="lbl">2026-12-20 周日</span></td>
+            
+            <td>2026-12-21<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-22<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2027-01-04<span class="lbl">第20天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 19</td>
+            <td>第5天<span class="lbl">2026-12-20 周日</span></td>
+            
+            <td>2026-12-21<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-22<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2027-01-04<span class="lbl">第20天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 20</td>
+            <td>第5天<span class="lbl">2026-12-20 周日</span></td>
+            
+            <td>2026-12-21<span class="lbl">第6天</span></td>
+            
+            <td>2026-12-22<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2027-01-04<span class="lbl">第20天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 21</td>
+            <td>第6天<span class="lbl">2026-12-21 周一</span></td>
+            
+            <td>2026-12-22<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第13天</span></td>
+            
+            <td>2027-01-05<span class="lbl">第21天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 22</td>
+            <td>第6天<span class="lbl">2026-12-21 周一</span></td>
+            
+            <td>2026-12-22<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第13天</span></td>
+            
+            <td>2027-01-05<span class="lbl">第21天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 23</td>
+            <td>第6天<span class="lbl">2026-12-21 周一</span></td>
+            
+            <td>2026-12-22<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第13天</span></td>
+            
+            <td>2027-01-05<span class="lbl">第21天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 24</td>
+            <td>第6天<span class="lbl">2026-12-21 周一</span></td>
+            
+            <td>2026-12-22<span class="lbl">第7天</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第13天</span></td>
+            
+            <td>2027-01-05<span class="lbl">第21天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 25</td>
+            <td>第7天<span class="lbl">2026-12-22 周二</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-29<span class="lbl">第14天</span></td>
+            
+            <td>2027-01-06<span class="lbl">第22天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 26</td>
+            <td>第7天<span class="lbl">2026-12-22 周二</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-29<span class="lbl">第14天</span></td>
+            
+            <td>2027-01-06<span class="lbl">第22天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 27</td>
+            <td>第7天<span class="lbl">2026-12-22 周二</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-29<span class="lbl">第14天</span></td>
+            
+            <td>2027-01-06<span class="lbl">第22天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 28</td>
+            <td>第7天<span class="lbl">2026-12-22 周二</span></td>
+            
+            <td>2026-12-23<span class="lbl">第8天</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-29<span class="lbl">第14天</span></td>
+            
+            <td>2027-01-06<span class="lbl">第22天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 29</td>
+            <td>第8天<span class="lbl">2026-12-23 周三</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-30<span class="lbl">第15天</span></td>
+            
+            <td>2027-01-07<span class="lbl">第23天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 30</td>
+            <td>第8天<span class="lbl">2026-12-23 周三</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-30<span class="lbl">第15天</span></td>
+            
+            <td>2027-01-07<span class="lbl">第23天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 31</td>
+            <td>第8天<span class="lbl">2026-12-23 周三</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-30<span class="lbl">第15天</span></td>
+            
+            <td>2027-01-07<span class="lbl">第23天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 32</td>
+            <td>第8天<span class="lbl">2026-12-23 周三</span></td>
+            
+            <td>2026-12-24<span class="lbl">第9天</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-30<span class="lbl">第15天</span></td>
+            
+            <td>2027-01-07<span class="lbl">第23天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 33</td>
+            <td>第9天<span class="lbl">2026-12-24 周四</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-31<span class="lbl">第16天</span></td>
+            
+            <td>2027-01-08<span class="lbl">第24天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 34</td>
+            <td>第9天<span class="lbl">2026-12-24 周四</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-31<span class="lbl">第16天</span></td>
+            
+            <td>2027-01-08<span class="lbl">第24天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 35</td>
+            <td>第9天<span class="lbl">2026-12-24 周四</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-31<span class="lbl">第16天</span></td>
+            
+            <td>2027-01-08<span class="lbl">第24天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 36</td>
+            <td>第9天<span class="lbl">2026-12-24 周四</span></td>
+            
+            <td>2026-12-25<span class="lbl">第10天</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-31<span class="lbl">第16天</span></td>
+            
+            <td>2027-01-08<span class="lbl">第24天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 37</td>
+            <td>第10天<span class="lbl">2026-12-25 周五</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-29<span class="lbl">第14天</span></td>
+            
+            <td>2027-01-01<span class="lbl">第17天</span></td>
+            
+            <td>2027-01-09<span class="lbl">第25天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 38</td>
+            <td>第10天<span class="lbl">2026-12-25 周五</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-29<span class="lbl">第14天</span></td>
+            
+            <td>2027-01-01<span class="lbl">第17天</span></td>
+            
+            <td>2027-01-09<span class="lbl">第25天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 39</td>
+            <td>第10天<span class="lbl">2026-12-25 周五</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-29<span class="lbl">第14天</span></td>
+            
+            <td>2027-01-01<span class="lbl">第17天</span></td>
+            
+            <td>2027-01-09<span class="lbl">第25天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 40</td>
+            <td>第10天<span class="lbl">2026-12-25 周五</span></td>
+            
+            <td>2026-12-26<span class="lbl">第11天</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-29<span class="lbl">第14天</span></td>
+            
+            <td>2027-01-01<span class="lbl">第17天</span></td>
+            
+            <td>2027-01-09<span class="lbl">第25天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 41</td>
+            <td>第11天<span class="lbl">2026-12-26 周六</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-30<span class="lbl">第15天</span></td>
+            
+            <td>2027-01-02<span class="lbl">第18天</span></td>
+            
+            <td>2027-01-10<span class="lbl">第26天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 42</td>
+            <td>第11天<span class="lbl">2026-12-26 周六</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-30<span class="lbl">第15天</span></td>
+            
+            <td>2027-01-02<span class="lbl">第18天</span></td>
+            
+            <td>2027-01-10<span class="lbl">第26天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 43</td>
+            <td>第11天<span class="lbl">2026-12-26 周六</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-30<span class="lbl">第15天</span></td>
+            
+            <td>2027-01-02<span class="lbl">第18天</span></td>
+            
+            <td>2027-01-10<span class="lbl">第26天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 44</td>
+            <td>第11天<span class="lbl">2026-12-26 周六</span></td>
+            
+            <td>2026-12-27<span class="lbl">第12天</span></td>
+            
+            <td>2026-12-28<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-30<span class="lbl">第15天</span></td>
+            
+            <td>2027-01-02<span class="lbl">第18天</span></td>
+            
+            <td>2027-01-10<span class="lbl">第26天</span></td>
+            
+          </tr>
+          
+          <tr>
+            <td>块 45</td>
+            <td>第12天<span class="lbl">2026-12-27 周日</span></td>
+            
+            <td>2026-12-28<span class="lbl">第13天</span></td>
+            
+            <td>2026-12-29<span class="lbl">第14天</span></td>
+            
+            <td>2026-12-31<span class="lbl">第16天</span></td>
+            
+            <td>2027-01-03<span class="lbl">第19天</span></td>
+            
+            <td>2027-01-11<span class="lbl">第27天</span></td>
+            
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ── 每日打卡清单 ── -->
+  <section class="card" id="daily">
+    <h2>✅ 每日打卡清单</h2>
+    <p class="hint-line">点一下块号打卡完成，进度自动保存到本机。每天「新背」若干块 + 复习之前背过的块。</p>
+    <div class="cpd-row">
+      <label>每天新背</label>
+      <select id="cpd-select" onchange="setCpd(this.value)">
+        
+        <option value="1" >1 块</option>
+        
+        <option value="2" >2 块</option>
+        
+        <option value="3" >3 块</option>
+        
+        <option value="4" selected>4 块</option>
+        
+        <option value="5" >5 块</option>
+        
+        <option value="6" >6 块</option>
+        
+      </select>
+      <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
+      <span id="progress-text">0/0</span>
+    </div>
+    <div id="daily-list"></div>
+  </section>
+
+  <div class="footer">智读 · 背诵 · 意群分块 + 艾宾浩斯复习 · 学习进度保存在本机浏览器<br>
+    <a href="/recite/_English__Asian_stars_pressured_to_speak_on_Chinese_man_s_killing_-_Asia_Specific_podcast__BBC_World?force=1" style="color:#9ab5ad; text-decoration:underline;">♻️ 重新生成</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var CFG = {
+    materialId: "_English__Asian_stars_pressured_to_speak_on_Chinese_man_s_killing_-_Asia_Specific_podcast__BBC_World",
+    chunkCount: 45,
+    startDate: "2026-12-16",
+    intervals: [1, 2, 4, 7, 15],
+    defaultCpd: 4
+  };
+  var WEEKDAYS = ["周日","周一","周二","周三","周四","周五","周六"];
+
+  function parseISO(s){ var p=s.split("-"); return new Date(+p[0],+p[1]-1,+p[2]); }
+  function addDays(d,n){ var r=new Date(d); r.setDate(r.getDate()+n); return r; }
+  function iso(d){ return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2); }
+  function fmt(d){ return (d.getMonth()+1)+"月"+d.getDate()+"日"; }
+
+  function buildSchedule(cpd){
+    var perChunk=[], maxDay=0, i, day;
+    for(i=0;i<CFG.chunkCount;i++){
+      var learnDay=Math.floor(i/cpd)+1;
+      var reviewDays=CFG.intervals.map(function(d){return learnDay+d;});
+      maxDay=Math.max(maxDay, learnDay, reviewDays[reviewDays.length-1]);
+      perChunk.push({index:i+1, learnDay:learnDay, reviewDays:reviewDays});
+    }
+    var daily=[];
+    for(day=1;day<=maxDay;day++){
+      daily.push({
+        day:day,
+        learn: perChunk.filter(function(c){return c.learnDay===day;}).map(function(c){return c.index;}),
+        review: perChunk.filter(function(c){return c.reviewDays.indexOf(day)!==-1;}).map(function(c){return c.index;})
+      });
+    }
+    return {perChunk:perChunk, daily:daily, totalDays:maxDay};
+  }
+
+  function storageKey(cpd){ return "recite-"+CFG.materialId+"-cpd"+cpd; }
+  function loadChecks(cpd){
+    try{ return new Set(JSON.parse(localStorage.getItem(storageKey(cpd))||"[]")); }
+    catch(e){ return new Set(); }
+  }
+  function saveChecks(cpd,set){ localStorage.setItem(storageKey(cpd), JSON.stringify(Array.from(set))); }
+  function chipKey(day,idx,type){ return day+":"+idx+":"+type; }
+
+  function todayIndex(){
+    var diff = new Date(new Date().getFullYear(), new Date().getMonth(), new Date().getDate()) - parseISO(CFG.startDate);
+    return Math.floor(diff/86400000)+1;
+  }
+
+  function renderDaily(cpd){
+    var data=buildSchedule(cpd), checks=loadChecks(cpd);
+    var list=document.getElementById("daily-list");
+    list.innerHTML="";
+    var total=0, done=0, today=todayIndex();
+
+    data.daily.forEach(function(dp){
+      var card=document.createElement("div");
+      card.className="day-card"+(dp.day===today?" today":"");
+      var date=addDays(parseISO(CFG.startDate), dp.day-1);
+
+      var head=document.createElement("div");
+      head.className="day-head";
+      var no=document.createElement("span"); no.className="day-no"; no.textContent="第 "+dp.day+" 天";
+      var dt=document.createElement("span"); dt.className="day-date"; dt.textContent=fmt(date)+" "+WEEKDAYS[date.getDay()];
+      head.appendChild(no); head.appendChild(dt);
+      card.appendChild(head);
+
+      function addRow(label,cls,indices,type){
+        var row=document.createElement("div");
+        row.className="day-row";
+        var lab=document.createElement("span"); lab.className="row-label "+cls; lab.textContent=label;
+        row.appendChild(lab);
+        if(!indices.length){
+          var e=document.createElement("span"); e.className="empty-day"; e.textContent="今日无"+label;
+          row.appendChild(e);
+        } else {
+          indices.forEach(function(idx){
+            var key=chipKey(dp.day,idx,type), checked=checks.has(key);
+            total++;
+            if(checked) done++;
+            var chip=document.createElement("button");
+            chip.className="chip "+cls+(checked?" on":"");
+            chip.textContent="块 "+idx;
+            chip.onclick=function(){
+              if(checks.has(key)) checks.delete(key); else checks.add(key);
+              saveChecks(cpd,checks);
+              renderDaily(cpd);
+            };
+            row.appendChild(chip);
+          });
+        }
+        card.appendChild(row);
+      }
+
+      addRow("新背","new",dp.learn,"new");
+      addRow("复习","review",dp.review,"review");
+      list.appendChild(card);
+    });
+
+    var fill=document.getElementById("progress-fill");
+    fill.style.width = total? (done/total*100)+"%" : "0%";
+    document.getElementById("progress-text").textContent=done+"/"+total;
+  }
+
+  window.setCpd=function(v){ renderDaily(parseInt(v,10)||2); };
+  renderDaily(CFG.defaultCpd);
+})();
+
+function toggleBlank(btn){
+  var card=btn.closest(".chunk");
+  card.classList.toggle("blanked");
+  btn.textContent = card.classList.contains("blanked") ? "👀 显示原文" : "🙈 遮住自测";
+}
+</script>
+<script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); }); }
+</script>
+</body>
+</html>
